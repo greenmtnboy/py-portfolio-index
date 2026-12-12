@@ -24,7 +24,7 @@ from py_portfolio_index.portfolio_providers.webull import (
 
 AVAILABLE_PROVIDERS = get_providers()
 
-__version__ = "0.1.83"
+__version__ = "0.1.85"
 
 __all__ = [
     "INDEXES",

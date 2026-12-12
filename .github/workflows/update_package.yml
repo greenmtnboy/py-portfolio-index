@@ -34,8 +34,10 @@ jobs:
                 ALPACA_PAPER_API_SECRET: ${{ secrets.ALPACA_PAPER_API_SECRET}}
               run: |
                 python scripts/ingest_index_data.py
+                # total_market, eu_index and world_ex_us, from current market caps
+                python scripts/build_cap_indexes.py
                 python scripts/clean_stock_lists_invalid_tickers.py
-                # the cleaner drops tickers from the blend too; rebuild it so its weights sum to 1
+                # after the cleaner, so the blends are joined from what is left and sum to 1
                 python scripts/blend_indices.py
                 python scripts/build_fund_list.py
                 python scripts/bootstrap_stocks.py

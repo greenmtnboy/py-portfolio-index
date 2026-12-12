@@ -48,9 +48,14 @@ def test_blended_index_has_no_eu_ticker_collisions():
     holdings = INDEXES["blended_world_60_40"].holdings
     blended = {h.ticker: h.weight for h in holdings}
     us_share = blended["AAPL"] / us["AAPL"]
-    # MC is LVMH in Paris and Moelis in New York; ROG Roche and Rogers; AIR Airbus and AAR
+    world = {h.ticker: h.weight for h in INDEXES["world_ex_us"].holdings}
+    world_share = blended["MC.PA"] / world["MC.PA"]
+    # MC is LVMH in Paris and Moelis in New York; ROG Roche and Rogers; AIR Airbus and AAR.
+    # OR and TEN are foreign companies' own New York tickers (OR Royalties, Tsakos),
+    # not L'Oréal's and Tenaris's, which are OR.PA and TEN.MI
     for ticker in ["MC", "ROG", "OR", "DTE", "AIR", "AI", "EL", "CFR", "PRU", "TEN"]:
-        assert abs(blended.get(ticker, Decimal(0)) - us.get(ticker, Decimal(0)) * us_share) < Decimal("0.0000001"), ticker
+        expected = us.get(ticker, Decimal(0)) * us_share + world.get(ticker, Decimal(0)) * world_share
+        assert abs(blended.get(ticker, Decimal(0)) - expected) < Decimal("0.0000001"), ticker
         assert not any(ticker in h.listings for h in holdings), ticker
     assert "DIA" not in blended
     by_symbol = {symbol: h for h in holdings for symbol in h.symbols}

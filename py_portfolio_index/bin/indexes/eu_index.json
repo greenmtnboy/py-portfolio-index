@@ -1,12 +1,16 @@
 {
   "name": "EU Index",
-  "source": "iShares IEV holdings",
-  "as_of": "2026-10-29",
+  "source": "company market caps from companiesmarketcap.com, floats from Yahoo",
+  "weighting": "float-adjusted market cap",
+  "as_of": "2026-12-11",
+  "total_market_cap": 18919720729842,
   "components": [
     {
       "ticker": "ASML.AS",
       "name": "ASML Holding N.V.",
-      "weight": "0.047396750531",
+      "weight": "0.032362257280",
+      "market_cap": 506095861760,
+      "float_factor": 0.9936,
       "listings": [
         "ASML"
       ]
@@ -14,288 +18,334 @@
     {
       "ticker": "ROP.SW",
       "name": "Roche Holding AG",
-      "weight": "0.025979698671",
+      "weight": "0.021827571780",
+      "market_cap": 373433495439,
+      "float_factor": 0.9083,
       "listings": [
         "RO.SW",
         "RHHBY"
-      ]
-    },
-    {
-      "ticker": "SHEL.L",
-      "name": "Shell plc",
-      "weight": "0.022763004249",
-      "listings": [
-        "SHEL"
-      ]
-    },
-    {
-      "ticker": "HSBA.L",
-      "name": "HSBC Holdings plc",
-      "weight": "0.021681429523",
-      "listings": [
-        "HSBC"
-      ]
-    },
-    {
-      "ticker": "NOVN.SW",
-      "name": "Novartis AG",
-      "weight": "0.021388023426",
-      "listings": [
-        "NVS"
+      ],
+      "otc": [
+        "RHHBY"
       ]
     },
     {
       "ticker": "AZN.L",
       "name": "AstraZeneca PLC",
-      "weight": "0.019760887219",
+      "weight": "0.018339436795",
+      "market_cap": 286440292352,
+      "float_factor": 0.9949,
       "listings": [
         "AZN"
       ]
     },
     {
+      "ticker": "NOVN.SW",
+      "name": "Novartis AG",
+      "weight": "0.018006595887",
+      "market_cap": 286523097088,
+      "float_factor": 0.9765,
+      "listings": [
+        "NVS"
+      ]
+    },
+    {
+      "ticker": "HSBA.L",
+      "name": "HSBC Holdings plc",
+      "weight": "0.017239682119",
+      "market_cap": 267884331008,
+      "float_factor": 1.0,
+      "listings": [
+        "HSBC"
+      ]
+    },
+    {
       "ticker": "NESN.SW",
       "name": "Nestlé S.A.",
-      "weight": "0.018834330648",
+      "weight": "0.016758696374",
+      "market_cap": 260410379713,
+      "float_factor": 1.0,
       "listings": [
         "NSRGY"
+      ],
+      "otc": [
+        "NSRGY"
+      ]
+    },
+    {
+      "ticker": "SHEL.L",
+      "name": "Shell plc",
+      "weight": "0.016640459636",
+      "market_cap": 259847847936,
+      "float_factor": 0.9951,
+      "listings": [
+        "SHEL"
+      ]
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde",
+      "weight": "0.014857238460",
+      "market_cap": 231635304448,
+      "float_factor": 0.9967
+    },
+    {
+      "ticker": "SIE.DE",
+      "name": "Siemens Aktiengesellschaft",
+      "weight": "0.013796353801",
+      "market_cap": 214379069346,
+      "float_factor": 1.0,
+      "listings": [
+        "SIEGY"
+      ],
+      "otc": [
+        "SIEGY"
       ]
     },
     {
       "ticker": "SAP.DE",
       "name": "SAP SE",
-      "weight": "0.017355930392",
+      "weight": "0.013755169667",
+      "market_cap": 226720333824,
+      "float_factor": 0.9427,
       "listings": [
         "SAP"
       ]
     },
     {
-      "ticker": "SIE.DE",
-      "name": "Siemens Aktiengesellschaft",
-      "weight": "0.016046712375",
+      "ticker": "ALV.DE",
+      "name": "Allianz SE",
+      "weight": "0.011728719834",
+      "market_cap": 182277809758,
+      "float_factor": 0.9999,
       "listings": [
-        "SIEGY"
+        "ALIZY"
+      ],
+      "otc": [
+        "ALIZY"
       ]
     },
     {
       "ticker": "TTE.PA",
       "name": "TotalEnergies SE",
-      "weight": "0.013997164646",
+      "weight": "0.010690305130",
+      "market_cap": 178878103552,
+      "float_factor": 0.9286,
       "listings": [
         "TTE"
       ]
     },
     {
-      "ticker": "ALV.DE",
-      "name": "Allianz SE",
-      "weight": "0.013626844336",
-      "listings": [
-        "ALIZY"
-      ]
-    },
-    {
       "ticker": "SAN.MC",
       "name": "Banco Santander, S.A.",
-      "weight": "0.012847805803",
+      "weight": "0.009919927982",
+      "market_cap": 159185059840,
+      "float_factor": 0.9683,
       "listings": [
         "SAN"
       ]
     },
     {
-      "ticker": "SU.PA",
-      "name": "Schneider Electric S.E.",
-      "weight": "0.011437656992",
-      "listings": [
-        "SBGSY"
-      ]
-    },
-    {
       "ticker": "IBE.MC",
       "name": "Iberdrola, S.A.",
-      "weight": "0.010814270999",
+      "weight": "0.009790971174",
+      "market_cap": 164808105066,
+      "float_factor": 0.9231,
       "listings": [
         "IBDRY"
-      ]
-    },
-    {
-      "ticker": "UBSG.SW",
-      "name": "UBS Group AG",
-      "weight": "0.010685351451",
-      "listings": [
-        "UBS"
+      ],
+      "otc": [
+        "IBDRY"
       ]
     },
     {
       "ticker": "RR.L",
       "name": "Rolls-Royce Holdings plc",
-      "weight": "0.010412556472",
+      "weight": "0.009652799996",
+      "market_cap": 149993129317,
+      "float_factor": 1.0,
       "listings": [
         "RYCEY"
-      ]
-    },
-    {
-      "ticker": "ULVR.L",
-      "name": "Unilever PLC",
-      "weight": "0.010035588619",
-      "listings": [
-        "UL"
-      ]
-    },
-    {
-      "ticker": "BBVA.MC",
-      "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
-      "weight": "0.009932981035",
-      "listings": [
-        "BBVA"
-      ]
-    },
-    {
-      "ticker": "ABBN.SW",
-      "name": "ABB Ltd",
-      "weight": "0.009896577295",
-      "listings": [
-        "ABBNY"
+      ],
+      "otc": [
+        "RYCEY"
       ]
     },
     {
       "ticker": "AIR.PA",
       "name": "Airbus SE",
-      "weight": "0.009843903970",
+      "weight": "0.009441042718",
+      "market_cap": 172433132275,
+      "float_factor": 0.8508,
       "listings": [
+        "EADSY"
+      ],
+      "otc": [
         "EADSY"
       ]
     },
     {
-      "ticker": "BP.L",
-      "name": "BP p.l.c.",
-      "weight": "0.009581573499",
+      "ticker": "ABBN.SW",
+      "name": "ABB Ltd",
+      "weight": "0.009180200804",
+      "market_cap": 142649495151,
+      "float_factor": 1.0,
       "listings": [
-        "BP"
+        "ABBNY"
+      ],
+      "otc": [
+        "ABBNY"
       ]
     },
     {
-      "ticker": "BATS.L",
-      "name": "British American Tobacco p.l.c.",
-      "weight": "0.009529100856",
+      "ticker": "ACN",
+      "name": "Accenture",
+      "weight": "0.009068476252",
+      "market_cap": 141144899584,
+      "float_factor": 0.9984
+    },
+    {
+      "ticker": "ULVR.L",
+      "name": "Unilever PLC",
+      "weight": "0.009021168435",
+      "market_cap": 141217857536,
+      "float_factor": 0.9926,
       "listings": [
-        "BTI"
+        "UL"
       ]
     },
     {
-      "ticker": "AI.PA",
-      "name": "L'Air Liquide S.A.",
-      "weight": "0.009185841378",
+      "ticker": "SU.PA",
+      "name": "Schneider Electric S.E.",
+      "weight": "0.008643204769",
+      "market_cap": 143232407846,
+      "float_factor": 0.9377,
       "listings": [
-        "AIQUY"
+        "SBGSY"
+      ],
+      "otc": [
+        "SBGSY"
       ]
     },
     {
-      "ticker": "UCG.MI",
-      "name": "UniCredit S.p.A.",
-      "weight": "0.009155834294",
+      "ticker": "UBSG.SW",
+      "name": "UBS Group AG",
+      "weight": "0.008328915724",
+      "market_cap": 130088886272,
+      "float_factor": 0.9949,
       "listings": [
-        "UNCRY"
+        "UBS"
       ]
     },
     {
       "ticker": "NOVO-B.CO",
       "name": "Novo Nordisk A/S",
-      "weight": "0.009046397850",
+      "weight": "0.008256223378",
+      "market_cap": 179112361984,
+      "float_factor": 0.7163,
       "listings": [
         "NVO"
       ]
     },
     {
-      "ticker": "ENR.DE",
-      "name": "Siemens Energy AG",
-      "weight": "0.008319278575",
+      "ticker": "UCG.MI",
+      "name": "UniCredit S.p.A.",
+      "weight": "0.008051742725",
+      "market_cap": 125540524316,
+      "float_factor": 0.9966,
       "listings": [
-        "SMERY"
+        "UNCRY"
+      ],
+      "otc": [
+        "UNCRY"
       ]
     },
     {
-      "ticker": "ZURN.SW",
-      "name": "Zurich Insurance Group AG",
-      "weight": "0.008292558078",
+      "ticker": "ETN",
+      "name": "Eaton",
+      "weight": "0.007996000749",
+      "market_cap": 124463742976,
+      "float_factor": 0.9983
+    },
+    {
+      "ticker": "AI.PA",
+      "name": "L'Air Liquide S.A.",
+      "weight": "0.007973617469",
+      "market_cap": 126801572780,
+      "float_factor": 0.9771,
       "listings": [
-        "ZURVY"
+        "AIQUY"
+      ],
+      "otc": [
+        "AIQUY"
       ]
     },
     {
-      "ticker": "MC.PA",
-      "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
-      "weight": "0.007930905842",
+      "ticker": "BATS.L",
+      "name": "British American Tobacco p.l.c.",
+      "weight": "0.007950255032",
+      "market_cap": 123537588224,
+      "float_factor": 1.0,
       "listings": [
-        "LVMUY"
+        "BTI"
       ]
     },
     {
-      "ticker": "OR.PA",
-      "name": "L'Oréal S.A.",
-      "weight": "0.007930569820",
-      "listings": [
-        "LRLCY"
-      ]
+      "ticker": "CB",
+      "name": "Chubb",
+      "weight": "0.007936736901",
+      "market_cap": 136108089344,
+      "float_factor": 0.9061
     },
     {
-      "ticker": "CFR.SW",
-      "name": "Compagnie Financière Richemont SA",
-      "weight": "0.007802143577",
+      "ticker": "BBVA.MC",
+      "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
+      "weight": "0.007930743556",
+      "market_cap": 123774320640,
+      "float_factor": 0.9956,
       "listings": [
-        "CFRUY"
-      ]
-    },
-    {
-      "ticker": "SAF.PA",
-      "name": "Safran SA",
-      "weight": "0.007800833424",
-      "listings": [
-        "SAFRY"
-      ]
-    },
-    {
-      "ticker": "ISP.MI",
-      "name": "Intesa Sanpaolo S.p.A.",
-      "weight": "0.007465250747",
-      "listings": [
-        "ISNPY"
+        "BBVA"
       ]
     },
     {
       "ticker": "DTE.DE",
       "name": "Deutsche Telekom AG",
-      "weight": "0.007187749196",
+      "weight": "0.007665659609",
+      "market_cap": 139062952058,
+      "float_factor": 0.8566,
       "listings": [
+        "DTEGY"
+      ],
+      "otc": [
         "DTEGY"
       ]
     },
     {
-      "ticker": "GSK.L",
-      "name": "GSK plc",
-      "weight": "0.007156007904",
-      "listings": [
-        "GSK"
-      ]
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "weight": "0.007502417170",
+      "market_cap": 116970569728,
+      "float_factor": 0.9966
     },
     {
-      "ticker": "BNP.PA",
-      "name": "BNP Paribas SA",
-      "weight": "0.007089401013",
+      "ticker": "OR.PA",
+      "name": "L'Oréal S.A.",
+      "weight": "0.007417044844",
+      "market_cap": 265305795461,
+      "float_factor": 0.4344,
       "listings": [
-        "BNPQY"
-      ]
-    },
-    {
-      "ticker": "INGA.AS",
-      "name": "ING Groep N.V.",
-      "weight": "0.006754018236",
-      "listings": [
-        "ING"
+        "LRLCY"
+      ],
+      "otc": [
+        "LRLCY"
       ]
     },
     {
       "ticker": "SAN.PA",
       "name": "Sanofi",
-      "weight": "0.006704470619",
+      "weight": "0.007346823962",
+      "market_cap": 126856069120,
+      "float_factor": 0.8999,
       "listings": [
         "SNY"
       ]
@@ -303,2516 +353,5352 @@
     {
       "ticker": "RIO.L",
       "name": "Rio Tinto Group",
-      "weight": "0.006444604393",
+      "weight": "0.007293759509",
+      "market_cap": 128590905344,
+      "float_factor": 0.8814,
       "listings": [
+        "RIO.AX",
         "RIO"
+      ]
+    },
+    {
+      "ticker": "MDT",
+      "name": "Medtronic",
+      "weight": "0.007192197776",
+      "market_cap": 111969902592,
+      "float_factor": 0.9981
+    },
+    {
+      "ticker": "ZURN.SW",
+      "name": "Zurich Insurance Group AG",
+      "weight": "0.007166310806",
+      "market_cap": 112995568736,
+      "float_factor": 0.9855,
+      "listings": [
+        "ZURVY"
+      ],
+      "otc": [
+        "ZURVY"
+      ]
+    },
+    {
+      "ticker": "SAF.PA",
+      "name": "Safran SA",
+      "weight": "0.006949952492",
+      "market_cap": 144996470898,
+      "float_factor": 0.7448,
+      "listings": [
+        "SAFRY"
+      ],
+      "otc": [
+        "SAFRY"
+      ]
+    },
+    {
+      "ticker": "BP.L",
+      "name": "BP p.l.c.",
+      "weight": "0.006925446103",
+      "market_cap": 107613265920,
+      "float_factor": 1.0,
+      "listings": [
+        "BP"
+      ]
+    },
+    {
+      "ticker": "CFR.SW",
+      "name": "Compagnie Financière Richemont SA",
+      "weight": "0.006797100076",
+      "market_cap": 116168668533,
+      "float_factor": 0.9092,
+      "listings": [
+        "CFRUY"
+      ],
+      "otc": [
+        "CFRUY"
+      ]
+    },
+    {
+      "ticker": "BNP.PA",
+      "name": "BNP Paribas SA",
+      "weight": "0.006616289871",
+      "market_cap": 108157890546,
+      "float_factor": 0.9505,
+      "listings": [
+        "BNPQY"
+      ],
+      "otc": [
+        "BNPQY"
+      ]
+    },
+    {
+      "ticker": "ENR.DE",
+      "name": "Siemens Energy AG",
+      "weight": "0.006563178829",
+      "market_cap": 112504350783,
+      "float_factor": 0.9065,
+      "listings": [
+        "SMERY",
+        "ENR.F"
+      ],
+      "otc": [
+        "SMERY"
+      ]
+    },
+    {
+      "ticker": "MC.PA",
+      "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+      "weight": "0.006508706728",
+      "market_cap": 205311165204,
+      "float_factor": 0.4926,
+      "listings": [
+        "LVMUY"
+      ],
+      "otc": [
+        "LVMUY"
+      ]
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology S.A.",
+      "weight": "0.006407138788",
+      "market_cap": 130292867072,
+      "float_factor": 0.7641
+    },
+    {
+      "ticker": "GSK.L",
+      "name": "GSK plc",
+      "weight": "0.006286128201",
+      "market_cap": 101338144768,
+      "float_factor": 0.9639,
+      "listings": [
+        "GSK"
+      ]
+    },
+    {
+      "ticker": "INVE-B.ST",
+      "name": "Investor AB (publ)",
+      "weight": "0.006107638046",
+      "market_cap": 119082889484,
+      "float_factor": 0.797,
+      "listings": [
+        "IVSBF"
+      ],
+      "otc": [
+        "IVSBF"
+      ]
+    },
+    {
+      "ticker": "ISP.MI",
+      "name": "Intesa Sanpaolo S.p.A.",
+      "weight": "0.005960576408",
+      "market_cap": 104661615347,
+      "float_factor": 0.885,
+      "listings": [
+        "ISNPY"
+      ],
+      "otc": [
+        "ISNPY"
+      ]
+    },
+    {
+      "ticker": "ENEL.MI",
+      "name": "Enel SpA",
+      "weight": "0.005925557614",
+      "market_cap": 105818982709,
+      "float_factor": 0.8701,
+      "listings": [
+        "ENLAY"
+      ],
+      "otc": [
+        "ENLAY"
+      ]
+    },
+    {
+      "ticker": "TT",
+      "name": "Trane Technologies",
+      "weight": "0.005624222358",
+      "market_cap": 87625998336,
+      "float_factor": 0.9973
+    },
+    {
+      "ticker": "EQNR.OL",
+      "name": "Equinor ASA",
+      "weight": "0.005579510128",
+      "market_cap": 86699008000,
+      "float_factor": 1.0,
+      "listings": [
+        "EQNR"
       ]
     },
     {
       "ticker": "NG.L",
       "name": "National Grid plc",
-      "weight": "0.006155443607",
+      "weight": "0.005207236661",
+      "market_cap": 80914317312,
+      "float_factor": 1.0,
       "listings": [
         "NGG"
       ]
     },
     {
+      "ticker": "INGA.AS",
+      "name": "ING Groep N.V.",
+      "weight": "0.005204755151",
+      "market_cap": 80875757568,
+      "float_factor": 1.0,
+      "listings": [
+        "ING"
+      ]
+    },
+    {
+      "ticker": "JCI",
+      "name": "Johnson Controls",
+      "weight": "0.005165939087",
+      "market_cap": 80540803072,
+      "float_factor": 0.9967
+    },
+    {
+      "ticker": "CS.PA",
+      "name": "AXA SA",
+      "weight": "0.005121305887",
+      "market_cap": 104511964686,
+      "float_factor": 0.7614,
+      "listings": [
+        "AXAHY"
+      ],
+      "otc": [
+        "AXAHY"
+      ]
+    },
+    {
+      "ticker": "PRX.AS",
+      "name": "Prosus N.V.",
+      "weight": "0.005098389878",
+      "market_cap": 151885160299,
+      "float_factor": 0.5216,
+      "listings": [
+        "PROSY"
+      ],
+      "otc": [
+        "PROSY"
+      ]
+    },
+    {
       "ticker": "BA.L",
       "name": "BAE Systems plc",
-      "weight": "0.006052832163",
+      "weight": "0.005073955191",
+      "market_cap": 80362456426,
+      "float_factor": 0.9811,
       "listings": [
+        "BAESY"
+      ],
+      "otc": [
         "BAESY"
       ]
     },
     {
       "ticker": "MUV2.DE",
       "name": "Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München",
-      "weight": "0.005764123387",
+      "weight": "0.005019148191",
+      "market_cap": 78403357949,
+      "float_factor": 0.9947,
       "listings": [
         "MURGY"
-      ]
-    },
-    {
-      "ticker": "INVE-B.ST",
-      "name": "Investor AB (publ)",
-      "weight": "0.005763012303",
-      "listings": [
-        "IVSBF"
-      ]
-    },
-    {
-      "ticker": "IFX.DE",
-      "name": "Infineon Technologies AG",
-      "weight": "0.005754226595",
-      "listings": [
-        "IFNNY"
-      ]
-    },
-    {
-      "ticker": "BARC.L",
-      "name": "Barclays PLC",
-      "weight": "0.005709985847",
-      "listings": [
-        "BCS"
-      ]
-    },
-    {
-      "ticker": "ENEL.MI",
-      "name": "Enel SpA",
-      "weight": "0.005702487325",
-      "listings": [
-        "ENLAY"
-      ]
-    },
-    {
-      "ticker": "CS.PA",
-      "name": "AXA SA",
-      "weight": "0.005605144945",
-      "listings": [
-        "AXAHY"
-      ]
-    },
-    {
-      "ticker": "LLOY.L",
-      "name": "Lloyds Banking Group plc",
-      "weight": "0.005595321011",
-      "listings": [
-        "LYG"
-      ]
-    },
-    {
-      "ticker": "ABI.BR",
-      "name": "Anheuser-Busch InBev SA/NV",
-      "weight": "0.005485350795",
-      "listings": [
-        "BUD"
+      ],
+      "otc": [
+        "MURGY"
       ]
     },
     {
       "ticker": "ATCO-A.ST",
       "name": "Atlas Copco AB (publ)",
-      "weight": "0.005440480968",
+      "weight": "0.004971651450",
+      "market_cap": 77274459536,
+      "float_factor": 0.9997,
       "listings": [
         "ATCO-B.ST",
+        "ATLKY",
+        "ATLCY"
+      ],
+      "otc": [
         "ATLKY",
         "ATLCY"
       ]
     },
     {
-      "ticker": "ITX.MC",
-      "name": "Industria de Diseño Textil, S.A.",
-      "weight": "0.005100073856",
-      "listings": [
-        "IDEXY"
-      ]
-    },
-    {
       "ticker": "REL.L",
       "name": "RELX PLC",
-      "weight": "0.004978629301",
+      "weight": "0.004658996330",
+      "market_cap": 72395309056,
+      "float_factor": 1.0,
       "listings": [
         "RELX"
       ]
     },
     {
+      "ticker": "ARGX.BR",
+      "name": "argenx SE",
+      "weight": "0.004594191581",
+      "market_cap": 71905820672,
+      "float_factor": 0.9928,
+      "listings": [
+        "ARGX"
+      ]
+    },
+    {
+      "ticker": "ABI.BR",
+      "name": "Anheuser-Busch InBev SA/NV",
+      "weight": "0.004589487881",
+      "market_cap": 150382379008,
+      "float_factor": 0.4742,
+      "listings": [
+        "BUD"
+      ]
+    },
+    {
+      "ticker": "RACE.MI",
+      "name": "Ferrari N.V.",
+      "weight": "0.004556435765",
+      "market_cap": 71604584448,
+      "float_factor": 0.9888,
+      "listings": [
+        "RACE"
+      ]
+    },
+    {
+      "ticker": "ITX.MC",
+      "name": "Industria de Diseño Textil, S.A.",
+      "weight": "0.004516827225",
+      "market_cap": 197006180805,
+      "float_factor": 0.3563,
+      "listings": [
+        "IDEXY"
+      ],
+      "otc": [
+        "IDEXY"
+      ]
+    },
+    {
+      "ticker": "AON",
+      "name": "Aon",
+      "weight": "0.004331998652",
+      "market_cap": 68231868416,
+      "float_factor": 0.9866
+    },
+    {
+      "ticker": "BARC.L",
+      "name": "Barclays PLC",
+      "weight": "0.004215727966",
+      "market_cap": 68215865344,
+      "float_factor": 0.9603,
+      "listings": [
+        "BCS"
+      ]
+    },
+    {
+      "ticker": "IFX.DE",
+      "name": "Infineon Technologies AG",
+      "weight": "0.004099869833",
+      "market_cap": 63707142622,
+      "float_factor": 1.0,
+      "listings": [
+        "IFNNY"
+      ],
+      "otc": [
+        "IFNNY"
+      ]
+    },
+    {
+      "ticker": "LLOY.L",
+      "name": "Lloyds Banking Group plc",
+      "weight": "0.004080084623",
+      "market_cap": 66365304832,
+      "float_factor": 0.9553,
+      "listings": [
+        "LYG"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "name": "NXP Semiconductors",
+      "weight": "0.004079194478",
+      "market_cap": 63517351936,
+      "float_factor": 0.9979
+    },
+    {
+      "ticker": "VOLV-B.ST",
+      "name": "AB Volvo (publ)",
+      "weight": "0.004019984466",
+      "market_cap": 66435326565,
+      "float_factor": 0.9403,
+      "listings": [
+        "VLVLY",
+        "VOLV-A.ST"
+      ],
+      "otc": [
+        "VLVLY"
+      ]
+    },
+    {
+      "ticker": "CPG.L",
+      "name": "Compass Group PLC",
+      "weight": "0.003981822362",
+      "market_cap": 62194126848,
+      "float_factor": 0.9948,
+      "listings": [
+        "CMPGY"
+      ],
+      "otc": [
+        "CMPGY"
+      ]
+    },
+    {
+      "ticker": "CRH",
+      "name": "Cement Roadstone Holding",
+      "weight": "0.003861013482",
+      "market_cap": 60156813312,
+      "float_factor": 0.9973
+    },
+    {
+      "ticker": "DB1.DE",
+      "name": "Deutsche Börse AG",
+      "weight": "0.003814174046",
+      "market_cap": 59267766976,
+      "float_factor": 1.0,
+      "listings": [
+        "DBOEY"
+      ],
+      "otc": [
+        "DBOEY"
+      ]
+    },
+    {
+      "ticker": "TEL",
+      "name": "TE Connectivity",
+      "weight": "0.003797631187",
+      "market_cap": 59116527616,
+      "float_factor": 0.9982
+    },
+    {
+      "ticker": "LSEG.L",
+      "name": "London Stock Exchange Group plc",
+      "weight": "0.003796162448",
+      "market_cap": 64236157631,
+      "float_factor": 0.9183,
+      "listings": [
+        "LSEGY"
+      ],
+      "otc": [
+        "LSEGY"
+      ]
+    },
+    {
       "ticker": "NWG.L",
       "name": "NatWest Group plc",
-      "weight": "0.004936766460",
+      "weight": "0.003778181161",
+      "market_cap": 58708480000,
+      "float_factor": 1.0,
       "listings": [
         "NWG"
       ]
     },
     {
-      "ticker": "GLEN.L",
-      "name": "Glencore plc",
-      "weight": "0.004910416378",
-      "listings": [
-        "GLNCY"
-      ]
-    },
-    {
-      "ticker": "DBK.DE",
-      "name": "Deutsche Bank Aktiengesellschaft",
-      "weight": "0.004834745726",
-      "listings": [
-        "DB"
-      ]
-    },
-    {
-      "ticker": "DB1.DE",
-      "name": "Deutsche Börse AG",
-      "weight": "0.004760570239",
-      "listings": [
-        "DBOEY"
-      ]
-    },
-    {
-      "ticker": "AAL.L",
-      "name": "Anglo American plc",
-      "weight": "0.004474296456",
-      "listings": [
-        "NGLOY"
-      ]
-    },
-    {
-      "ticker": "NDA-SE.ST",
+      "ticker": "NDA-FI.HE",
       "name": "Nordea Bank Abp",
-      "weight": "0.004441987804",
+      "weight": "0.003670750694",
+      "market_cap": 57831436929,
+      "float_factor": 0.9863,
       "listings": [
+        "NRDBY"
+      ],
+      "otc": [
         "NRDBY"
       ]
     },
     {
       "ticker": "DHL.DE",
       "name": "DHL AG",
-      "weight": "0.004389334298",
+      "weight": "0.003657230226",
+      "market_cap": 69506688868,
+      "float_factor": 0.8176,
       "listings": [
         "DHLGY"
-      ]
-    },
-    {
-      "ticker": "DG.PA",
-      "name": "Vinci SA",
-      "weight": "0.004378307116",
-      "listings": [
-        "VCISY"
-      ]
-    },
-    {
-      "ticker": "EL.PA",
-      "name": "EssilorLuxottica Société anonyme",
-      "weight": "0.004261245752",
-      "listings": [
-        "ESLOY"
-      ]
-    },
-    {
-      "ticker": "CPG.L",
-      "name": "Compass Group PLC",
-      "weight": "0.004127086503",
-      "listings": [
-        "CMPGY"
-      ]
-    },
-    {
-      "ticker": "ARGX.BR",
-      "name": "argenx SE",
-      "weight": "0.004101135244",
-      "listings": [
-        "ARGX"
-      ]
-    },
-    {
-      "ticker": "RHM.DE",
-      "name": "Rheinmetall AG",
-      "weight": "0.004001910591",
-      "listings": [
-        "RNMBY"
-      ]
-    },
-    {
-      "ticker": "LSEG.L",
-      "name": "London Stock Exchange Group plc",
-      "weight": "0.003991282962",
-      "listings": [
-        "LSEGY"
-      ]
-    },
-    {
-      "ticker": "SREN.SW",
-      "name": "Swiss Re AG",
-      "weight": "0.003977709895",
-      "listings": [
-        "SSREY"
-      ]
-    },
-    {
-      "ticker": "ENI.MI",
-      "name": "Eni S.p.A.",
-      "weight": "0.003947540043",
-      "listings": [
-        "E"
-      ]
-    },
-    {
-      "ticker": "LONN.SW",
-      "name": "Lonza Group AG",
-      "weight": "0.003937893753",
-      "listings": [
-        "LZAGY"
-      ]
-    },
-    {
-      "ticker": "BAS.DE",
-      "name": "BASF SE",
-      "weight": "0.003889396511",
-      "listings": [
-        "BASFY"
+      ],
+      "otc": [
+        "DHLGY"
       ]
     },
     {
       "ticker": "BAYN.DE",
       "name": "Bayer Aktiengesellschaft",
-      "weight": "0.003845018830",
+      "weight": "0.003638492971",
+      "market_cap": 56538122305,
+      "float_factor": 1.0,
       "listings": [
+        "BAYRY"
+      ],
+      "otc": [
         "BAYRY"
       ]
     },
     {
       "ticker": "DGE.L",
       "name": "Diageo plc",
-      "weight": "0.003663894380",
+      "weight": "0.003637143914",
+      "market_cap": 56516927488,
+      "float_factor": 1.0,
       "listings": [
         "DEO"
       ]
     },
     {
-      "ticker": "VOLV-B.ST",
-      "name": "AB Volvo (publ)",
-      "weight": "0.003640668680",
+      "ticker": "LONN.SW",
+      "name": "Lonza Group AG",
+      "weight": "0.003605075904",
+      "market_cap": 56124175940,
+      "float_factor": 0.9981,
       "listings": [
-        "VLVLY"
+        "LZAGY"
+      ],
+      "otc": [
+        "LZAGY"
       ]
     },
     {
-      "ticker": "NOKIA.HE",
-      "name": "Nokia Oyj",
-      "weight": "0.003639225832",
+      "ticker": "GLEN.L",
+      "name": "Glencore plc",
+      "weight": "0.003596243440",
+      "market_cap": 71158112256,
+      "float_factor": 0.7853,
       "listings": [
-        "NOK"
+        "GLNCY",
+        "GLCNF"
+      ],
+      "otc": [
+        "GLNCY",
+        "GLCNF"
+      ]
+    },
+    {
+      "ticker": "DG.PA",
+      "name": "Vinci SA",
+      "weight": "0.003473236280",
+      "market_cap": 70423389729,
+      "float_factor": 0.7664,
+      "listings": [
+        "VCISY"
+      ],
+      "otc": [
+        "VCISY"
+      ]
+    },
+    {
+      "ticker": "DBK.DE",
+      "name": "Deutsche Bank Aktiengesellschaft",
+      "weight": "0.003436239909",
+      "market_cap": 57532940288,
+      "float_factor": 0.9281,
+      "listings": [
+        "DB"
       ]
     },
     {
       "ticker": "ENGI.PA",
       "name": "Engie SA",
-      "weight": "0.003622181255",
+      "weight": "0.003435598461",
+      "market_cap": 71077839689,
+      "float_factor": 0.7511,
       "listings": [
         "ENGIY"
-      ]
-    },
-    {
-      "ticker": "RMS.PA",
-      "name": "Hermès International Société en commandite par actions",
-      "weight": "0.003588673588",
-      "listings": [
-        "HESAY"
-      ]
-    },
-    {
-      "ticker": "G.MI",
-      "name": "Assicurazioni Generali S.p.A.",
-      "weight": "0.003586126415",
-      "listings": [
-        "ARZGY"
+      ],
+      "otc": [
+        "ENGIY"
       ]
     },
     {
       "ticker": "STAN.L",
       "name": "Standard Chartered PLC",
-      "weight": "0.003560445181",
+      "weight": "0.003381467267",
+      "market_cap": 52544013879,
+      "float_factor": 1.0,
       "listings": [
         "SCBFY"
-      ]
-    },
-    {
-      "ticker": "RACE.MI",
-      "name": "Ferrari N.V.",
-      "weight": "0.003551415629",
-      "listings": [
-        "RACE"
-      ]
-    },
-    {
-      "ticker": "EOAN.DE",
-      "name": "E.ON SE",
-      "weight": "0.003426298645",
-      "listings": [
-        "EONGY"
-      ]
-    },
-    {
-      "ticker": "CABK.MC",
-      "name": "CaixaBank, S.A.",
-      "weight": "0.003423796319",
-      "listings": [
-        "CAIXY"
-      ]
-    },
-    {
-      "ticker": "PRX.AS",
-      "name": "Prosus N.V.",
-      "weight": "0.003393694556",
-      "listings": [
-        "PROSY"
+      ],
+      "otc": [
+        "SCBFY"
       ]
     },
     {
       "ticker": "GLE.PA",
       "name": "Société Générale Société anonyme",
-      "weight": "0.003350825917",
+      "weight": "0.003281955581",
+      "market_cap": 51014044422,
+      "float_factor": 0.9997,
       "listings": [
         "SCGLY"
+      ],
+      "otc": [
+        "SCGLY"
+      ]
+    },
+    {
+      "ticker": "EL.PA",
+      "name": "EssilorLuxottica Société anonyme",
+      "weight": "0.003240732009",
+      "market_cap": 84017493052,
+      "float_factor": 0.5994,
+      "listings": [
+        "ESLOY"
+      ],
+      "otc": [
+        "ESLOY"
       ]
     },
     {
       "ticker": "BN.PA",
       "name": "Danone S.A.",
-      "weight": "0.003334135464",
+      "weight": "0.002977127544",
+      "market_cap": 47167908454,
+      "float_factor": 0.9808,
       "listings": [
+        "DANOY"
+      ],
+      "otc": [
         "DANOY"
       ]
     },
     {
-      "ticker": "TSCO.L",
-      "name": "Tesco PLC",
-      "weight": "0.003293115371",
+      "ticker": "SREN.SW",
+      "name": "Swiss Re AG",
+      "weight": "0.002949371638",
+      "market_cap": 50457883557,
+      "float_factor": 0.9083,
       "listings": [
-        "TSCDY"
+        "SSREY"
+      ],
+      "otc": [
+        "SSREY"
       ]
     },
     {
-      "ticker": "RKT.L",
-      "name": "Reckitt Benckiser Group plc",
-      "weight": "0.003285006436",
+      "ticker": "BAS.DE",
+      "name": "BASF SE",
+      "weight": "0.002944414256",
+      "market_cap": 45752725464,
+      "float_factor": 1.0,
       "listings": [
-        "RBGLY"
-      ]
-    },
-    {
-      "ticker": "RWE.DE",
-      "name": "RWE Aktiengesellschaft",
-      "weight": "0.003262556125",
-      "listings": [
-        "RWEOY"
-      ]
-    },
-    {
-      "ticker": "SDZ.SW",
-      "name": "Sandoz Group AG",
-      "weight": "0.003208170304",
-      "listings": [
-        "SDZNY"
-      ]
-    },
-    {
-      "ticker": "ASM.AS",
-      "name": "ASM International NV",
-      "weight": "0.003185562025",
-      "listings": [
-        "ASMIY"
-      ]
-    },
-    {
-      "ticker": "GALD.SW",
-      "name": "Galderma Group AG",
-      "weight": "0.003112068727",
-      "listings": [
-        "GALDY"
-      ]
-    },
-    {
-      "ticker": "SSE.L",
-      "name": "SSE plc",
-      "weight": "0.003109129056",
-      "listings": [
-        "SSEZY"
-      ]
-    },
-    {
-      "ticker": "HOLN.SW",
-      "name": "Holcim AG",
-      "weight": "0.003094433390",
-      "listings": [
-        "HCMLY"
-      ]
-    },
-    {
-      "ticker": "DSV.CO",
-      "name": "DSV A/S",
-      "weight": "0.002977163925",
-      "listings": [
-        "DSDVY"
-      ]
-    },
-    {
-      "ticker": "SAND.ST",
-      "name": "Sandvik AB (publ)",
-      "weight": "0.002876690243",
-      "listings": [
-        "SDVKY"
-      ]
-    },
-    {
-      "ticker": "LR.PA",
-      "name": "Legrand SA",
-      "weight": "0.002852976431",
-      "listings": [
-        "LGRDY"
-      ]
-    },
-    {
-      "ticker": "PRY.MI",
-      "name": "Prysmian S.p.A.",
-      "weight": "0.002826471723",
-      "listings": [
-        "PRYMY"
-      ]
-    },
-    {
-      "ticker": "ASSA-B.ST",
-      "name": "ASSA ABLOY AB (publ)",
-      "weight": "0.002801025718",
-      "listings": [
-        "ASAZY"
+        "BASFY"
+      ],
+      "otc": [
+        "BASFY"
       ]
     },
     {
       "ticker": "GIVN.SW",
       "name": "Givaudan SA",
-      "weight": "0.002792111193",
+      "weight": "0.002936884920",
+      "market_cap": 45685068301,
+      "float_factor": 0.9989,
       "listings": [
+        "GVDNY"
+      ],
+      "otc": [
         "GVDNY"
       ]
     },
     {
-      "ticker": "EBS.VI",
-      "name": "Erste Group Bank AG",
-      "weight": "0.002789016973",
+      "ticker": "HOLN.SW",
+      "name": "Holcim AG",
+      "weight": "0.002934105084",
+      "market_cap": 49206015340,
+      "float_factor": 0.9266,
       "listings": [
-        "EBKDY"
+        "HCMLY"
+      ],
+      "otc": [
+        "HCMLY"
       ]
     },
     {
-      "ticker": "UCB.BR",
-      "name": "UCB SA",
-      "weight": "0.002747850666",
+      "ticker": "RMS.PA",
+      "name": "Hermès International Société en commandite par actions",
+      "weight": "0.002921258624",
+      "market_cap": 138763659570,
+      "float_factor": 0.3271,
       "listings": [
-        "UCBJY"
+        "HESAY"
+      ],
+      "otc": [
+        "HESAY"
       ]
     },
     {
-      "ticker": "HLN.L",
-      "name": "Haleon plc",
-      "weight": "0.002716508087",
-      "listings": [
-        "HLN"
-      ]
-    },
-    {
-      "ticker": "REP.MC",
-      "name": "Repsol, S.A.",
-      "weight": "0.002666363774",
-      "listings": [
-        "REPYY"
-      ]
-    },
-    {
-      "ticker": "EQNR.OL",
-      "name": "Equinor ASA",
-      "weight": "0.002623422022",
-      "listings": [
-        "EQNR"
-      ]
-    },
-    {
-      "ticker": "SWED-A.ST",
-      "name": "Swedbank AB (publ)",
-      "weight": "0.002587330830",
-      "listings": [
-        "SWDBY"
-      ]
-    },
-    {
-      "ticker": "EXPN.L",
-      "name": "Experian plc",
-      "weight": "0.002575038822",
-      "listings": [
-        "EXPGY"
-      ]
-    },
-    {
-      "ticker": "ALC.SW",
-      "name": "Alcon Inc.",
-      "weight": "0.002558335490",
-      "listings": [
-        "ALC"
-      ]
-    },
-    {
-      "ticker": "GMAB.CO",
-      "name": "Genmab A/S",
-      "weight": "0.002544973277",
-      "listings": [
-        "GMAB"
-      ]
-    },
-    {
-      "ticker": "SIKA.SW",
-      "name": "Sika AG",
-      "weight": "0.002536370341",
-      "listings": [
-        "SXYAY"
-      ]
-    },
-    {
-      "ticker": "DANSKE.CO",
-      "name": "Danske Bank A/S",
-      "weight": "0.002525239166",
-      "listings": [
-        "DNKEY"
-      ]
-    },
-    {
-      "ticker": "SGO.PA",
-      "name": "Compagnie de Saint-Gobain S.A.",
-      "weight": "0.002517437665",
-      "listings": [
-        "CODYY"
-      ]
-    },
-    {
-      "ticker": "ADS.DE",
-      "name": "adidas AG",
-      "weight": "0.002449086964",
-      "listings": [
-        "ADDYY"
-      ]
-    },
-    {
-      "ticker": "HEIA.AS",
-      "name": "Heineken N.V.",
-      "weight": "0.002443287854",
-      "listings": [
-        "HEIO.AS",
-        "HEINY",
-        "HKHHY"
-      ]
-    },
-    {
-      "ticker": "SLHN.SW",
-      "name": "Swiss Life Holding AG",
-      "weight": "0.002393045335",
-      "listings": [
-        "SZLMY"
-      ]
-    },
-    {
-      "ticker": "AD.AS",
-      "name": "Koninklijke Ahold Delhaize N.V.",
-      "weight": "0.002342939782",
-      "listings": [
-        "ADRNY"
-      ]
-    },
-    {
-      "ticker": "MBG.DE",
-      "name": "Mercedes-Benz Group AG",
-      "weight": "0.002333004558",
-      "listings": [
-        "MBGYY"
-      ]
-    },
-    {
-      "ticker": "ERIC-B.ST",
-      "name": "Telefonaktiebolaget LM Ericsson (publ)",
-      "weight": "0.002325225262",
-      "listings": [
-        "ERIC"
-      ]
-    },
-    {
-      "ticker": "SEB-A.ST",
-      "name": "Skandinaviska Enskilda Banken AB (publ)",
-      "weight": "0.002320438902",
-      "listings": [
-        "SVKEF"
-      ]
-    },
-    {
-      "ticker": "STMMI.MI",
-      "name": "STMicroelectronics N.V.",
-      "weight": "0.002298892732",
-      "listings": [
-        "STM"
-      ]
-    },
-    {
-      "ticker": "ORA.PA",
-      "name": "Orange S.A.",
-      "weight": "0.002253398462",
-      "listings": [
-        "ORANY"
-      ]
-    },
-    {
-      "ticker": "III.L",
-      "name": "3i Group Ord",
-      "weight": "0.002224207337",
-      "listings": []
-    },
-    {
-      "ticker": "PRU.L",
-      "name": "Prudential plc",
-      "weight": "0.002208700256",
-      "listings": [
-        "PUK"
-      ]
-    },
-    {
-      "ticker": "VOD.L",
-      "name": "Vodafone Group Public Limited Company",
-      "weight": "0.002204785673",
-      "listings": [
-        "VOD"
-      ]
-    },
-    {
-      "ticker": "IMB.L",
-      "name": "Imperial Brands PLC",
-      "weight": "0.002173373974",
-      "listings": [
-        "IMBBY"
-      ]
-    },
-    {
-      "ticker": "AV.L",
-      "name": "Aviva plc",
-      "weight": "0.002117394021",
-      "listings": [
-        "AVVIY"
-      ]
-    },
-    {
-      "ticker": "KBC.BR",
-      "name": "KBC Group NV",
-      "weight": "0.002092040979",
-      "listings": [
-        "KBCSY"
-      ]
-    },
-    {
-      "ticker": "DSFIR.AS",
-      "name": "DSM-Firmenich AG",
-      "weight": "0.002067458507",
-      "listings": [
-        "DSFIY"
-      ]
-    },
-    {
-      "ticker": "VWS.CO",
-      "name": "Vestas Wind Systems A/S",
-      "weight": "0.002061397770",
-      "listings": [
-        "VWDRY"
-      ]
-    },
-    {
-      "ticker": "DNB.OL",
-      "name": "DNB Bank ASA",
-      "weight": "0.002034892089",
-      "listings": [
-        "DNBBY"
-      ]
-    },
-    {
-      "ticker": "AMS.MC",
-      "name": "Amadeus IT Group, S.A.",
-      "weight": "0.002012043895",
-      "listings": [
-        "AMADY"
-      ]
-    },
-    {
-      "ticker": "CBK.DE",
-      "name": "Commerzbank AG",
-      "weight": "0.001994655245",
-      "listings": [
-        "CRZBY"
-      ]
-    },
-    {
-      "ticker": "FER.MC",
-      "name": "Ferrovial N.V.",
-      "weight": "0.001976891578",
-      "listings": [
-        "FER"
-      ]
-    },
-    {
-      "ticker": "ABN.AS",
-      "name": "ABN AMRO Bank N.V.",
-      "weight": "0.001973442446",
-      "listings": [
-        "AAVMY",
-        "ABMRF"
-      ]
-    },
-    {
-      "ticker": "BMPS.MI",
-      "name": "Banca Monte dei Paschi di Siena S.p.A.",
-      "weight": "0.001945808750",
-      "listings": [
-        "BMPSY"
-      ]
-    },
-    {
-      "ticker": "A5G.IR",
-      "name": "AIB Group plc",
-      "weight": "0.001940096453",
-      "listings": [
-        "AIBGY"
-      ]
-    },
-    {
-      "ticker": "SAMPO.HE",
-      "name": "Sampo Oyj",
-      "weight": "0.001927876323",
-      "listings": [
-        "SAXPY"
-      ]
-    },
-    {
-      "ticker": "MT.AS",
-      "name": "ArcelorMittal S.A.",
-      "weight": "0.001886757691",
-      "listings": [
-        "MT"
-      ]
-    },
-    {
-      "ticker": "PUB.PA",
-      "name": "Publicis Groupe S.A.",
-      "weight": "0.001876657023",
-      "listings": [
-        "PUBGY"
-      ]
-    },
-    {
-      "ticker": "ADYEN.AS",
-      "name": "Adyen N.V.",
-      "weight": "0.001869708685",
-      "listings": [
-        "ADYEY"
-      ]
-    },
-    {
-      "ticker": "ML.PA",
-      "name": "Compagnie Générale des Établissements Michelin Société en commandite par actions",
-      "weight": "0.001781042880",
-      "listings": [
-        "MGDDY"
-      ]
-    },
-    {
-      "ticker": "VIE.PA",
-      "name": "Veolia Environnement SA",
-      "weight": "0.001780775467",
-      "listings": [
-        "VEOEY"
-      ]
-    },
-    {
-      "ticker": "HO.PA",
-      "name": "Thales S.A.",
-      "weight": "0.001770797080",
-      "listings": [
-        "THLLY"
-      ]
-    },
-    {
-      "ticker": "EPI-A.ST",
-      "name": "Epiroc AB (publ)",
-      "weight": "0.001750296824",
-      "listings": [
-        "EPI-B.ST",
-        "EPOAY",
-        "EPOBY"
-      ]
-    },
-    {
-      "ticker": "NSIS-B.CO",
-      "name": "Novozymes A/S",
-      "weight": "0.001735806698",
-      "listings": [
-        "NVZMY"
-      ]
-    },
-    {
-      "ticker": "GEBN.SW",
-      "name": "Geberit AG",
-      "weight": "0.001728215352",
-      "listings": [
-        "GBERY"
-      ]
-    },
-    {
-      "ticker": "LDO.MI",
-      "name": "Leonardo S.p.a.",
-      "weight": "0.001716936747",
-      "listings": [
-        "FINMY"
-      ]
-    },
-    {
-      "ticker": "KNEBV.HE",
-      "name": "KONE Oyj",
-      "weight": "0.001707666998",
-      "listings": [
-        "KNYJY"
-      ]
-    },
-    {
-      "ticker": "HEXA-B.ST",
-      "name": "Hexagon AB (publ)",
-      "weight": "0.001699388152",
-      "listings": [
-        "HXGBY"
-      ]
-    },
-    {
-      "ticker": "IHG.L",
-      "name": "InterContinental Hotels Group PLC",
-      "weight": "0.001689236070",
-      "listings": [
-        "IHG"
-      ]
-    },
-    {
-      "ticker": "NN.AS",
-      "name": "NN Group N.V.",
-      "weight": "0.001682953994",
-      "listings": [
-        "NNGRY"
-      ]
-    },
-    {
-      "ticker": "SHB-A.ST",
-      "name": "Svenska Handelsbanken AB (publ)",
-      "weight": "0.001681237766",
-      "listings": [
-        "SVNLY"
-      ]
-    },
-    {
-      "ticker": "NXT.L",
-      "name": "NEXT plc",
-      "weight": "0.001679634992",
-      "listings": [
-        "NXGPY"
-      ]
-    },
-    {
-      "ticker": "LGEN.L",
-      "name": "Legal & General Group Plc",
-      "weight": "0.001650699336",
-      "listings": [
-        "LGGNY"
-      ]
-    },
-    {
-      "ticker": "PST.MI",
-      "name": "Poste Italiane S.p.A.",
-      "weight": "0.001616210029",
-      "listings": [
-        "PSTEY"
-      ]
-    },
-    {
-      "ticker": "AENA.MC",
-      "name": "Aena S.M.E., S.A.",
-      "weight": "0.001608806371",
-      "listings": [
-        "ANYYY"
-      ]
-    },
-    {
-      "ticker": "BPE.MI",
-      "name": "BPER Banca SpA",
-      "weight": "0.001599168218",
-      "listings": [
-        "BPXXY"
-      ]
-    },
-    {
-      "ticker": "WKL.AS",
-      "name": "Wolters Kluwer N.V.",
-      "weight": "0.001597205706",
-      "listings": [
-        "WTKWY"
-      ]
-    },
-    {
-      "ticker": "MRK.DE",
-      "name": "Merck KGaA",
-      "weight": "0.001592500620",
-      "listings": [
-        "MKKGY"
-      ]
-    },
-    {
-      "ticker": "DTG.DE",
-      "name": "Daimler Truck Holding AG",
-      "weight": "0.001589742991",
-      "listings": [
-        "DTRUY"
-      ]
+      "ticker": "GRMN",
+      "name": "Garmin",
+      "weight": "0.002914325024",
+      "market_cap": 53083701248,
+      "float_factor": 0.8531
     },
     {
-      "ticker": "SCHP.SW",
-      "name": "Schindler Holding AG",
-      "weight": "0.001587289224",
+      "ticker": "RKT.L",
+      "name": "Reckitt Benckiser Group plc",
+      "weight": "0.002903740267",
+      "market_cap": 45297239698,
+      "float_factor": 0.9961,
       "listings": [
-        "SCHN.SW",
-        "SHNDY"
+        "RBGLY"
+      ],
+      "otc": [
+        "RBGLY"
       ]
     },
     {
-      "ticker": "SAAB-B.ST",
-      "name": "Saab AB (publ)",
-      "weight": "0.001582731544",
+      "ticker": "EOAN.DE",
+      "name": "E.ON SE",
+      "weight": "0.002857470194",
+      "market_cap": 54237152828,
+      "float_factor": 0.8187,
       "listings": [
-        "SAABY"
+        "EONGY"
+      ],
+      "otc": [
+        "EONGY"
       ]
     },
     {
-      "ticker": "FRE.DE",
-      "name": "Fresenius SE & Co. KGaA",
-      "weight": "0.001577721829",
+      "ticker": "ENI.MI",
+      "name": "Eni S.p.A.",
+      "weight": "0.002808419934",
+      "market_cap": 71781040128,
+      "float_factor": 0.608,
       "listings": [
-        "FSNUY"
+        "E"
       ]
     },
     {
-      "ticker": "CAP.PA",
-      "name": "Capgemini SE",
-      "weight": "0.001550861627",
+      "ticker": "AAL.L",
+      "name": "Anglo American plc",
+      "weight": "0.002752404302",
+      "market_cap": 48156139917,
+      "float_factor": 0.8881,
       "listings": [
-        "CGEMY"
+        "NGLOY"
+      ],
+      "otc": [
+        "NGLOY"
       ]
     },
     {
-      "ticker": "HEI.DE",
-      "name": "Heidelberg Materials AG",
-      "weight": "0.001547475688",
+      "ticker": "TSCO.L",
+      "name": "Tesco PLC",
+      "weight": "0.002711775329",
+      "market_cap": 43423387523,
+      "float_factor": 0.9704,
       "listings": [
-        "HDLMY"
+        "TSCDY"
+      ],
+      "otc": [
+        "TSCDY"
       ]
     },
     {
-      "ticker": "PHIA.AS",
-      "name": "Koninklijke Philips N.V.",
-      "weight": "0.001545856988",
+      "ticker": "SDZ.SW",
+      "name": "Sandoz Group AG",
+      "weight": "0.002709649468",
+      "market_cap": 42104757497,
+      "float_factor": 1.0,
       "listings": [
-        "PHG"
+        "SDZNY"
+      ],
+      "otc": [
+        "SDZNY"
       ]
     },
     {
-      "ticker": "SGSN.SW",
-      "name": "SGS SA",
-      "weight": "0.001540445306",
+      "ticker": "SSE.L",
+      "name": "SSE plc",
+      "weight": "0.002673009185",
+      "market_cap": 41965427654,
+      "float_factor": 0.9898,
       "listings": [
-        "SGSOY"
+        "SSEZY"
+      ],
+      "otc": [
+        "SSEZY"
       ]
     },
     {
       "ticker": "SCMN.SW",
       "name": "Swisscom AG",
-      "weight": "0.001540395294",
+      "weight": "0.002657105074",
+      "market_cap": 41295711896,
+      "float_factor": 0.9998,
       "listings": [
+        "SCMWY"
+      ],
+      "otc": [
         "SCMWY"
       ]
     },
     {
-      "ticker": "LISN.SW",
-      "name": "Chocoladefabriken Lindt & Sprüngli AG",
-      "weight": "0.001523236054",
+      "ticker": "HLN.L",
+      "name": "Haleon plc",
+      "weight": "0.002655577160",
+      "market_cap": 41264537600,
+      "float_factor": 1.0,
       "listings": [
-        "LISP.SW",
-        "CHLSY"
+        "HLN"
       ]
     },
     {
-      "ticker": "HEN3.DE",
-      "name": "Henkel AG & Co. KGaA",
-      "weight": "0.001519507821",
+      "ticker": "DSV.CO",
+      "name": "DSV A/S",
+      "weight": "0.002654821811",
+      "market_cap": 50102048307,
+      "float_factor": 0.8234,
       "listings": [
-        "HEN.DE",
-        "HENKY",
-        "HENOY"
+        "DSDVY",
+        "DSV.VI"
+      ],
+      "otc": [
+        "DSDVY"
       ]
     },
     {
-      "ticker": "MAERSK-B.CO",
-      "name": "A.P. Møller - Mærsk A/S",
-      "weight": "0.001502782623",
+      "ticker": "CABK.MC",
+      "name": "CaixaBank, S.A.",
+      "weight": "0.002625763948",
+      "market_cap": 81365085721,
+      "float_factor": 0.5015,
       "listings": [
-        "MAERSK-A.CO",
-        "AMKBY"
+        "CAIXY"
+      ],
+      "otc": [
+        "CAIXY"
       ]
     },
     {
-      "ticker": "BMW.DE",
-      "name": "Bayerische Motoren Werke Aktiengesellschaft",
-      "weight": "0.001485622038",
+      "ticker": "RHM.DE",
+      "name": "Rheinmetall AG",
+      "weight": "0.002612022044",
+      "market_cap": 40698658270,
+      "float_factor": 0.9973,
       "listings": [
-        "BMWKY"
+        "RNMBY",
+        "RHM.F"
+      ],
+      "otc": [
+        "RNMBY"
       ]
     },
     {
-      "ticker": "ACS.MC",
-      "name": "ACS, Actividades de Construcción y Servicios, S.A.",
-      "weight": "0.001477729519",
+      "ticker": "RWE.DE",
+      "name": "RWE Aktiengesellschaft",
+      "weight": "0.002597748233",
+      "market_cap": 49093973781,
+      "float_factor": 0.8222,
       "listings": [
-        "ACSAY"
+        "RWEOY"
+      ],
+      "otc": [
+        "RWEOY"
       ]
     },
     {
-      "ticker": "HBAN.SW",
-      "name": "Helvetia Baloise Holding AG",
-      "weight": "0.001469790099",
+      "ticker": "ASSA-B.ST",
+      "name": "ASSA ABLOY AB (publ)",
+      "weight": "0.002504833400",
+      "market_cap": 42473364882,
+      "float_factor": 0.9164,
       "listings": [
-        "HLVTY"
+        "ASAZY"
+      ],
+      "otc": [
+        "ASAZY"
       ]
     },
     {
-      "ticker": "MTX.DE",
-      "name": "MTU Aero Engines AG",
-      "weight": "0.001452023763",
+      "ticker": "UCB.BR",
+      "name": "UCB SA",
+      "weight": "0.002493038097",
+      "market_cap": 61401905741,
+      "float_factor": 0.6309,
       "listings": [
-        "MTUAY"
+        "UCBJY",
+        "UCB.VI"
+      ],
+      "otc": [
+        "UCBJY"
       ]
     },
     {
-      "ticker": "BIRG.IR",
-      "name": "Bank of Ireland Group plc",
-      "weight": "0.001451681916",
+      "ticker": "EBS.VI",
+      "name": "Erste Group Bank AG",
+      "weight": "0.002478751540",
+      "market_cap": 44439814361,
+      "float_factor": 0.8667,
       "listings": [
-        "BKRIY"
+        "EBKDY",
+        "EBO.F"
+      ],
+      "otc": [
+        "EBKDY"
       ]
     },
     {
-      "ticker": "VACN.SW",
-      "name": "VAT Group AG",
-      "weight": "0.001427308416",
+      "ticker": "EXPN.L",
+      "name": "Experian plc",
+      "weight": "0.002456229429",
+      "market_cap": 38166908928,
+      "float_factor": 1.0,
       "listings": [
-        "VACNY"
+        "EXPGY",
+        "EXPGF"
+      ],
+      "otc": [
+        "EXPGY",
+        "EXPGF"
       ]
     },
     {
-      "ticker": "HNR1.DE",
-      "name": "Hannover Rück SE",
-      "weight": "0.001402657317",
+      "ticker": "LR.PA",
+      "name": "Legrand SA",
+      "weight": "0.002366903221",
+      "market_cap": 37101153738,
+      "float_factor": 0.9913,
       "listings": [
-        "HVRRY"
-      ]
-    },
-    {
-      "ticker": "SAB.MC",
-      "name": "Banco de Sabadell, S.A.",
-      "weight": "0.001377594477",
-      "listings": [
-        "BNDSY"
-      ]
-    },
-    {
-      "ticker": "DSY.PA",
-      "name": "Dassault Systèmes SE",
-      "weight": "0.001346845604",
-      "listings": [
-        "DASTY"
-      ]
-    },
-    {
-      "ticker": "KPN.AS",
-      "name": "Koninklijke KPN N.V.",
-      "weight": "0.001314198653",
-      "listings": [
-        "KKPNY"
-      ]
-    },
-    {
-      "ticker": "VOW3.DE",
-      "name": "Volkswagen AG",
-      "weight": "0.001312653694",
-      "listings": [
-        "VOW.DE",
-        "VWAGY",
-        "VWAPY"
-      ]
-    },
-    {
-      "ticker": "UMG.AS",
-      "name": "Universal Music Group N.V.",
-      "weight": "0.001294904569",
-      "listings": [
-        "UNVGY"
-      ]
-    },
-    {
-      "ticker": "HLMA.L",
-      "name": "Halma plc",
-      "weight": "0.001287135938",
-      "listings": [
-        "HALMY"
-      ]
-    },
-    {
-      "ticker": "SHL.DE",
-      "name": "Siemens Healthineers AG",
-      "weight": "0.001261509620",
-      "listings": [
-        "SMMNY"
-      ]
-    },
-    {
-      "ticker": "BAER.SW",
-      "name": "Julius Bär Gruppe AG",
-      "weight": "0.001256433236",
-      "listings": [
-        "JBAXY"
-      ]
-    },
-    {
-      "ticker": "NTGY.MC",
-      "name": "Naturgy Energy Group, S.A.",
-      "weight": "0.001249395717",
-      "listings": [
-        "GASNY"
-      ]
-    },
-    {
-      "ticker": "ENX.PA",
-      "name": "Euronext N.V.",
-      "weight": "0.001247242823",
-      "listings": [
-        "ERNXY"
-      ]
-    },
-    {
-      "ticker": "KRZ.IR",
-      "name": "Kerry Group plc",
-      "weight": "0.001244453611",
-      "listings": [
-        "KRYAY"
-      ]
-    },
-    {
-      "ticker": "PGHN.SW",
-      "name": "Partners Group Holding AG",
-      "weight": "0.001237422595",
-      "listings": [
-        "PGPHF"
-      ]
-    },
-    {
-      "ticker": "KOG.OL",
-      "name": "Kongsberg Gruppen ASA",
-      "weight": "0.001214411346",
-      "listings": [
-        "KBGGY"
-      ]
-    },
-    {
-      "ticker": "SOON.SW",
-      "name": "Sonova Holding AG",
-      "weight": "0.001211226275",
-      "listings": [
-        "SONVY"
-      ]
-    },
-    {
-      "ticker": "ESSITY-B.ST",
-      "name": "Essity AB (publ)",
-      "weight": "0.001201751747",
-      "listings": [
-        "ETTYF"
-      ]
-    },
-    {
-      "ticker": "EDP.LS",
-      "name": "EDP, S.A.",
-      "weight": "0.001200591579",
-      "listings": [
-        "EDPFY"
-      ]
-    },
-    {
-      "ticker": "CLNX.MC",
-      "name": "Cellnex Telecom, S.A.",
-      "weight": "0.001192655520",
-      "listings": [
-        "CLLNY"
-      ]
-    },
-    {
-      "ticker": "BT-A.L",
-      "name": "BT Group plc",
-      "weight": "0.001171787583",
-      "listings": [
-        "BTGOF"
-      ]
-    },
-    {
-      "ticker": "BAMI.MI",
-      "name": "Banco BPM S.p.A.",
-      "weight": "0.001171279992",
-      "listings": [
-        "BNNCY"
-      ]
-    },
-    {
-      "ticker": "ALFA.ST",
-      "name": "Alfa Laval AB (publ)",
-      "weight": "0.001168165704",
-      "listings": [
-        "ALFVY"
-      ]
-    },
-    {
-      "ticker": "KRX.IR",
-      "name": "Kingspan Group plc",
-      "weight": "0.001162460300",
-      "listings": [
-        "KGSPY"
-      ]
-    },
-    {
-      "ticker": "EQT.ST",
-      "name": "EQT AB (publ)",
-      "weight": "0.001150545063",
-      "listings": [
-        "EQBBF"
-      ]
-    },
-    {
-      "ticker": "ACA.PA",
-      "name": "Crédit Agricole S.A.",
-      "weight": "0.001131279305",
-      "listings": [
-        "CRARY"
-      ]
-    },
-    {
-      "ticker": "ELE.MC",
-      "name": "Endesa, S.A.",
-      "weight": "0.001118591419",
-      "listings": [
-        "ELEZY"
-      ]
-    },
-    {
-      "ticker": "SGRO.L",
-      "name": "SEGRO Plc",
-      "weight": "0.001106081300",
-      "listings": [
-        "SEGXF"
-      ]
-    },
-    {
-      "ticker": "INF.L",
-      "name": "Informa plc",
-      "weight": "0.001105529406",
-      "listings": [
-        "IFJPY"
+        "LGRDY"
+      ],
+      "otc": [
+        "LGRDY"
       ]
     },
     {
       "ticker": "ANTO.L",
       "name": "Antofagasta plc",
-      "weight": "0.001105143507",
+      "weight": "0.002362248105",
+      "market_cap": 36706549977,
+      "float_factor": 1.0,
       "listings": [
+        "ANFTY"
+      ],
+      "otc": [
         "ANFTY"
       ]
     },
     {
-      "ticker": "INDU-C.ST",
-      "name": "AB Industrivärden (publ)",
-      "weight": "0.001104210394",
+      "ticker": "SGO.PA",
+      "name": "Compagnie de Saint-Gobain S.A.",
+      "weight": "0.002332746781",
+      "market_cap": 39179418682,
+      "float_factor": 0.9252,
       "listings": [
-        "INDU-A.ST",
-        "IDDTF",
-        "IDTVF"
+        "CODYY"
+      ],
+      "otc": [
+        "CODYY"
       ]
     },
     {
-      "ticker": "KNIN.SW",
-      "name": "Kuehne + Nagel International AG",
-      "weight": "0.001100194167",
+      "ticker": "SIKA.SW",
+      "name": "Sika AG",
+      "weight": "0.002294435176",
+      "market_cap": 35709595503,
+      "float_factor": 0.9984,
       "listings": [
-        "KHNGY"
+        "SXYAY"
+      ],
+      "otc": [
+        "SXYAY"
       ]
     },
     {
-      "ticker": "ETE.AT",
-      "name": "National Bank of Greece S.A.",
-      "weight": "0.001098239241",
+      "ticker": "LDO.MI",
+      "name": "Leonardo S.p.a.",
+      "weight": "0.002274807986",
+      "market_cap": 35371762230,
+      "float_factor": 0.9993,
       "listings": [
-        "NBGRY"
+        "FINMY"
+      ],
+      "otc": [
+        "FINMY"
       ]
     },
     {
-      "ticker": "UNI.MI",
-      "name": "Unipol Assicurazioni S.p.A.",
-      "weight": "0.001087253648",
+      "ticker": "ALC.SW",
+      "name": "Alcon Inc.",
+      "weight": "0.002273804300",
+      "market_cap": 35424694272,
+      "float_factor": 0.9974,
       "listings": [
-        "UFGSY"
+        "ALC"
       ]
     },
     {
-      "ticker": "UU.L",
-      "name": "United Utilities Group PLC",
-      "weight": "0.001085873742",
+      "ticker": "IMB.L",
+      "name": "Imperial Brands PLC",
+      "weight": "0.002257847034",
+      "market_cap": 35345180508,
+      "float_factor": 0.9926,
       "listings": [
-        "UUGRY"
+        "IMBBY"
+      ],
+      "otc": [
+        "IMBBY"
       ]
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden AB (publ)",
-      "weight": "0.001074678211",
+      "ticker": "VOD.L",
+      "name": "Vodafone Group Public Limited Company",
+      "weight": "0.002205407229",
+      "market_cap": 34269427712,
+      "float_factor": 1.0,
       "listings": [
-        "BDNNY"
+        "VOD"
       ]
     },
     {
-      "ticker": "TRN.MI",
-      "name": "Terna S.p.A.",
-      "weight": "0.001069320894",
+      "ticker": "NOKIA.HE",
+      "name": "Nokia Oyj",
+      "weight": "0.002168643891",
+      "market_cap": 42272247808,
+      "float_factor": 0.7972,
       "listings": [
-        "TEZNY"
+        "NOK"
       ]
     },
     {
-      "ticker": "TEF.MC",
-      "name": "Telefónica, S.A.",
-      "weight": "0.001056727393",
+      "ticker": "AD.AS",
+      "name": "Koninklijke Ahold Delhaize N.V.",
+      "weight": "0.002145627897",
+      "market_cap": 34046711558,
+      "float_factor": 0.9793,
       "listings": [
-        "TELFY"
+        "ADRNY"
+      ],
+      "otc": [
+        "ADRNY"
       ]
     },
     {
-      "ticker": "FBK.MI",
-      "name": "FinecoBank Banca Fineco S.p.A.",
-      "weight": "0.001050460795",
+      "ticker": "SAND.ST",
+      "name": "Sandvik AB (publ)",
+      "weight": "0.002139659579",
+      "market_cap": 40730357150,
+      "float_factor": 0.8163,
       "listings": [
-        "FNBKY"
+        "SDVKY"
+      ],
+      "otc": [
+        "SDVKY"
       ]
     },
     {
-      "ticker": "RI.PA",
-      "name": "Pernod Ricard SA",
-      "weight": "0.001037593946",
+      "ticker": "DANSKE.CO",
+      "name": "Danske Bank A/S",
+      "weight": "0.002135134821",
+      "market_cap": 42036997086,
+      "float_factor": 0.7892,
       "listings": [
-        "PRNDY"
+        "DNKEY",
+        "DANS.VI"
+      ],
+      "otc": [
+        "DNKEY"
       ]
     },
     {
-      "ticker": "WRT1V.HE",
-      "name": "Wärtsilä Oyj Abp",
-      "weight": "0.001031625110",
+      "ticker": "SWED-A.ST",
+      "name": "Swedbank AB (publ)",
+      "weight": "0.002118343490",
+      "market_cap": 43247528672,
+      "float_factor": 0.7611,
       "listings": [
-        "WRTBY"
+        "SWDBY"
+      ],
+      "otc": [
+        "SWDBY"
       ]
     },
     {
-      "ticker": "LOGN.SW",
-      "name": "Logitech International S.A.",
-      "weight": "0.001030514295",
+      "ticker": "G.MI",
+      "name": "Assicurazioni Generali S.p.A.",
+      "weight": "0.002117995693",
+      "market_cap": 70502751936,
+      "float_factor": 0.4668,
       "listings": [
-        "LOGI"
+        "ARZGY"
+      ],
+      "otc": [
+        "ARZGY"
       ]
     },
     {
-      "ticker": "SGE.L",
-      "name": "The Sage Group plc",
-      "weight": "0.001005399434",
+      "ticker": "GMAB.CO",
+      "name": "Genmab A/S",
+      "weight": "0.002115024336",
+      "market_cap": 34438033408,
+      "float_factor": 0.9543,
       "listings": [
-        "SGPYY"
+        "GMAB"
       ]
     },
     {
-      "ticker": "SRG.MI",
-      "name": "Snam S.p.A.",
-      "weight": "0.001000443917",
+      "ticker": "PRY.MI",
+      "name": "Prysmian S.p.A.",
+      "weight": "0.002111385897",
+      "market_cap": 32816409600,
+      "float_factor": 0.9998,
       "listings": [
-        "SNMRY"
+        "PRYMY"
+      ],
+      "otc": [
+        "PRYMY"
       ]
     },
     {
-      "ticker": "SY1.DE",
-      "name": "Symrise AG",
-      "weight": "0.001000369869",
+      "ticker": "IR",
+      "name": "Ingersoll Rand",
+      "weight": "0.002095451703",
+      "market_cap": 32664721408,
+      "float_factor": 0.9968
+    },
+    {
+      "ticker": "WTW",
+      "name": "Willis Towers Watson",
+      "weight": "0.002068315221",
+      "market_cap": 32298735616,
+      "float_factor": 0.9951
+    },
+    {
+      "ticker": "ASM.AS",
+      "name": "ASM International NV",
+      "weight": "0.001987949114",
+      "market_cap": 32427773335,
+      "float_factor": 0.9526,
       "listings": [
-        "SYIEY"
+        "ASMIY"
+      ],
+      "otc": [
+        "ASMIY"
       ]
     },
     {
-      "ticker": "BG.VI",
-      "name": "BAWAG Group AG",
-      "weight": "0.000998838774",
+      "ticker": "SLHN.SW",
+      "name": "Swiss Life Holding AG",
+      "weight": "0.001972959522",
+      "market_cap": 30764319465,
+      "float_factor": 0.9965,
       "listings": [
-        "BAWAY"
+        "SZLMY"
+      ],
+      "otc": [
+        "SZLMY"
       ]
     },
     {
-      "ticker": "KER.PA",
-      "name": "Kering SA",
-      "weight": "0.000998756257",
+      "ticker": "FER.MC",
+      "name": "Ferrovial N.V.",
+      "weight": "0.001949146242",
+      "market_cap": 43886863208,
+      "float_factor": 0.6901,
       "listings": [
-        "PPRUY"
+        "FER"
       ]
     },
     {
-      "ticker": "BESI.AS",
-      "name": "BE Semiconductor Industries N.V.",
-      "weight": "0.000981058509",
+      "ticker": "REP.MC",
+      "name": "Repsol, S.A.",
+      "weight": "0.001909909214",
+      "market_cap": 29677737016,
+      "float_factor": 1.0,
       "listings": [
-        "BESIY"
+        "REPYY"
+      ],
+      "otc": [
+        "REPYY"
       ]
     },
     {
-      "ticker": "ADM.L",
-      "name": "Admiral Group plc",
-      "weight": "0.000980157318",
+      "ticker": "ADS.DE",
+      "name": "adidas AG",
+      "weight": "0.001903935024",
+      "market_cap": 30058258147,
+      "float_factor": 0.9843,
       "listings": [
-        "AMIGY"
+        "ADDYY"
+      ],
+      "otc": [
+        "ADDYY"
       ]
     },
     {
-      "ticker": "NESTE.HE",
-      "name": "Neste Oyj",
-      "weight": "0.000977760886",
+      "ticker": "GALD.SW",
+      "name": "Galderma Group AG",
+      "weight": "0.001885127329",
+      "market_cap": 52036976770,
+      "float_factor": 0.5629,
       "listings": [
-        "NTOIY"
+        "GALDY"
+      ],
+      "otc": [
+        "GALDY"
       ]
     },
     {
-      "ticker": "METSO.HE",
-      "name": "Metso Oyj",
-      "weight": "0.000976231558",
+      "ticker": "DSY.PA",
+      "name": "Dassault Systèmes SE",
+      "weight": "0.001883284025",
+      "market_cap": 31920676883,
+      "float_factor": 0.9168,
       "listings": [
-        "OUKPY"
+        "DASTY"
+      ],
+      "otc": [
+        "DASTY"
       ]
     },
     {
-      "ticker": "UPM.HE",
-      "name": "UPM-Kymmene Oyj",
-      "weight": "0.000971197058",
+      "ticker": "ORA.PA",
+      "name": "Orange S.A.",
+      "weight": "0.001873012342",
+      "market_cap": 45253174275,
+      "float_factor": 0.6431,
       "listings": [
-        "UPMMY"
+        "ORANY"
+      ],
+      "otc": [
+        "ORANY"
+      ]
+    },
+    {
+      "ticker": "RPRX",
+      "name": "Royalty Pharma",
+      "weight": "0.001861943319",
+      "market_cap": 39783538688,
+      "float_factor": 0.7272
+    },
+    {
+      "ticker": "PRU.L",
+      "name": "Prudential plc",
+      "weight": "0.001856862051",
+      "market_cap": 28853446656,
+      "float_factor": 1.0,
+      "listings": [
+        "PUK"
+      ]
+    },
+    {
+      "ticker": "SEB-A.ST",
+      "name": "Skandinaviska Enskilda Banken AB (publ)",
+      "weight": "0.001842246845",
+      "market_cap": 38152495965,
+      "float_factor": 0.7503,
+      "listings": [
+        "SVKEF"
+      ],
+      "otc": [
+        "SVKEF"
+      ]
+    },
+    {
+      "ticker": "DSFIR.AS",
+      "name": "DSM-Firmenich AG",
+      "weight": "0.001839178937",
+      "market_cap": 30980010535,
+      "float_factor": 0.9225,
+      "listings": [
+        "DSFIY"
+      ],
+      "otc": [
+        "DSFIY"
+      ]
+    },
+    {
+      "ticker": "ERIC-B.ST",
+      "name": "Telefonaktiebolaget LM Ericsson (publ)",
+      "weight": "0.001826571150",
+      "market_cap": 32475744256,
+      "float_factor": 0.874,
+      "listings": [
+        "ERIC"
       ]
     },
     {
       "ticker": "RYA.IR",
       "name": "Ryanair Holdings plc",
-      "weight": "0.000962942446",
+      "weight": "0.001821254104",
+      "market_cap": 30837190656,
+      "float_factor": 0.9177,
       "listings": [
         "RYAAY"
       ]
     },
     {
-      "ticker": "DPLM.L",
-      "name": "Diploma PLC",
-      "weight": "0.000955908415",
+      "ticker": "AMS.MC",
+      "name": "Amadeus IT Group, S.A.",
+      "weight": "0.001807729443",
+      "market_cap": 28093072753,
+      "float_factor": 0.9999,
       "listings": [
-        "DPMAY"
+        "AMADY"
+      ],
+      "otc": [
+        "AMADY"
       ]
     },
     {
-      "ticker": "VNA.DE",
-      "name": "Vonovia SE",
-      "weight": "0.000949791642",
+      "ticker": "MBG.DE",
+      "name": "Mercedes-Benz Group AG",
+      "weight": "0.001807205836",
+      "market_cap": 37592550035,
+      "float_factor": 0.747,
       "listings": [
-        "VONOY"
+        "MBGYY"
+      ],
+      "otc": [
+        "MBGYY"
       ]
     },
     {
-      "ticker": "ASRNL.AS",
-      "name": "ASR Nederland N.V.",
-      "weight": "0.000946618093",
+      "ticker": "AV.L",
+      "name": "Aviva plc",
+      "weight": "0.001779795888",
+      "market_cap": 28098443355,
+      "float_factor": 0.9843,
       "listings": [
-        "ARNNY"
+        "AVVIY"
+      ],
+      "otc": [
+        "AVVIY"
       ]
     },
     {
-      "ticker": "STMN.SW",
-      "name": "Straumann Holding AG",
-      "weight": "0.000943402917",
+      "ticker": "PHIA.AS",
+      "name": "Koninklijke Philips N.V.",
+      "weight": "0.001768035542",
+      "market_cap": 27490506752,
+      "float_factor": 0.9994,
       "listings": [
-        "SAUHY"
+        "PHG"
       ]
     },
     {
-      "ticker": "SN.L",
-      "name": "Smith & Nephew plc",
-      "weight": "0.000938805089",
+      "ticker": "EQT.ST",
+      "name": "EQT AB (publ)",
+      "weight": "0.001756583245",
+      "market_cap": 34557019729,
+      "float_factor": 0.7899,
       "listings": [
-        "SNN"
+        "EQBBF"
+      ],
+      "otc": [
+        "EQBBF"
+      ]
+    },
+    {
+      "ticker": "MAERSK-B.CO",
+      "name": "A.P. Møller - Mærsk A/S",
+      "weight": "0.001734255326",
+      "market_cap": 43063458126,
+      "float_factor": 0.6258,
+      "listings": [
+        "MAERSK-A.CO",
+        "AMKBY"
+      ],
+      "otc": [
+        "AMKBY"
+      ]
+    },
+    {
+      "ticker": "PUB.PA",
+      "name": "Publicis Groupe S.A.",
+      "weight": "0.001731247276",
+      "market_cap": 28441053832,
+      "float_factor": 0.9459,
+      "listings": [
+        "PUBGY"
+      ],
+      "otc": [
+        "PUBGY"
+      ]
+    },
+    {
+      "ticker": "STMMI.MI",
+      "name": "STMicroelectronics N.V.",
+      "weight": "0.001713333826",
+      "market_cap": 36835864576,
+      "float_factor": 0.7228,
+      "listings": [
+        "STM"
+      ]
+    },
+    {
+      "ticker": "HO.PA",
+      "name": "Thales S.A.",
+      "weight": "0.001703289463",
+      "market_cap": 60630817854,
+      "float_factor": 0.4365,
+      "listings": [
+        "THLLY"
+      ],
+      "otc": [
+        "THLLY"
+      ]
+    },
+    {
+      "ticker": "ML.PA",
+      "name": "Compagnie Générale des Établissements Michelin Société en commandite par actions",
+      "weight": "0.001696061772",
+      "market_cap": 26354799935,
+      "float_factor": 1.0,
+      "listings": [
+        "MGDDY"
+      ],
+      "otc": [
+        "MGDDY"
+      ]
+    },
+    {
+      "ticker": "KBC.BR",
+      "name": "KBC Group NV",
+      "weight": "0.001690088643",
+      "market_cap": 46387630080,
+      "float_factor": 0.5661,
+      "listings": [
+        "KBCSY",
+        "KBCSF"
+      ],
+      "otc": [
+        "KBCSY",
+        "KBCSF"
+      ]
+    },
+    {
+      "ticker": "SAAB-B.ST",
+      "name": "Saab AB (publ)",
+      "weight": "0.001654306786",
+      "market_cap": 37063275574,
+      "float_factor": 0.6936,
+      "listings": [
+        "SAABY"
+      ],
+      "otc": [
+        "SAABY"
+      ]
+    },
+    {
+      "ticker": "HEXA-B.ST",
+      "name": "Hexagon AB (publ)",
+      "weight": "0.001627720966",
+      "market_cap": 27278462913,
+      "float_factor": 0.9272,
+      "listings": [
+        "HXGBY"
+      ],
+      "otc": [
+        "HXGBY"
+      ]
+    },
+    {
+      "ticker": "HEI.DE",
+      "name": "Heidelberg Materials AG",
+      "weight": "0.001621695573",
+      "market_cap": 35550966643,
+      "float_factor": 0.7088,
+      "listings": [
+        "HDLMY"
+      ],
+      "otc": [
+        "HDLMY"
+      ]
+    },
+    {
+      "ticker": "IHG.L",
+      "name": "InterContinental Hotels Group PLC",
+      "weight": "0.001618165928",
+      "market_cap": 26069889024,
+      "float_factor": 0.9645,
+      "listings": [
+        "IHG"
+      ]
+    },
+    {
+      "ticker": "SHB-A.ST",
+      "name": "Svenska Handelsbanken AB (publ)",
+      "weight": "0.001603400719",
+      "market_cap": 30448190120,
+      "float_factor": 0.8183,
+      "listings": [
+        "SVNLY"
+      ],
+      "otc": [
+        "SVNLY"
+      ]
+    },
+    {
+      "ticker": "ADYEN.AS",
+      "name": "Adyen N.V.",
+      "weight": "0.001586959718",
+      "market_cap": 27562962807,
+      "float_factor": 0.8947,
+      "listings": [
+        "ADYEY"
+      ],
+      "otc": [
+        "ADYEY"
+      ]
+    },
+    {
+      "ticker": "MT.AS",
+      "name": "ArcelorMittal S.A.",
+      "weight": "0.001567079291",
+      "market_cap": 44371681280,
+      "float_factor": 0.5488,
+      "listings": [
+        "MT"
+      ]
+    },
+    {
+      "ticker": "STE",
+      "name": "Steris",
+      "weight": "0.001563965664",
+      "market_cap": 24405909504,
+      "float_factor": 0.9957
+    },
+    {
+      "ticker": "AER",
+      "name": "AerCap Holdings N.V.",
+      "weight": "0.001563698369",
+      "market_cap": 26096240640,
+      "float_factor": 0.9311
+    },
+    {
+      "ticker": "HEIA.AS",
+      "name": "Heineken N.V.",
+      "weight": "0.001545543389",
+      "market_cap": 51780418729,
+      "float_factor": 0.4638,
+      "listings": [
+        "HEIO.AS",
+        "HEINY",
+        "HKHHY"
+      ],
+      "otc": [
+        "HEINY",
+        "HKHHY"
+      ]
+    },
+    {
+      "ticker": "DTG.DE",
+      "name": "Daimler Truck Holding AG",
+      "weight": "0.001527423986",
+      "market_cap": 36894725856,
+      "float_factor": 0.6433,
+      "listings": [
+        "DTRUY",
+        "DTG.F"
+      ],
+      "otc": [
+        "DTRUY"
+      ]
+    },
+    {
+      "ticker": "ROIV",
+      "name": "Roivant Sciences",
+      "weight": "0.001525821180",
+      "market_cap": 31656089600,
+      "float_factor": 0.749
+    },
+    {
+      "ticker": "KNEBV.HE",
+      "name": "KONE Oyj",
+      "weight": "0.001506337934",
+      "market_cap": 34321199214,
+      "float_factor": 0.682,
+      "listings": [
+        "KNYJY"
+      ],
+      "otc": [
+        "KNYJY"
+      ]
+    },
+    {
+      "ticker": "HEN3.DE",
+      "name": "Henkel AG & Co. KGaA",
+      "weight": "0.001493742787",
+      "market_cap": 38406691864,
+      "float_factor": 0.6043,
+      "listings": [
+        "HEN.DE",
+        "HENKY",
+        "HENOY"
+      ],
+      "otc": [
+        "HENKY",
+        "HENOY"
+      ]
+    },
+    {
+      "ticker": "SAMPO.HE",
+      "name": "Sampo Oyj",
+      "weight": "0.001474957997",
+      "market_cap": 28897400881,
+      "float_factor": 0.7931,
+      "listings": [
+        "SAXPY"
+      ],
+      "otc": [
+        "SAXPY"
+      ]
+    },
+    {
+      "ticker": "CCEP",
+      "name": "Coca-Cola Europacific Partners PLC",
+      "weight": "0.001469902225",
+      "market_cap": 51424342016,
+      "float_factor": 0.4442
+    },
+    {
+      "ticker": "A5G.IR",
+      "name": "AIB Group plc",
+      "weight": "0.001468284015",
+      "market_cap": 23102923832,
+      "float_factor": 0.9876,
+      "listings": [
+        "AIBGY"
+      ],
+      "otc": [
+        "AIBGY"
+      ]
+    },
+    {
+      "ticker": "FRE.DE",
+      "name": "Fresenius SE & Co. KGaA",
+      "weight": "0.001464130700",
+      "market_cap": 31211313930,
+      "float_factor": 0.7289,
+      "listings": [
+        "FSNUY"
+      ],
+      "otc": [
+        "FSNUY"
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "weight": "0.001459558909",
+      "market_cap": 167936491520,
+      "float_factor": 0.1351
+    },
+    {
+      "ticker": "WKL.AS",
+      "name": "Wolters Kluwer N.V.",
+      "weight": "0.001449149280",
+      "market_cap": 22518070971,
+      "float_factor": 1.0,
+      "listings": [
+        "WTKWY"
+      ],
+      "otc": [
+        "WTKWY"
+      ]
+    },
+    {
+      "ticker": "BMW.DE",
+      "name": "Bayerische Motoren Werke Aktiengesellschaft",
+      "weight": "0.001449105827",
+      "market_cap": 36595205862,
+      "float_factor": 0.6153,
+      "listings": [
+        "BMWKY"
+      ],
+      "otc": [
+        "BMWKY"
+      ]
+    },
+    {
+      "ticker": "EPI-A.ST",
+      "name": "Epiroc AB (publ)",
+      "weight": "0.001447175869",
+      "market_cap": 27154112568,
+      "float_factor": 0.8281,
+      "listings": [
+        "EPI-B.ST",
+        "EPOAY",
+        "EPOBY"
+      ],
+      "otc": [
+        "EPOAY",
+        "EPOBY"
+      ]
+    },
+    {
+      "ticker": "FTI",
+      "name": "TechnipFMC",
+      "weight": "0.001432094807",
+      "market_cap": 22552334336,
+      "float_factor": 0.9867
+    },
+    {
+      "ticker": "AENA.MC",
+      "name": "Aena S.M.E., S.A.",
+      "weight": "0.001418085350",
+      "market_cap": 46300689145,
+      "float_factor": 0.4759,
+      "listings": [
+        "ANYYY"
+      ],
+      "otc": [
+        "ANYYY"
+      ]
+    },
+    {
+      "ticker": "CAP.PA",
+      "name": "Capgemini SE",
+      "weight": "0.001416239917",
+      "market_cap": 22006698281,
+      "float_factor": 1.0,
+      "listings": [
+        "CGEMY"
+      ],
+      "otc": [
+        "CGEMY"
+      ]
+    },
+    {
+      "ticker": "VIE.PA",
+      "name": "Veolia Environnement SA",
+      "weight": "0.001411415490",
+      "market_cap": 28389401029,
+      "float_factor": 0.7725,
+      "listings": [
+        "VEOEY"
+      ],
+      "otc": [
+        "VEOEY"
+      ]
+    },
+    {
+      "ticker": "DNB.OL",
+      "name": "DNB Bank ASA",
+      "weight": "0.001409815962",
+      "market_cap": 44681518189,
+      "float_factor": 0.4903,
+      "listings": [
+        "DNBBY"
+      ],
+      "otc": [
+        "DNBBY"
+      ]
+    },
+    {
+      "ticker": "NXT.L",
+      "name": "NEXT plc",
+      "weight": "0.001402717625",
+      "market_cap": 23005548607,
+      "float_factor": 0.9474,
+      "listings": [
+        "NXGPY"
+      ],
+      "otc": [
+        "NXGPY"
+      ]
+    },
+    {
+      "ticker": "GEBN.SW",
+      "name": "Geberit AG",
+      "weight": "0.001401010612",
+      "market_cap": 21859676540,
+      "float_factor": 0.9959,
+      "listings": [
+        "GBERY"
+      ],
+      "otc": [
+        "GBERY"
+      ]
+    },
+    {
+      "ticker": "VWS.CO",
+      "name": "Vestas Wind Systems A/S",
+      "weight": "0.001387884652",
+      "market_cap": 21566090895,
+      "float_factor": 1.0,
+      "listings": [
+        "VWDRY"
+      ],
+      "otc": [
+        "VWDRY"
+      ]
+    },
+    {
+      "ticker": "SCHP.SW",
+      "name": "Schindler Holding AG",
+      "weight": "0.001379907179",
+      "market_cap": 36516698566,
+      "float_factor": 0.5872,
+      "listings": [
+        "SCHN.SW",
+        "SHNDY"
+      ],
+      "otc": [
+        "SHNDY"
+      ]
+    },
+    {
+      "ticker": "MRK.DE",
+      "name": "Merck KGaA",
+      "weight": "0.001371230921",
+      "market_cap": 72048766606,
+      "float_factor": 0.2957,
+      "listings": [
+        "MKKGY"
+      ],
+      "otc": [
+        "MKKGY"
+      ]
+    },
+    {
+      "ticker": "BPE.MI",
+      "name": "BPER Banca SpA",
+      "weight": "0.001361110239",
+      "market_cap": 27015367995,
+      "float_factor": 0.7829,
+      "listings": [
+        "BPXXY"
+      ],
+      "otc": [
+        "BPXXY"
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "weight": "0.001355473581",
+      "market_cap": 24688744448,
+      "float_factor": 0.8531
+    },
+    {
+      "ticker": "MTX.DE",
+      "name": "MTU Aero Engines AG",
+      "weight": "0.001347551097",
+      "market_cap": 20939355007,
+      "float_factor": 1.0,
+      "listings": [
+        "MTUAY"
+      ],
+      "otc": [
+        "MTUAY"
+      ]
+    },
+    {
+      "ticker": "NN.AS",
+      "name": "NN Group N.V.",
+      "weight": "0.001342225071",
+      "market_cap": 21689362101,
+      "float_factor": 0.9616,
+      "listings": [
+        "NNGRY"
+      ],
+      "otc": [
+        "NNGRY"
+      ]
+    },
+    {
+      "ticker": "SOON.SW",
+      "name": "Sonova Holding AG",
+      "weight": "0.001342027156",
+      "market_cap": 20919414652,
+      "float_factor": 0.9969,
+      "listings": [
+        "SONVY"
+      ],
+      "otc": [
+        "SONVY"
+      ]
+    },
+    {
+      "ticker": "BMPS.MI",
+      "name": "Banca Monte dei Paschi di Siena S.p.A.",
+      "weight": "0.001326359551",
+      "market_cap": 34991618803,
+      "float_factor": 0.589,
+      "listings": [
+        "BMPSY"
+      ],
+      "otc": [
+        "BMPSY"
+      ]
+    },
+    {
+      "ticker": "SW",
+      "name": "Smurfit Westrock",
+      "weight": "0.001324150824",
+      "market_cap": 20729307136,
+      "float_factor": 0.9926
+    },
+    {
+      "ticker": "AMRZ",
+      "name": "Amrize",
+      "weight": "0.001300441510",
+      "market_cap": 22791675904,
+      "float_factor": 0.8866
+    },
+    {
+      "ticker": "SGSN.SW",
+      "name": "SGS SA",
+      "weight": "0.001297748117",
+      "market_cap": 23565507281,
+      "float_factor": 0.8557,
+      "listings": [
+        "SGSOY"
+      ],
+      "otc": [
+        "SGSOY"
+      ]
+    },
+    {
+      "ticker": "LGEN.L",
+      "name": "Legal & General Group Plc",
+      "weight": "0.001282619240",
+      "market_cap": 19930390525,
+      "float_factor": 1.0,
+      "listings": [
+        "LGGNY"
+      ],
+      "otc": [
+        "LGGNY"
+      ]
+    },
+    {
+      "ticker": "HBAN.SW",
+      "name": "Helvetia Baloise Holding AG",
+      "weight": "0.001275208283",
+      "market_cap": 25672056487,
+      "float_factor": 0.7719,
+      "listings": [
+        "HLVTY"
+      ],
+      "otc": [
+        "HLVTY"
+      ]
+    },
+    {
+      "ticker": "VOW3.DE",
+      "name": "Volkswagen AG",
+      "weight": "0.001273618464",
+      "market_cap": 34828989230,
+      "float_factor": 0.5682,
+      "listings": [
+        "VWAGY",
+        "VWAPY"
+      ],
+      "otc": [
+        "VWAGY",
+        "VWAPY"
+      ]
+    },
+    {
+      "ticker": "AMCR",
+      "name": "Amcor",
+      "weight": "0.001263835330",
+      "market_cap": 19716192256,
+      "float_factor": 0.9961
+    },
+    {
+      "ticker": "UMG.AS",
+      "name": "Universal Music Group N.V.",
+      "weight": "0.001254089412",
+      "market_cap": 34443721386,
+      "float_factor": 0.5658,
+      "listings": [
+        "UNVGY"
+      ],
+      "otc": [
+        "UNVGY"
       ]
     },
     {
       "ticker": "CARL-B.CO",
       "name": "Carlsberg A/S",
-      "weight": "0.000922217215",
+      "weight": "0.001242862420",
+      "market_cap": 19312616415,
+      "float_factor": 1.0,
       "listings": [
+        "CABGY"
+      ],
+      "otc": [
         "CABGY"
       ]
     },
     {
-      "ticker": "AKRBP.OL",
-      "name": "Aker BP ASA",
-      "weight": "0.000917136344",
+      "ticker": "CBK.DE",
+      "name": "Commerzbank AG",
+      "weight": "0.001223720368",
+      "market_cap": 36626634887,
+      "float_factor": 0.5192,
       "listings": [
-        "AKRBY"
+        "CRZBY",
+        "CBK.F"
+      ],
+      "otc": [
+        "CRZBY"
       ]
     },
     {
-      "ticker": "EUROB.AT",
-      "name": "Eurobank S.A.",
-      "weight": "0.000910890012",
+      "ticker": "HNR1.DE",
+      "name": "Hannover Rück SE",
+      "weight": "0.001223130445",
+      "market_cap": 38161342706,
+      "float_factor": 0.498,
       "listings": [
-        "ERBKY"
+        "HVRRY"
+      ],
+      "otc": [
+        "HVRRY"
+      ]
+    },
+    {
+      "ticker": "KRZ.IR",
+      "name": "Kerry Group plc",
+      "weight": "0.001200061642",
+      "market_cap": 18683601888,
+      "float_factor": 0.9981,
+      "listings": [
+        "KRYAY"
+      ],
+      "otc": [
+        "KRYAY"
+      ]
+    },
+    {
+      "ticker": "KPN.AS",
+      "name": "Koninklijke KPN N.V.",
+      "weight": "0.001184954741",
+      "market_cap": 18437505051,
+      "float_factor": 0.9987,
+      "listings": [
+        "KKPNY"
+      ],
+      "otc": [
+        "KKPNY"
+      ]
+    },
+    {
+      "ticker": "BIRG.IR",
+      "name": "Bank of Ireland Group plc",
+      "weight": "0.001167960392",
+      "market_cap": 18154173357,
+      "float_factor": 0.9997,
+      "listings": [
+        "BKRIY"
+      ],
+      "otc": [
+        "BKRIY"
+      ]
+    },
+    {
+      "ticker": "TEN.MI",
+      "name": "Tenaris S.A.",
+      "weight": "0.001162323584",
+      "market_cap": 28603092992,
+      "float_factor": 0.6314,
+      "listings": [
+        "TS"
+      ]
+    },
+    {
+      "ticker": "ABN.AS",
+      "name": "ABN AMRO Bank N.V.",
+      "weight": "0.001151851224",
+      "market_cap": 33021068232,
+      "float_factor": 0.542,
+      "listings": [
+        "AAVMY",
+        "ABMRF"
+      ],
+      "otc": [
+        "AAVMY",
+        "ABMRF"
+      ]
+    },
+    {
+      "ticker": "BABWF",
+      "name": "International Consolidated Airlines",
+      "weight": "0.001147677704",
+      "market_cap": 25006200832,
+      "float_factor": 0.7132,
+      "otc": [
+        "BABWF"
+      ]
+    },
+    {
+      "ticker": "NVT",
+      "name": "nVent Electric",
+      "weight": "0.001143195455",
+      "market_cap": 17854969856,
+      "float_factor": 0.9949
+    },
+    {
+      "ticker": "ASND",
+      "name": "Ascendis Pharma",
+      "weight": "0.001136010990",
+      "market_cap": 17718028288,
+      "float_factor": 0.9963
+    },
+    {
+      "ticker": "BAMI.MI",
+      "name": "Banco BPM S.p.A.",
+      "weight": "0.001125024485",
+      "market_cap": 21910511639,
+      "float_factor": 0.7979,
+      "listings": [
+        "BNNCY"
+      ],
+      "otc": [
+        "BNNCY"
+      ]
+    },
+    {
+      "ticker": "SOBI.ST",
+      "name": "Swedish Orphan Biovitrum AB (publ)",
+      "weight": "0.001104780286",
+      "market_cap": 17224338896,
+      "float_factor": 0.9967,
+      "listings": [
+        "SWOBY"
+      ],
+      "otc": [
+        "SWOBY"
+      ]
+    },
+    {
+      "ticker": "PST.MI",
+      "name": "Poste Italiane S.p.A.",
+      "weight": "0.001102257332",
+      "market_cap": 40843997353,
+      "float_factor": 0.4193,
+      "listings": [
+        "PSTEY"
+      ],
+      "otc": [
+        "PSTEY"
+      ]
+    },
+    {
+      "ticker": "SAB.MC",
+      "name": "Banco de Sabadell, S.A.",
+      "weight": "0.001098035872",
+      "market_cap": 17086535208,
+      "float_factor": 0.9986,
+      "listings": [
+        "BNDSY"
+      ],
+      "otc": [
+        "BNDSY"
+      ]
+    },
+    {
+      "ticker": "SHL.DE",
+      "name": "Siemens Healthineers AG",
+      "weight": "0.001090908131",
+      "market_cap": 52500699784,
+      "float_factor": 0.3229,
+      "listings": [
+        "SMMNY"
+      ],
+      "otc": [
+        "SMMNY"
+      ]
+    },
+    {
+      "ticker": "HLMA.L",
+      "name": "Halma plc",
+      "weight": "0.001089224360",
+      "market_cap": 17130168201,
+      "float_factor": 0.988,
+      "listings": [
+        "HALMY"
+      ],
+      "otc": [
+        "HALMY"
+      ]
+    },
+    {
+      "ticker": "EXO.AS",
+      "name": "Exor N.V.",
+      "weight": "0.001046788320",
+      "market_cap": 25438416863,
+      "float_factor": 0.6394,
+      "listings": [
+        "EXXRF"
+      ],
+      "otc": [
+        "EXXRF"
+      ]
+    },
+    {
+      "ticker": "ASRNL.AS",
+      "name": "ASR Nederland N.V.",
+      "weight": "0.001037570258",
+      "market_cap": 17155189150,
+      "float_factor": 0.9398,
+      "listings": [
+        "ARNNY"
+      ],
+      "otc": [
+        "ARNNY"
+      ]
+    },
+    {
+      "ticker": "EDP.LS",
+      "name": "EDP, S.A.",
+      "weight": "0.001035868446",
+      "market_cap": 22479757115,
+      "float_factor": 0.716,
+      "listings": [
+        "EDPFY",
+        "EDP.F"
+      ],
+      "otc": [
+        "EDPFY"
+      ]
+    },
+    {
+      "ticker": "ENX.PA",
+      "name": "Euronext N.V.",
+      "weight": "0.001032028590",
+      "market_cap": 18652862009,
+      "float_factor": 0.8597,
+      "listings": [
+        "ERNXY"
+      ],
+      "otc": [
+        "ERNXY"
+      ]
+    },
+    {
+      "ticker": "KOG.OL",
+      "name": "Kongsberg Gruppen ASA",
+      "weight": "0.001026628941",
+      "market_cap": 34190904488,
+      "float_factor": 0.4666,
+      "listings": [
+        "KBGGY"
+      ],
+      "otc": [
+        "KBGGY"
       ]
     },
     {
       "ticker": "AGS.BR",
       "name": "ageas SA/NV",
-      "weight": "0.000897334030",
+      "weight": "0.001024964366",
+      "market_cap": 16890303150,
+      "float_factor": 0.943,
       "listings": [
         "AGESY"
+      ],
+      "otc": [
+        "AGESY"
+      ]
+    },
+    {
+      "ticker": "ACS.MC",
+      "name": "ACS, Actividades de Construcción y Servicios, S.A.",
+      "weight": "0.001019887132",
+      "market_cap": 23749090790,
+      "float_factor": 0.6673,
+      "listings": [
+        "ACSAY"
+      ],
+      "otc": [
+        "ACSAY"
+      ]
+    },
+    {
+      "ticker": "ALLE",
+      "name": "Allegion",
+      "weight": "0.001004860178",
+      "market_cap": 15696434176,
+      "float_factor": 0.9948
+    },
+    {
+      "ticker": "ESSITY-B.ST",
+      "name": "Essity AB (publ)",
+      "weight": "0.000992918016",
+      "market_cap": 18746168614,
+      "float_factor": 0.823,
+      "listings": [
+        "ETTYF"
+      ],
+      "otc": [
+        "ETTYF"
+      ]
+    },
+    {
+      "ticker": "JAZZ",
+      "name": "Jazz Pharmaceuticals",
+      "weight": "0.000984167866",
+      "market_cap": 15766757376,
+      "float_factor": 0.9699
+    },
+    {
+      "ticker": "ACA.PA",
+      "name": "Crédit Agricole S.A.",
+      "weight": "0.000973526448",
+      "market_cap": 50525360533,
+      "float_factor": 0.2994,
+      "listings": [
+        "CRARY"
+      ],
+      "otc": [
+        "CRARY"
+      ]
+    },
+    {
+      "ticker": "STMN.SW",
+      "name": "Straumann Holding AG",
+      "weight": "0.000963573262",
+      "market_cap": 20948013652,
+      "float_factor": 0.7148,
+      "listings": [
+        "SAUHY"
+      ],
+      "otc": [
+        "SAUHY"
+      ]
+    },
+    {
+      "ticker": "JHX",
+      "name": "James Hardie Industries",
+      "weight": "0.000963290902",
+      "market_cap": 15035764736,
+      "float_factor": 0.9955
+    },
+    {
+      "ticker": "UU.L",
+      "name": "United Utilities Group PLC",
+      "weight": "0.000961567141",
+      "market_cap": 15071991792,
+      "float_factor": 0.9914,
+      "listings": [
+        "UUGRY"
+      ],
+      "otc": [
+        "UUGRY"
+      ]
+    },
+    {
+      "ticker": "ALFA.ST",
+      "name": "Alfa Laval AB (publ)",
+      "weight": "0.000959752687",
+      "market_cap": 21180833222,
+      "float_factor": 0.7041,
+      "listings": [
+        "ALFVY"
+      ],
+      "otc": [
+        "ALFVY"
+      ]
+    },
+    {
+      "ticker": "ICLR",
+      "name": "ICON plc",
+      "weight": "0.000956639320",
+      "market_cap": 14874715136,
+      "float_factor": 0.9994
+    },
+    {
+      "ticker": "VACN.SW",
+      "name": "VAT Group AG",
+      "weight": "0.000948238762",
+      "market_cap": 16407952651,
+      "float_factor": 0.898,
+      "listings": [
+        "VACNY"
+      ],
+      "otc": [
+        "VACNY"
+      ]
+    },
+    {
+      "ticker": "TEF.MC",
+      "name": "Telefónica, S.A.",
+      "weight": "0.000946051041",
+      "market_cap": 21069530673,
+      "float_factor": 0.6977,
+      "listings": [
+        "TELFY"
+      ],
+      "otc": [
+        "TELFY"
+      ]
+    },
+    {
+      "ticker": "SGRO.L",
+      "name": "SEGRO Plc",
+      "weight": "0.000943913241",
+      "market_cap": 16163260447,
+      "float_factor": 0.9074,
+      "listings": [
+        "SEGXF"
+      ],
+      "otc": [
+        "SEGXF"
+      ]
+    },
+    {
+      "ticker": "RI.PA",
+      "name": "Pernod Ricard SA",
+      "weight": "0.000938247543",
+      "market_cap": 19315535334,
+      "float_factor": 0.7548,
+      "listings": [
+        "PRNDY"
+      ],
+      "otc": [
+        "PRNDY"
+      ]
+    },
+    {
+      "ticker": "BT-A.L",
+      "name": "BT Group plc",
+      "weight": "0.000936894886",
+      "market_cap": 28034673960,
+      "float_factor": 0.5193,
+      "listings": [
+        "BTGOF"
+      ],
+      "otc": [
+        "BTGOF"
+      ]
+    },
+    {
+      "ticker": "INF.L",
+      "name": "Informa plc",
+      "weight": "0.000931339538",
+      "market_cap": 15812458682,
+      "float_factor": 0.9152,
+      "listings": [
+        "IFJPY"
+      ],
+      "otc": [
+        "IFJPY"
+      ]
+    },
+    {
+      "ticker": "KRX.IR",
+      "name": "Kingspan Group plc",
+      "weight": "0.000930570322",
+      "market_cap": 17469944346,
+      "float_factor": 0.8277,
+      "listings": [
+        "KGSPY"
+      ],
+      "otc": [
+        "KGSPY"
+      ]
+    },
+    {
+      "ticker": "INDU-C.ST",
+      "name": "AB Industrivärden (publ)",
+      "weight": "0.000929927176",
+      "market_cap": 21872355336,
+      "float_factor": 0.6607,
+      "listings": [
+        "INDU-A.ST",
+        "IDDTF",
+        "IDTVF"
+      ],
+      "otc": [
+        "IDDTF",
+        "IDTVF"
+      ]
+    },
+    {
+      "ticker": "VNA.DE",
+      "name": "Vonovia SE",
+      "weight": "0.000929158602",
+      "market_cap": 16787075957,
+      "float_factor": 0.8601,
+      "listings": [
+        "VONOY"
+      ],
+      "otc": [
+        "VONOY"
+      ]
+    },
+    {
+      "ticker": "ADM.L",
+      "name": "Admiral Group plc",
+      "weight": "0.000926779873",
+      "market_cap": 15455974273,
+      "float_factor": 0.9317,
+      "listings": [
+        "AMIGY"
+      ],
+      "otc": [
+        "AMIGY"
+      ]
+    },
+    {
+      "ticker": "PGHN.SW",
+      "name": "Partners Group Holding AG",
+      "weight": "0.000926279246",
+      "market_cap": 17473731451,
+      "float_factor": 0.8237,
+      "listings": [
+        "PGPHF"
+      ],
+      "otc": [
+        "PGPHF"
+      ]
+    },
+    {
+      "ticker": "CNH",
+      "name": "CNH Industrial",
+      "weight": "0.000926085951",
+      "market_cap": 18772344832,
+      "float_factor": 0.7666
+    },
+    {
+      "ticker": "CVC.AS",
+      "name": "CVC Capital Partners plc",
+      "weight": "0.000925744478",
+      "market_cap": 16751337562,
+      "float_factor": 0.8587,
+      "listings": [
+        "CVCCF"
+      ],
+      "otc": [
+        "CVCCF"
+      ]
+    },
+    {
+      "ticker": "BAER.SW",
+      "name": "Julius Bär Gruppe AG",
+      "weight": "0.000920291637",
+      "market_cap": 14305968883,
+      "float_factor": 0.9996,
+      "listings": [
+        "JBAXY"
+      ],
+      "otc": [
+        "JBAXY"
+      ]
+    },
+    {
+      "ticker": "CLNX.MC",
+      "name": "Cellnex Telecom, S.A.",
+      "weight": "0.000916803765",
+      "market_cap": 18176075824,
+      "float_factor": 0.7838,
+      "listings": [
+        "CLLNY"
+      ],
+      "otc": [
+        "CLLNY"
+      ]
+    },
+    {
+      "ticker": "TRN.MI",
+      "name": "Terna S.p.A.",
+      "weight": "0.000897524070",
+      "market_cap": 19899926556,
+      "float_factor": 0.7008,
+      "listings": [
+        "TEZNY"
+      ],
+      "otc": [
+        "TEZNY"
+      ]
+    },
+    {
+      "ticker": "SY1.DE",
+      "name": "Symrise AG",
+      "weight": "0.000892109253",
+      "market_cap": 14623477313,
+      "float_factor": 0.948,
+      "listings": [
+        "SYIEY"
+      ],
+      "otc": [
+        "SYIEY"
+      ]
+    },
+    {
+      "ticker": "FBK.MI",
+      "name": "FinecoBank Banca Fineco S.p.A.",
+      "weight": "0.000891712517",
+      "market_cap": 13856991462,
+      "float_factor": 0.9999,
+      "listings": [
+        "FNBKY"
+      ],
+      "otc": [
+        "FNBKY"
+      ]
+    },
+    {
+      "ticker": "ORNBV.HE",
+      "name": "Orion Oyj",
+      "weight": "0.000884389747",
+      "market_cap": 15655769130,
+      "float_factor": 0.8778,
+      "listings": [
+        "ORINY",
+        "ORNAV.HE"
+      ],
+      "otc": [
+        "ORINY"
+      ]
+    },
+    {
+      "ticker": "SRG.MI",
+      "name": "Snam S.p.A.",
+      "weight": "0.000867823062",
+      "market_cap": 22030988461,
+      "float_factor": 0.6121,
+      "listings": [
+        "SNMRY"
+      ],
+      "otc": [
+        "SNMRY"
+      ]
+    },
+    {
+      "ticker": "ELE.MC",
+      "name": "Endesa, S.A.",
+      "weight": "0.000854626964",
+      "market_cap": 47281635182,
+      "float_factor": 0.2809,
+      "listings": [
+        "ELEZY"
+      ],
+      "otc": [
+        "ELEZY"
+      ]
+    },
+    {
+      "ticker": "LOGN.SW",
+      "name": "Logitech International S.A.",
+      "weight": "0.000851531217",
+      "market_cap": 13260034048,
+      "float_factor": 0.9979,
+      "listings": [
+        "LOGI"
+      ]
+    },
+    {
+      "ticker": "SN.L",
+      "name": "Smith & Nephew plc",
+      "weight": "0.000849821924",
+      "market_cap": 13205230592,
+      "float_factor": 1.0,
+      "listings": [
+        "SNN"
+      ]
+    },
+    {
+      "ticker": "WRT1V.HE",
+      "name": "Wärtsilä Oyj Abp",
+      "weight": "0.000828787232",
+      "market_cap": 16138113761,
+      "float_factor": 0.798,
+      "listings": [
+        "WRTBY"
+      ],
+      "otc": [
+        "WRTBY"
+      ]
+    },
+    {
+      "ticker": "KER.PA",
+      "name": "Kering SA",
+      "weight": "0.000815319740",
+      "market_cap": 22159240262,
+      "float_factor": 0.5717,
+      "listings": [
+        "PPRUY"
+      ],
+      "otc": [
+        "PPRUY"
       ]
     },
     {
       "ticker": "SPSN.SW",
       "name": "Swiss Prime Site AG",
-      "weight": "0.000893313226",
+      "weight": "0.000800491106",
+      "market_cap": 12438687846,
+      "float_factor": 1.0,
       "listings": [
         "SWPRF"
+      ],
+      "otc": [
+        "SWPRF"
+      ]
+    },
+    {
+      "ticker": "DPLM.L",
+      "name": "Diploma PLC",
+      "weight": "0.000800449452",
+      "market_cap": 12547556894,
+      "float_factor": 0.9913,
+      "listings": [
+        "DPMAY"
+      ],
+      "otc": [
+        "DPMAY"
+      ]
+    },
+    {
+      "ticker": "UNI.MI",
+      "name": "Unipol Assicurazioni S.p.A.",
+      "weight": "0.000799689110",
+      "market_cap": 20444000539,
+      "float_factor": 0.6078,
+      "listings": [
+        "UFGSY"
+      ],
+      "otc": [
+        "UFGSY"
+      ]
+    },
+    {
+      "ticker": "BKT.MC",
+      "name": "Bankinter, S.A.",
+      "weight": "0.000795551745",
+      "market_cap": 12682744446,
+      "float_factor": 0.9747,
+      "listings": [
+        "BKNIY"
+      ],
+      "otc": [
+        "BKNIY"
+      ]
+    },
+    {
+      "ticker": "KNIN.SW",
+      "name": "Kuehne + Nagel International AG",
+      "weight": "0.000791611764",
+      "market_cap": 30708707792,
+      "float_factor": 0.4006,
+      "listings": [
+        "KHNGY"
+      ],
+      "otc": [
+        "KHNGY"
+      ]
+    },
+    {
+      "ticker": "RTO.L",
+      "name": "Rentokil Initial plc",
+      "weight": "0.000780933830",
+      "market_cap": 12255426560,
+      "float_factor": 0.9902,
+      "listings": [
+        "RTO"
+      ]
+    },
+    {
+      "ticker": "BVI.PA",
+      "name": "Bureau Veritas SA",
+      "weight": "0.000779140160",
+      "market_cap": 15602222280,
+      "float_factor": 0.776,
+      "listings": [
+        "BVVBY"
+      ],
+      "otc": [
+        "BVVBY"
+      ]
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden AB (publ)",
+      "weight": "0.000778462569",
+      "market_cap": 12321881085,
+      "float_factor": 0.9817,
+      "listings": [
+        "BDNNY"
+      ],
+      "otc": [
+        "BDNNY"
+      ]
+    },
+    {
+      "ticker": "SGE.L",
+      "name": "The Sage Group plc",
+      "weight": "0.000777344010",
+      "market_cap": 13289125399,
+      "float_factor": 0.9089,
+      "listings": [
+        "SGPYY"
+      ],
+      "otc": [
+        "SGPYY"
       ]
     },
     {
       "ticker": "URW.PA",
       "name": "Unibail-Rodamco-Westfield SE",
-      "weight": "0.000887550788",
+      "weight": "0.000765326212",
+      "market_cap": 14760531184,
+      "float_factor": 0.8057,
       "listings": [
+        "URMCY"
+      ],
+      "otc": [
         "URMCY"
       ]
     },
     {
       "ticker": "BNZL.L",
       "name": "Bunzl plc",
-      "weight": "0.000883607803",
+      "weight": "0.000760708755",
+      "market_cap": 11820517019,
+      "float_factor": 1.0,
       "listings": [
+        "BZLFY"
+      ],
+      "otc": [
         "BZLFY"
       ]
     },
     {
-      "ticker": "IAG.L",
-      "name": "International Consolidated Airlines Group S.A.",
-      "weight": "0.000879261821",
+      "ticker": "BG.VI",
+      "name": "BAWAG Group AG",
+      "weight": "0.000753552921",
+      "market_cap": 12273924161,
+      "float_factor": 0.954,
       "listings": [
-        "ICAGY"
-      ]
-    },
-    {
-      "ticker": "CCH.L",
-      "name": "Coca-Cola HBC AG",
-      "weight": "0.000877192980",
-      "listings": [
-        "CCHGY"
+        "BAWAY",
+        "0B2.F"
+      ],
+      "otc": [
+        "BAWAY"
       ]
     },
     {
       "ticker": "ITRK.L",
       "name": "Intertek Group plc",
-      "weight": "0.000863733392",
+      "weight": "0.000740036388",
+      "market_cap": 11695931299,
+      "float_factor": 0.9832,
       "listings": [
+        "IKTSY"
+      ],
+      "otc": [
         "IKTSY"
       ]
     },
     {
-      "ticker": "OMV.VI",
-      "name": "OMV Aktiengesellschaft",
-      "weight": "0.000857726315",
+      "ticker": "METSO.HE",
+      "name": "Metso Oyj",
+      "weight": "0.000736402865",
+      "market_cap": 13566698733,
+      "float_factor": 0.8435,
       "listings": [
-        "OMVKY"
-      ]
-    },
-    {
-      "ticker": "SVT.L",
-      "name": "Severn Trent PLC",
-      "weight": "0.000854989522",
-      "listings": [
-        "STRNY"
-      ]
-    },
-    {
-      "ticker": "EDV.L",
-      "name": "Endeavour Mining plc",
-      "weight": "0.000828596194",
-      "listings": [
-        "EDVMF"
-      ]
-    },
-    {
-      "ticker": "SMIN.L",
-      "name": "Smiths Group plc",
-      "weight": "0.000827572345",
-      "listings": [
-        "SMGZY"
-      ]
-    },
-    {
-      "ticker": "FORTUM.HE",
-      "name": "Fortum Oyj",
-      "weight": "0.000826761461",
-      "listings": [
-        "FOJCY"
-      ]
-    },
-    {
-      "ticker": "MKS.L",
-      "name": "Marks and Spencer Group plc",
-      "weight": "0.000823066610",
-      "listings": [
-        "MAKSY"
-      ]
-    },
-    {
-      "ticker": "TELIA.ST",
-      "name": "Telia Company AB (publ)",
-      "weight": "0.000815727591",
-      "listings": [
-        "TLSNY"
-      ]
-    },
-    {
-      "ticker": "AKZA.AS",
-      "name": "Akzo Nobel N.V.",
-      "weight": "0.000806101619",
-      "listings": [
-        "AKZOY"
-      ]
-    },
-    {
-      "ticker": "RTO.L",
-      "name": "Rentokil Initial plc",
-      "weight": "0.000799852630",
-      "listings": [
-        "RTO"
-      ]
-    },
-    {
-      "ticker": "ERF.PA",
-      "name": "Eurofins Scientific SE",
-      "weight": "0.000793664465",
-      "listings": [
-        "ERFSF"
-      ]
-    },
-    {
-      "ticker": "G1A.DE",
-      "name": "GEA Group Aktiengesellschaft",
-      "weight": "0.000788791030",
-      "listings": []
-    },
-    {
-      "ticker": "AC.PA",
-      "name": "Accor SA",
-      "weight": "0.000785771863",
-      "listings": [
-        "ACCYY"
-      ]
-    },
-    {
-      "ticker": "PSON.L",
-      "name": "Pearson plc",
-      "weight": "0.000764716110",
-      "listings": [
-        "PSO"
-      ]
-    },
-    {
-      "ticker": "MOWI.OL",
-      "name": "Mowi ASA",
-      "weight": "0.000763335660",
-      "listings": [
-        "MHGVY"
-      ]
-    },
-    {
-      "ticker": "MONC.MI",
-      "name": "Moncler S.p.A.",
-      "weight": "0.000754507263",
-      "listings": [
-        "MONRY"
-      ]
-    },
-    {
-      "ticker": "SKA-B.ST",
-      "name": "Skanska AB (publ)",
-      "weight": "0.000754044211",
-      "listings": [
-        "SKBSY"
-      ]
-    },
-    {
-      "ticker": "BVI.PA",
-      "name": "Bureau Veritas SA",
-      "weight": "0.000752275667",
-      "listings": [
-        "BVVBY"
-      ]
-    },
-    {
-      "ticker": "QIA.DE",
-      "name": "Qiagen N.V.",
-      "weight": "0.000751657048",
-      "listings": [
-        "QGEN"
-      ]
-    },
-    {
-      "ticker": "EN.PA",
-      "name": "Bouygues SA",
-      "weight": "0.000742586579",
-      "listings": [
-        "BOUYY"
-      ]
-    },
-    {
-      "ticker": "TEN.MI",
-      "name": "Tenaris S.A.",
-      "weight": "0.000728281363",
-      "listings": [
-        "TS"
-      ]
-    },
-    {
-      "ticker": "SDLF.L",
-      "name": "Standard Life plc",
-      "weight": "0.000714715459",
-      "listings": [
-        "PNXGF"
-      ]
-    },
-    {
-      "ticker": "IMI.L",
-      "name": "IMI plc",
-      "weight": "0.000702897743",
-      "listings": [
-        "IMIUY"
-      ]
-    },
-    {
-      "ticker": "STLAM.MI",
-      "name": "Stellantis N.V.",
-      "weight": "0.000701137744",
-      "listings": [
-        "STLA"
-      ]
-    },
-    {
-      "ticker": "NHY.OL",
-      "name": "Norsk Hydro ASA",
-      "weight": "0.000696502662",
-      "listings": [
-        "NHYDY"
-      ]
-    },
-    {
-      "ticker": "GALP.LS",
-      "name": "Galp Energia, SGPS, S.A.",
-      "weight": "0.000689029456",
-      "listings": [
-        "GLPEY"
-      ]
-    },
-    {
-      "ticker": "ORSTED.CO",
-      "name": "Ørsted A/S",
-      "weight": "0.000687708812",
-      "listings": [
-        "DNNGY"
+        "OUKPY"
+      ],
+      "otc": [
+        "OUKPY"
       ]
     },
     {
       "ticker": "SKF-B.ST",
       "name": "AB SKF (publ)",
-      "weight": "0.000678937033",
+      "weight": "0.000735774443",
+      "market_cap": 11445083914,
+      "float_factor": 0.999,
       "listings": [
+        "SKFRY"
+      ],
+      "otc": [
         "SKFRY"
       ]
     },
     {
-      "ticker": "WEIR.L",
-      "name": "Weir PLC",
-      "weight": "0.000674013041",
+      "ticker": "UPM.HE",
+      "name": "UPM-Kymmene Oyj",
+      "weight": "0.000735299176",
+      "market_cap": 11846590814,
+      "float_factor": 0.9645,
       "listings": [
-        "WEGRY"
+        "UPMMY"
+      ],
+      "otc": [
+        "UPMMY"
       ]
     },
     {
-      "ticker": "CNA.L",
-      "name": "Centrica plc",
-      "weight": "0.000669498607",
+      "ticker": "SKA-B.ST",
+      "name": "Skanska AB (publ)",
+      "weight": "0.000732306559",
+      "market_cap": 12576041963,
+      "float_factor": 0.9048,
       "listings": [
-        "CPYYY"
+        "SKBSY"
+      ],
+      "otc": [
+        "SKBSY"
       ]
     },
     {
-      "ticker": "TREL-B.ST",
-      "name": "Trelleborg AB (publ)",
-      "weight": "0.000663594813",
+      "ticker": "SVT.L",
+      "name": "Severn Trent PLC",
+      "weight": "0.000723269124",
+      "market_cap": 12797640837,
+      "float_factor": 0.8782,
       "listings": [
-        "TBABY"
+        "STRNY"
+      ],
+      "otc": [
+        "STRNY"
       ]
     },
     {
-      "ticker": "AGN.AS",
-      "name": "Aegon Ltd.",
-      "weight": "0.000661946738",
+      "ticker": "AKZA.AS",
+      "name": "Akzo Nobel N.V.",
+      "weight": "0.000719024675",
+      "market_cap": 12440919430,
+      "float_factor": 0.8981,
       "listings": [
-        "AEG"
+        "AKZOY"
+      ],
+      "otc": [
+        "AKZOY"
       ]
     },
     {
-      "ticker": "TEL2-B.ST",
-      "name": "Tele2 AB (publ)",
-      "weight": "0.000658366313",
+      "ticker": "TELIA.ST",
+      "name": "Telia Company AB (publ)",
+      "weight": "0.000717757099",
+      "market_cap": 18946588663,
+      "float_factor": 0.5887,
       "listings": [
-        "TLTZY"
-      ]
-    },
-    {
-      "ticker": "MICC.AS",
-      "name": "The Magnum Ice Cream Company N.V.",
-      "weight": "0.000656299021",
-      "listings": [
-        "MICC"
-      ]
-    },
-    {
-      "ticker": "PNDORA.CO",
-      "name": "Pandora A/S",
-      "weight": "0.000651838363",
-      "listings": [
-        "PNDRY"
-      ]
-    },
-    {
-      "ticker": "FME.DE",
-      "name": "Fresenius Medical Care AG",
-      "weight": "0.000644660672",
-      "listings": [
-        "FMS"
-      ]
-    },
-    {
-      "ticker": "BNR.DE",
-      "name": "Brenntag SE",
-      "weight": "0.000641963719",
-      "listings": [
-        "BNTGY"
-      ]
-    },
-    {
-      "ticker": "TEL.OL",
-      "name": "Telenor ASA",
-      "weight": "0.000637780691",
-      "listings": [
-        "TELNY"
-      ]
-    },
-    {
-      "ticker": "COLO-B.CO",
-      "name": "Coloplast A/S",
-      "weight": "0.000633330083",
-      "listings": [
-        "CLPBY"
-      ]
-    },
-    {
-      "ticker": "SRT3.DE",
-      "name": "Sartorius Aktiengesellschaft",
-      "weight": "0.000631995574",
-      "listings": [
-        "SOAGY",
-        "SSSGY"
-      ]
-    },
-    {
-      "ticker": "EVO.ST",
-      "name": "Evolution AB (publ)",
-      "weight": "0.000622932998",
-      "listings": [
-        "EVVTY"
-      ]
-    },
-    {
-      "ticker": "UHR.SW",
-      "name": "The Swatch Group AG",
-      "weight": "0.000620137065",
-      "listings": [
-        "UHRN.SW",
-        "SWGAY"
-      ]
-    },
-    {
-      "ticker": "HM-B.ST",
-      "name": "H & M Hennes & Mauritz AB (publ)",
-      "weight": "0.000605936379",
-      "listings": [
-        "HNNMY"
-      ]
-    },
-    {
-      "ticker": "ADDT-B.ST",
-      "name": "Addtech AB (publ.)",
-      "weight": "0.000602050204",
-      "listings": [
-        "ADDHY"
-      ]
-    },
-    {
-      "ticker": "BEI.DE",
-      "name": "Beiersdorf Aktiengesellschaft",
-      "weight": "0.000590123355",
-      "listings": [
-        "BDRFY"
-      ]
-    },
-    {
-      "ticker": "FGR.PA",
-      "name": "Eiffage SA",
-      "weight": "0.000585881872",
-      "listings": [
-        "EFGSY"
-      ]
-    },
-    {
-      "ticker": "CON.DE",
-      "name": "Continental Aktiengesellschaft",
-      "weight": "0.000582989512",
-      "listings": [
-        "CTTAY"
-      ]
-    },
-    {
-      "ticker": "CA.PA",
-      "name": "Carrefour SA",
-      "weight": "0.000576600012",
-      "listings": [
-        "CRRFY"
-      ]
-    },
-    {
-      "ticker": "MNG.L",
-      "name": "M&G plc",
-      "weight": "0.000569719244",
-      "listings": [
-        "MGPUF"
-      ]
-    },
-    {
-      "ticker": "KESKOB.HE",
-      "name": "Kesko Oyj",
-      "weight": "0.000563396918",
-      "listings": [
-        "KKOYY"
-      ]
-    },
-    {
-      "ticker": "KGF.L",
-      "name": "Kingfisher plc",
-      "weight": "0.000562409498",
-      "listings": [
-        "KGFHY"
-      ]
-    },
-    {
-      "ticker": "SBRY.L",
-      "name": "J Sainsbury plc",
-      "weight": "0.000557956509",
-      "listings": [
-        "JSAIY"
-      ]
-    },
-    {
-      "ticker": "ORK.OL",
-      "name": "Orkla ASA",
-      "weight": "0.000557716293",
-      "listings": [
-        "ORKLY"
+        "TLSNY"
+      ],
+      "otc": [
+        "TLSNY"
       ]
     },
     {
       "ticker": "MRO.L",
       "name": "Melrose Industries PLC",
-      "weight": "0.000546266285",
+      "weight": "0.000708601741",
+      "market_cap": 11010835473,
+      "float_factor": 1.0,
       "listings": [
+        "MROSY"
+      ],
+      "otc": [
         "MROSY"
       ]
     },
     {
-      "ticker": "STJ.L",
-      "name": "St. James's Place plc",
-      "weight": "0.000546015226",
+      "ticker": "TEL2-B.ST",
+      "name": "Tele2 AB (publ)",
+      "weight": "0.000706022096",
+      "market_cap": 10977666174,
+      "float_factor": 0.9994,
       "listings": [
-        "STJPF"
+        "TLTZY"
+      ],
+      "otc": [
+        "TLTZY"
       ]
     },
     {
-      "ticker": "WISE.L",
-      "name": "Wise Group plc",
-      "weight": "0.000539251445",
+      "ticker": "PNR",
+      "name": "Pentair",
+      "weight": "0.000700407288",
+      "market_cap": 10965084160,
+      "float_factor": 0.9926
+    },
+    {
+      "ticker": "CCH.L",
+      "name": "Coca-Cola HBC AG",
+      "weight": "0.000692965757",
+      "market_cap": 22841477967,
+      "float_factor": 0.4714,
       "listings": [
-        "WSE"
+        "CCHGY"
+      ],
+      "otc": [
+        "CCHGY"
+      ]
+    },
+    {
+      "ticker": "MKS.L",
+      "name": "Marks and Spencer Group plc",
+      "weight": "0.000686823757",
+      "market_cap": 11282005503,
+      "float_factor": 0.946,
+      "listings": [
+        "MAKSY"
+      ],
+      "otc": [
+        "MAKSY"
+      ]
+    },
+    {
+      "ticker": "ORSTED.CO",
+      "name": "Ørsted A/S",
+      "weight": "0.000683079797",
+      "market_cap": 28983071110,
+      "float_factor": 0.3662,
+      "listings": [
+        "DNNGY"
+      ],
+      "otc": [
+        "DNNGY"
+      ]
+    },
+    {
+      "ticker": "BEAN.SW",
+      "name": "BELIMO Holding AG",
+      "weight": "0.000682218031",
+      "market_cap": 10803708677,
+      "float_factor": 0.9812,
+      "listings": [
+        "BLMOY"
+      ],
+      "otc": [
+        "BLMOY"
+      ]
+    },
+    {
+      "ticker": "BSP",
+      "name": "Bending Spoons",
+      "weight": "0.000679498803",
+      "market_cap": 26840928256,
+      "float_factor": 0.3934
+    },
+    {
+      "ticker": "ERF.PA",
+      "name": "Eurofins Scientific SE",
+      "weight": "0.000679074097",
+      "market_cap": 16661281447,
+      "float_factor": 0.6333,
+      "listings": [
+        "ERFSF"
+      ],
+      "otc": [
+        "ERFSF"
+      ]
+    },
+    {
+      "ticker": "AC.PA",
+      "name": "Accor SA",
+      "weight": "0.000667128185",
+      "market_cap": 12653573920,
+      "float_factor": 0.8192,
+      "listings": [
+        "ACCYY"
+      ],
+      "otc": [
+        "ACCYY"
       ]
     },
     {
       "ticker": "DHER.DE",
       "name": "Delivery Hero SE",
-      "weight": "0.000538617944",
+      "weight": "0.000660097813",
+      "market_cap": 12455521811,
+      "float_factor": 0.8235,
       "listings": [
+        "DELHY",
+        "DHER.F"
+      ],
+      "otc": [
         "DELHY"
       ]
     },
     {
-      "ticker": "TRYG.CO",
-      "name": "Tryg A/S",
-      "weight": "0.000537515348",
+      "ticker": "LHA.DE",
+      "name": "Deutsche Lufthansa AG",
+      "weight": "0.000659301220",
+      "market_cap": 12054505219,
+      "float_factor": 0.8499,
       "listings": [
-        "TGVSY"
+        "DLAKY"
+      ],
+      "otc": [
+        "DLAKY"
       ]
     },
     {
-      "ticker": "SPX.L",
-      "name": "Spirax Group plc",
-      "weight": "0.000533284235",
+      "ticker": "NTGY.MC",
+      "name": "Naturgy Energy Group, S.A.",
+      "weight": "0.000652524786",
+      "market_cap": 31472604002,
+      "float_factor": 0.3222,
       "listings": [
-        "SPXSY"
+        "GASNY"
+      ],
+      "otc": [
+        "GASNY"
       ]
     },
     {
-      "ticker": "ICG.L",
-      "name": "ICG plc",
-      "weight": "0.000533125141",
+      "ticker": "FORTUM.HE",
+      "name": "Fortum Oyj",
+      "weight": "0.000651432244",
+      "market_cap": 21250999108,
+      "float_factor": 0.4763,
       "listings": [
-        "ICGUF"
+        "FOJCY"
+      ],
+      "otc": [
+        "FOJCY"
       ]
     },
     {
-      "ticker": "EXO.AS",
-      "name": "Exor N.V.",
-      "weight": "0.000528217466",
+      "ticker": "OMV.VI",
+      "name": "OMV Aktiengesellschaft",
+      "weight": "0.000649985220",
+      "market_cap": 23303577909,
+      "float_factor": 0.4334,
       "listings": [
-        "EXXRF"
+        "OMVKY",
+        "OMV.F"
+      ],
+      "otc": [
+        "OMVKY"
       ]
     },
     {
-      "ticker": "DCC.L",
-      "name": "DCC Energy plc",
-      "weight": "0.000521493436",
+      "ticker": "TX",
+      "name": "Ternium",
+      "weight": "0.000647333952",
+      "market_cap": 10058806272,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "COLO-B.CO",
+      "name": "Coloplast A/S",
+      "weight": "0.000643887249",
+      "market_cap": 15593000028,
+      "float_factor": 0.6417,
       "listings": [
-        "DCCPY"
+        "CLPBY"
+      ],
+      "otc": [
+        "CLPBY"
+      ]
+    },
+    {
+      "ticker": "QIA.DE",
+      "name": "Qiagen N.V.",
+      "weight": "0.000642225764",
+      "market_cap": 10043991040,
+      "float_factor": 0.9936,
+      "listings": [
+        "QGEN"
+      ]
+    },
+    {
+      "ticker": "PSON.L",
+      "name": "Pearson plc",
+      "weight": "0.000639836899",
+      "market_cap": 9942310912,
+      "float_factor": 1.0,
+      "listings": [
+        "PSO"
+      ]
+    },
+    {
+      "ticker": "MICC.AS",
+      "name": "The Magnum Ice Cream Company N.V.",
+      "weight": "0.000636182641",
+      "market_cap": 12203688960,
+      "float_factor": 0.81,
+      "listings": [
+        "MICC"
+      ]
+    },
+    {
+      "ticker": "EN.PA",
+      "name": "Bouygues SA",
+      "weight": "0.000635085026",
+      "market_cap": 18969310251,
+      "float_factor": 0.5202,
+      "listings": [
+        "BOUYY"
+      ],
+      "otc": [
+        "BOUYY"
+      ]
+    },
+    {
+      "ticker": "ONON",
+      "name": "On Holding",
+      "weight": "0.000634224241",
+      "market_cap": 9855096832,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "KESKOB.HE",
+      "name": "Kesko Oyj",
+      "weight": "0.000623041387",
+      "market_cap": 11857470261,
+      "float_factor": 0.8165,
+      "listings": [
+        "KKOYY",
+        "KESKOA.HE"
+      ],
+      "otc": [
+        "KKOYY"
+      ]
+    },
+    {
+      "ticker": "EDV.L",
+      "name": "Endeavour Mining plc",
+      "weight": "0.000621519092",
+      "market_cap": 11113294329,
+      "float_factor": 0.869,
+      "listings": [
+        "EDVMF",
+        "EDV.TO"
+      ],
+      "otc": [
+        "EDVMF"
+      ]
+    },
+    {
+      "ticker": "SDLF.L",
+      "name": "Standard Life plc",
+      "weight": "0.000620388563",
+      "market_cap": 10886488459,
+      "float_factor": 0.8855,
+      "listings": [
+        "PNXGF"
+      ],
+      "otc": [
+        "PNXGF"
+      ]
+    },
+    {
+      "ticker": "BCP.LS",
+      "name": "Banco Comercial Português, S.A.",
+      "weight": "0.000619303254",
+      "market_cap": 16391178260,
+      "float_factor": 0.5871,
+      "listings": [
+        "BPCGY"
+      ],
+      "otc": [
+        "BPCGY"
+      ]
+    },
+    {
+      "ticker": "NESTE.HE",
+      "name": "Neste Oyj",
+      "weight": "0.000616730362",
+      "market_cap": 17583000703,
+      "float_factor": 0.545,
+      "listings": [
+        "NTOIY"
+      ],
+      "otc": [
+        "NTOIY"
+      ]
+    },
+    {
+      "ticker": "SMIN.L",
+      "name": "Smiths Group plc",
+      "weight": "0.000612960236",
+      "market_cap": 9524679269,
+      "float_factor": 1.0,
+      "listings": [
+        "SMGZY"
+      ],
+      "otc": [
+        "SMGZY"
+      ]
+    },
+    {
+      "ticker": "AKRBP.OL",
+      "name": "Aker BP ASA",
+      "weight": "0.000611074936",
+      "market_cap": 18769587372,
+      "float_factor": 0.5059,
+      "listings": [
+        "AKRBY"
+      ],
+      "otc": [
+        "AKRBY"
+      ]
+    },
+    {
+      "ticker": "UHR.SW",
+      "name": "The Swatch Group AG",
+      "weight": "0.000608873168",
+      "market_cap": 13336486999,
+      "float_factor": 0.7094,
+      "listings": [
+        "SWGAY"
+      ],
+      "otc": [
+        "SWGAY"
+      ]
+    },
+    {
+      "ticker": "AGN.AS",
+      "name": "Aegon Ltd.",
+      "weight": "0.000608412100",
+      "market_cap": 11419790336,
+      "float_factor": 0.8279,
+      "listings": [
+        "AEG"
+      ]
+    },
+    {
+      "ticker": "LI.PA",
+      "name": "Klépierre SA",
+      "weight": "0.000602463313",
+      "market_cap": 12049909809,
+      "float_factor": 0.7769,
+      "listings": [
+        "KLPPY"
+      ],
+      "otc": [
+        "KLPPY"
+      ]
+    },
+    {
+      "ticker": "BNTX",
+      "name": "BioNTech",
+      "weight": "0.000601608670",
+      "market_cap": 21864785920,
+      "float_factor": 0.4276
+    },
+    {
+      "ticker": "BESI.AS",
+      "name": "BE Semiconductor Industries N.V.",
+      "weight": "0.000597413766",
+      "market_cap": 11612019499,
+      "float_factor": 0.7994,
+      "listings": [
+        "BESIY"
+      ],
+      "otc": [
+        "BESIY"
+      ]
+    },
+    {
+      "ticker": "PNDORA.CO",
+      "name": "Pandora A/S",
+      "weight": "0.000582174919",
+      "market_cap": 10068666737,
+      "float_factor": 0.8985,
+      "listings": [
+        "PNDRY"
+      ],
+      "otc": [
+        "PNDRY"
+      ]
+    },
+    {
+      "ticker": "MONC.MI",
+      "name": "Moncler S.p.A.",
+      "weight": "0.000577758335",
+      "market_cap": 11000446776,
+      "float_factor": 0.8161,
+      "listings": [
+        "MONRY"
+      ],
+      "otc": [
+        "MONRY"
+      ]
+    },
+    {
+      "ticker": "MOWI.OL",
+      "name": "Mowi ASA",
+      "weight": "0.000577197233",
+      "market_cap": 11948251136,
+      "float_factor": 0.7507,
+      "listings": [
+        "MHGVY",
+        "MNHVF"
+      ],
+      "otc": [
+        "MHGVY",
+        "MNHVF"
+      ]
+    },
+    {
+      "ticker": "FGR.PA",
+      "name": "Eiffage SA",
+      "weight": "0.000572697359",
+      "market_cap": 11642017220,
+      "float_factor": 0.7644,
+      "listings": [
+        "EFGSY"
+      ],
+      "otc": [
+        "EFGSY"
+      ]
+    },
+    {
+      "ticker": "ALV",
+      "name": "Autoliv",
+      "weight": "0.000565406314",
+      "market_cap": 8822980608,
+      "float_factor": 0.9958
+    },
+    {
+      "ticker": "TLX.DE",
+      "name": "Talanx AG",
+      "weight": "0.000562162353",
+      "market_cap": 38071506366,
+      "float_factor": 0.2294,
+      "listings": [
+        "TLLXY"
+      ],
+      "otc": [
+        "TLLXY"
+      ]
+    },
+    {
+      "ticker": "CON.DE",
+      "name": "Continental Aktiengesellschaft",
+      "weight": "0.000561598175",
+      "market_cap": 16204109411,
+      "float_factor": 0.5385,
+      "listings": [
+        "CTTAY"
+      ],
+      "otc": [
+        "CTTAY"
+      ]
+    },
+    {
+      "ticker": "TREL-B.ST",
+      "name": "Trelleborg AB (publ)",
+      "weight": "0.000561075939",
+      "market_cap": 10006069024,
+      "float_factor": 0.8713,
+      "listings": [
+        "TBABY"
+      ],
+      "otc": [
+        "TBABY"
+      ]
+    },
+    {
+      "ticker": "CNA.L",
+      "name": "Centrica plc",
+      "weight": "0.000560826883",
+      "market_cap": 9329672802,
+      "float_factor": 0.9341,
+      "listings": [
+        "CPYYY"
+      ],
+      "otc": [
+        "CPYYY"
+      ]
+    },
+    {
+      "ticker": "IMI.L",
+      "name": "IMI plc",
+      "weight": "0.000557651740",
+      "market_cap": 8665250453,
+      "float_factor": 1.0,
+      "listings": [
+        "IMIUY"
+      ],
+      "otc": [
+        "IMIUY"
+      ]
+    },
+    {
+      "ticker": "CA.PA",
+      "name": "Carrefour SA",
+      "weight": "0.000553405220",
+      "market_cap": 10336599474,
+      "float_factor": 0.8319,
+      "listings": [
+        "CRRFY"
+      ],
+      "otc": [
+        "CRRFY"
+      ]
+    },
+    {
+      "ticker": "WISE.L",
+      "name": "Wise Group plc",
+      "weight": "0.000548824705",
+      "market_cap": 11242503391,
+      "float_factor": 0.7586,
+      "listings": [
+        "WSE"
+      ]
+    },
+    {
+      "ticker": "RXL.PA",
+      "name": "Rexel S.A.",
+      "weight": "0.000546091563",
+      "market_cap": 11057147793,
+      "float_factor": 0.7674,
+      "listings": [
+        "RXEEY"
+      ],
+      "otc": [
+        "RXEEY"
+      ]
+    },
+    {
+      "ticker": "FLUT",
+      "name": "Flutter Entertainment",
+      "weight": "0.000545477951",
+      "market_cap": 11823245312,
+      "float_factor": 0.7169
+    },
+    {
+      "ticker": "SSAB-B.ST",
+      "name": "SSAB AB (publ)",
+      "weight": "0.000545134226",
+      "market_cap": 8473181032,
+      "float_factor": 0.9997,
+      "listings": [
+        "SSAAY"
+      ],
+      "otc": [
+        "SSAAY"
+      ]
+    },
+    {
+      "ticker": "ALKS",
+      "name": "Alkermes",
+      "weight": "0.000534750457",
+      "market_cap": 8981087232,
+      "float_factor": 0.9252
+    },
+    {
+      "ticker": "FME.DE",
+      "name": "Fresenius Medical Care AG",
+      "weight": "0.000527999432",
+      "market_cap": 10375184384,
+      "float_factor": 0.7908,
+      "listings": [
+        "FMS"
+      ]
+    },
+    {
+      "ticker": "TEL.OL",
+      "name": "Telenor ASA",
+      "weight": "0.000526442580",
+      "market_cap": 18177444764,
+      "float_factor": 0.45,
+      "listings": [
+        "TELNY"
+      ],
+      "otc": [
+        "TELNY"
+      ]
+    },
+    {
+      "ticker": "STLAM.MI",
+      "name": "Stellantis N.V.",
+      "weight": "0.000526104169",
+      "market_cap": 9701352448,
+      "float_factor": 0.8427,
+      "listings": [
+        "STLA"
+      ]
+    },
+    {
+      "ticker": "ADDT-B.ST",
+      "name": "Addtech AB (publ.)",
+      "weight": "0.000516566726",
+      "market_cap": 8586322672,
+      "float_factor": 0.9348,
+      "listings": [
+        "ADDHY"
+      ],
+      "otc": [
+        "ADDHY"
+      ]
+    },
+    {
+      "ticker": "EVO.ST",
+      "name": "Evolution AB (publ)",
+      "weight": "0.000508992343",
+      "market_cap": 15091858036,
+      "float_factor": 0.5241,
+      "listings": [
+        "EVVTY"
+      ],
+      "otc": [
+        "EVVTY"
+      ]
+    },
+    {
+      "ticker": "RBI.VI",
+      "name": "Raiffeisen Bank International AG",
+      "weight": "0.000502646357",
+      "market_cap": 20171825498,
+      "float_factor": 0.3872,
+      "listings": [
+        "RAIFY",
+        "RAW.F"
+      ],
+      "otc": [
+        "RAIFY"
+      ]
+    },
+    {
+      "ticker": "KGF.L",
+      "name": "Kingfisher plc",
+      "weight": "0.000495075119",
+      "market_cap": 7692883552,
+      "float_factor": 1.0,
+      "listings": [
+        "KGFHY"
+      ],
+      "otc": [
+        "KGFHY"
+      ]
+    },
+    {
+      "ticker": "WEIR.L",
+      "name": "Weir PLC",
+      "weight": "0.000494425275",
+      "market_cap": 7838887960,
+      "float_factor": 0.9801,
+      "listings": [
+        "WEGRY"
+      ],
+      "otc": [
+        "WEGRY"
+      ]
+    },
+    {
+      "ticker": "BEI.DE",
+      "name": "Beiersdorf Aktiengesellschaft",
+      "weight": "0.000494148199",
+      "market_cap": 18796767580,
+      "float_factor": 0.4085,
+      "listings": [
+        "BDRFY"
+      ],
+      "otc": [
+        "BDRFY"
       ]
     },
     {
       "ticker": "RED.MC",
       "name": "Redeia Corporación, S.A.",
-      "weight": "0.000517017883",
+      "weight": "0.000481143105",
+      "market_cap": 9945744469,
+      "float_factor": 0.7517,
       "listings": [
+        "RDEIY"
+      ],
+      "otc": [
         "RDEIY"
       ]
     },
     {
-      "ticker": "ABF.L",
-      "name": "Associated British Foods plc",
-      "weight": "0.000514631424",
+      "ticker": "HM-B.ST",
+      "name": "H & M Hennes & Mauritz AB (publ)",
+      "weight": "0.000478926730",
+      "market_cap": 26398342149,
+      "float_factor": 0.2819,
       "listings": [
-        "ASBFY"
+        "HNNMY"
+      ],
+      "otc": [
+        "HNNMY"
       ]
     },
     {
-      "ticker": "NIBE-B.ST",
-      "name": "NIBE Industrier AB (publ)",
-      "weight": "0.000513394417",
+      "ticker": "NHY.OL",
+      "name": "Norsk Hydro ASA",
+      "weight": "0.000475132126",
+      "market_cap": 12423839663,
+      "float_factor": 0.5943,
       "listings": [
-        "NIABY"
+        "NHYDY"
+      ],
+      "otc": [
+        "NHYDY"
       ]
     },
     {
-      "ticker": "SCA-B.ST",
-      "name": "Svenska Cellulosa Aktiebolaget SCA (publ)",
-      "weight": "0.000508619610",
+      "ticker": "TRYG.CO",
+      "name": "Tryg A/S",
+      "weight": "0.000470328633",
+      "market_cap": 14594229932,
+      "float_factor": 0.5008,
       "listings": [
-        "SCABY"
+        "TGVSY"
+      ],
+      "otc": [
+        "TGVSY"
       ]
     },
     {
-      "ticker": "STERV.HE",
-      "name": "Stora Enso Oyj",
-      "weight": "0.000498642868",
+      "ticker": "SECU-B.ST",
+      "name": "Securitas AB (publ)",
+      "weight": "0.000467980625",
+      "market_cap": 8902249738,
+      "float_factor": 0.8169,
       "listings": [
-        "SEOAY"
+        "SCTBY"
+      ],
+      "otc": [
+        "SCTBY"
       ]
     },
     {
-      "ticker": "YAR.OL",
-      "name": "Yara International ASA",
-      "weight": "0.000496897221",
+      "ticker": "APTV",
+      "name": "Aptiv",
+      "weight": "0.000467340961",
+      "market_cap": 7356308992,
+      "float_factor": 0.9872
+    },
+    {
+      "ticker": "MNG.L",
+      "name": "M&G plc",
+      "weight": "0.000463398368",
+      "market_cap": 9522647297,
+      "float_factor": 0.7562,
       "listings": [
-        "YARIY"
+        "MGPUF"
+      ],
+      "otc": [
+        "MGPUF"
       ]
     },
     {
-      "ticker": "DIM.PA",
-      "name": "Sartorius Stedim Biotech S.A.",
-      "weight": "0.000496307196",
+      "ticker": "SPX.L",
+      "name": "Spirax Group plc",
+      "weight": "0.000460740721",
+      "market_cap": 7243206163,
+      "float_factor": 0.9884,
       "listings": [
-        "SRTOY"
-      ]
-    },
-    {
-      "ticker": "GET.PA",
-      "name": "Getlink SE",
-      "weight": "0.000493740788",
-      "listings": [
-        "GRPTY"
-      ]
-    },
-    {
-      "ticker": "IMCD.AS",
-      "name": "IMCD N.V.",
-      "weight": "0.000475322886",
-      "listings": [
-        "IMCDY"
-      ]
-    },
-    {
-      "ticker": "CRDA.L",
-      "name": "Croda International Plc",
-      "weight": "0.000470774961",
-      "listings": [
-        "COIHY"
+        "SPXSY"
+      ],
+      "otc": [
+        "SPXSY"
       ]
     },
     {
       "ticker": "ZAL.DE",
       "name": "Zalando SE",
-      "weight": "0.000468173181",
+      "weight": "0.000447912476",
+      "market_cap": 7433106178,
+      "float_factor": 0.9364,
       "listings": [
+        "ZLNDY"
+      ],
+      "otc": [
         "ZLNDY"
       ]
     },
     {
-      "ticker": "EDEN.PA",
-      "name": "Edenred SE",
-      "weight": "0.000467339426",
-      "listings": []
+      "ticker": "ORK.OL",
+      "name": "Orkla ASA",
+      "weight": "0.000447413685",
+      "market_cap": 10261304564,
+      "float_factor": 0.6775,
+      "listings": [
+        "ORKLY"
+      ],
+      "otc": [
+        "ORKLY"
+      ]
+    },
+    {
+      "ticker": "ELI.BR",
+      "name": "Elia Group SA/NV",
+      "weight": "0.000445922261",
+      "market_cap": 16880084134,
+      "float_factor": 0.4105,
+      "listings": [
+        "ELIAF"
+      ],
+      "otc": [
+        "ELIAF"
+      ]
+    },
+    {
+      "ticker": "DCC.L",
+      "name": "DCC Energy plc",
+      "weight": "0.000442995596",
+      "market_cap": 7141626092,
+      "float_factor": 0.9639,
+      "listings": [
+        "DCCPY"
+      ],
+      "otc": [
+        "DCCPY"
+      ]
+    },
+    {
+      "ticker": "TIGO",
+      "name": "Millicom International Cellular S.A.",
+      "weight": "0.000441248881",
+      "market_cap": 13701906432,
+      "float_factor": 0.5004,
+      "listings": [
+        "MLCMF"
+      ],
+      "otc": [
+        "MLCMF"
+      ]
+    },
+    {
+      "ticker": "SRT3.DE",
+      "name": "Sartorius Aktiengesellschaft",
+      "weight": "0.000439219957",
+      "market_cap": 17166255241,
+      "float_factor": 0.3976,
+      "listings": [
+        "SOAGY",
+        "SSSGY",
+        "SRT.DE"
+      ],
+      "otc": [
+        "SOAGY",
+        "SSSGY"
+      ]
+    },
+    {
+      "ticker": "SBRY.L",
+      "name": "J Sainsbury plc",
+      "weight": "0.000437412738",
+      "market_cap": 9055933878,
+      "float_factor": 0.7505,
+      "listings": [
+        "JSAIY"
+      ],
+      "otc": [
+        "JSAIY"
+      ]
+    },
+    {
+      "ticker": "SCA-B.ST",
+      "name": "Svenska Cellulosa Aktiebolaget SCA (publ)",
+      "weight": "0.000436127332",
+      "market_cap": 7308447219,
+      "float_factor": 0.9273,
+      "listings": [
+        "SCABY"
+      ],
+      "otc": [
+        "SCABY"
+      ]
+    },
+    {
+      "ticker": "INDT.ST",
+      "name": "Indutrade AB (publ)",
+      "weight": "0.000434344637",
+      "market_cap": 9275598501,
+      "float_factor": 0.7276,
+      "listings": [
+        "IDTRY"
+      ],
+      "otc": [
+        "IDTRY"
+      ]
+    },
+    {
+      "ticker": "BNR.DE",
+      "name": "Brenntag SE",
+      "weight": "0.000432286405",
+      "market_cap": 8396525933,
+      "float_factor": 0.8,
+      "listings": [
+        "BNTGY"
+      ],
+      "otc": [
+        "BNTGY"
+      ]
+    },
+    {
+      "ticker": "CRDA.L",
+      "name": "Croda International Plc",
+      "weight": "0.000431194435",
+      "market_cap": 7215078596,
+      "float_factor": 0.9286,
+      "listings": [
+        "COIHY"
+      ],
+      "otc": [
+        "COIHY"
+      ]
     },
     {
       "ticker": "LAND.L",
       "name": "Land Securities Group Plc",
-      "weight": "0.000465636634",
+      "weight": "0.000430692214",
+      "market_cap": 7580850696,
+      "float_factor": 0.8828,
       "listings": [
+        "LDSCY"
+      ],
+      "otc": [
         "LDSCY"
       ]
     },
     {
-      "ticker": "GBLB.BR",
-      "name": "Groupe Bruxelles Lambert SA",
-      "weight": "0.000461756988",
+      "ticker": "VSURE.ST",
+      "name": "Verisure plc",
+      "weight": "0.000429836471",
+      "market_cap": 12576072628,
+      "float_factor": 0.5311,
       "listings": [
-        "GBLBY"
+        "VRSUY"
+      ],
+      "otc": [
+        "VRSUY"
       ]
     },
     {
-      "ticker": "WTB.L",
-      "name": "Whitbread plc",
-      "weight": "0.000461733912",
+      "ticker": "STERV.HE",
+      "name": "Stora Enso Oyj",
+      "weight": "0.000429616264",
+      "market_cap": 7569798358,
+      "float_factor": 0.8819,
       "listings": [
-        "WTBDY"
+        "SEOAY",
+        "STEAV.HE"
+      ],
+      "otc": [
+        "SEOAY"
+      ]
+    },
+    {
+      "ticker": "HOT.DE",
+      "name": "HOCHTIEF Aktiengesellschaft",
+      "weight": "0.000428704307",
+      "market_cap": 27413802499,
+      "float_factor": 0.243,
+      "listings": [
+        "HOCFF",
+        "HOT.F"
+      ],
+      "otc": [
+        "HOCFF"
+      ]
+    },
+    {
+      "ticker": "LOTB.BR",
+      "name": "Lotus Bakeries NV",
+      "weight": "0.000424289649",
+      "market_cap": 13239354478,
+      "float_factor": 0.498,
+      "listings": [
+        "LOTBY"
+      ],
+      "otc": [
+        "LOTBY"
+      ]
+    },
+    {
+      "ticker": "KBX.DE",
+      "name": "Knorr-Bremse AG",
+      "weight": "0.000421842818",
+      "market_cap": 16985806168,
+      "float_factor": 0.3859,
+      "listings": [
+        "KNRRY"
+      ],
+      "otc": [
+        "KNRRY"
+      ]
+    },
+    {
+      "ticker": "STJ.L",
+      "name": "St. James's Place plc",
+      "weight": "0.000421406227",
+      "market_cap": 6831088842,
+      "float_factor": 0.9586,
+      "listings": [
+        "STJPF"
+      ],
+      "otc": [
+        "STJPF"
+      ]
+    },
+    {
+      "ticker": "AM.PA",
+      "name": "Dassault Aviation société anonyme",
+      "weight": "0.000410307507",
+      "market_cap": 29329718387,
+      "float_factor": 0.2174,
+      "listings": [
+        "DUAVF"
+      ],
+      "otc": [
+        "DUAVF"
+      ]
+    },
+    {
+      "ticker": "IDR.MC",
+      "name": "Indra Sistemas, S.A.",
+      "weight": "0.000404938397",
+      "market_cap": 12697700235,
+      "float_factor": 0.4955,
+      "listings": [
+        "ISMAY"
+      ],
+      "otc": [
+        "ISMAY"
+      ]
+    },
+    {
+      "ticker": "YAR.OL",
+      "name": "Yara International ASA",
+      "weight": "0.000402235993",
+      "market_cap": 9796385415,
+      "float_factor": 0.638,
+      "listings": [
+        "YARIY"
+      ],
+      "otc": [
+        "YARIY"
+      ]
+    },
+    {
+      "ticker": "EMSN.SW",
+      "name": "EMS-CHEMIE HOLDING AG",
+      "weight": "0.000401314333",
+      "market_cap": 21438789403,
+      "float_factor": 0.2909,
+      "listings": [
+        "EMSCY"
+      ],
+      "otc": [
+        "EMSCY"
+      ]
+    },
+    {
+      "ticker": "IG.MI",
+      "name": "Italgas S.p.A.",
+      "weight": "0.000398854641",
+      "market_cap": 10109228848,
+      "float_factor": 0.6131,
+      "listings": [
+        "ITGGF"
+      ],
+      "otc": [
+        "ITGGF"
       ]
     },
     {
       "ticker": "LIFCO-B.ST",
       "name": "Lifco AB (publ)",
-      "weight": "0.000459461188",
+      "weight": "0.000397419207",
+      "market_cap": 12676380482,
+      "float_factor": 0.4872,
       "listings": [
+        "LFCBY"
+      ],
+      "otc": [
         "LFCBY"
       ]
     },
     {
-      "ticker": "GETI-B.ST",
-      "name": "Getinge AB (publ)",
-      "weight": "0.000439659642",
+      "ticker": "ICG.L",
+      "name": "ICG plc",
+      "weight": "0.000396424850",
+      "market_cap": 6373305387,
+      "float_factor": 0.9665,
       "listings": [
-        "GNGBY"
+        "ICGUF"
+      ],
+      "otc": [
+        "ICGUF"
       ]
     },
     {
-      "ticker": "AUTO.L",
-      "name": "Autotrader Group plc",
-      "weight": "0.000435151654",
+      "ticker": "ABF.L",
+      "name": "Associated British Foods plc",
+      "weight": "0.000395900021",
+      "market_cap": 17030200218,
+      "float_factor": 0.3612,
       "listings": [
-        "ATDRY"
+        "ASBFY"
+      ],
+      "otc": [
+        "ASBFY"
       ]
     },
     {
-      "ticker": "BTRW.L",
-      "name": "Barratt Redrow plc",
-      "weight": "0.000427525493",
+      "ticker": "IMCD.AS",
+      "name": "IMCD N.V.",
+      "weight": "0.000394022403",
+      "market_cap": 6514559312,
+      "float_factor": 0.9398,
       "listings": [
-        "BTDPY"
+        "IMCDY"
+      ],
+      "otc": [
+        "IMCDY"
       ]
     },
     {
-      "ticker": "ALO.PA",
-      "name": "Alstom SA",
-      "weight": "0.000424924474",
+      "ticker": "NIBE-B.ST",
+      "name": "NIBE Industrier AB (publ)",
+      "weight": "0.000389215339",
+      "market_cap": 8366460933,
+      "float_factor": 0.7229,
       "listings": [
-        "ALSMY"
-      ]
-    },
-    {
-      "ticker": "SSAB-B.ST",
-      "name": "SSAB AB (publ)",
-      "weight": "0.000423562811",
-      "listings": [
-        "SSAAY"
+        "NIABY"
+      ],
+      "otc": [
+        "NIABY"
       ]
     },
     {
       "ticker": "SYENS.BR",
       "name": "Syensqo SA/NV",
-      "weight": "0.000421110766",
+      "weight": "0.000378653944",
+      "market_cap": 8671333313,
+      "float_factor": 0.6785,
       "listings": [
         "SYNSY"
+      ],
+      "otc": [
+        "SYNSY"
+      ]
+    },
+    {
+      "ticker": "AS",
+      "name": "Amer Sports",
+      "weight": "0.000374608957",
+      "market_cap": 17704843264,
+      "float_factor": 0.3288
+    },
+    {
+      "ticker": "BARN.SW",
+      "name": "Barry Callebaut AG",
+      "weight": "0.000373330454",
+      "market_cap": 8349450556,
+      "float_factor": 0.6948,
+      "listings": [
+        "BRRLY"
+      ],
+      "otc": [
+        "BRRLY"
+      ]
+    },
+    {
+      "ticker": "IPN.PA",
+      "name": "Ipsen S.A.",
+      "weight": "0.000368795283",
+      "market_cap": 15762880499,
+      "float_factor": 0.3636,
+      "listings": [
+        "IPSEY"
+      ],
+      "otc": [
+        "IPSEY"
+      ]
+    },
+    {
+      "ticker": "REC.MI",
+      "name": "Recordati Industria Chimica e Farmaceutica S.p.A.",
+      "weight": "0.000368686328",
+      "market_cap": 11840809278,
+      "float_factor": 0.4838,
+      "listings": [
+        "RICFY"
+      ],
+      "otc": [
+        "RICFY"
       ]
     },
     {
       "ticker": "SIGN.SW",
       "name": "SIG Group AG",
-      "weight": "0.000421037780",
+      "weight": "0.000368220074",
+      "market_cap": 6938278807,
+      "float_factor": 0.8247,
       "listings": [
         "SIGCY"
-      ]
-    },
-    {
-      "ticker": "RNO.PA",
-      "name": "Renault SA",
-      "weight": "0.000420718844",
-      "listings": [
-        "RNLSY"
-      ]
-    },
-    {
-      "ticker": "BLND.L",
-      "name": "British Land Company PLC",
-      "weight": "0.000411231859",
-      "listings": [
-        "BTLCY"
-      ]
-    },
-    {
-      "ticker": "SW.PA",
-      "name": "Sodexo S.A.",
-      "weight": "0.000409802409",
-      "listings": [
-        "SDXAY"
-      ]
-    },
-    {
-      "ticker": "PSN.L",
-      "name": "Persimmon Plc",
-      "weight": "0.000409274353",
-      "listings": [
-        "PSMMY"
+      ],
+      "otc": [
+        "SIGCY"
       ]
     },
     {
       "ticker": "WPP.L",
       "name": "WPP plc",
-      "weight": "0.000405736112",
+      "weight": "0.000361896673",
+      "market_cap": 5623447552,
+      "float_factor": 1.0,
       "listings": [
         "WPP"
       ]
     },
     {
+      "ticker": "BLND.L",
+      "name": "British Land Company PLC",
+      "weight": "0.000360987601",
+      "market_cap": 5672652050,
+      "float_factor": 0.9888,
+      "listings": [
+        "BTLCY"
+      ],
+      "otc": [
+        "BTLCY"
+      ]
+    },
+    {
+      "ticker": "GET.PA",
+      "name": "Getlink SE",
+      "weight": "0.000359784925",
+      "market_cap": 12030594952,
+      "float_factor": 0.4647,
+      "listings": [
+        "GRPTY"
+      ],
+      "otc": [
+        "GRPTY"
+      ]
+    },
+    {
+      "ticker": "AUTO.L",
+      "name": "Autotrader Group plc",
+      "weight": "0.000357873783",
+      "market_cap": 5560936586,
+      "float_factor": 1.0,
+      "listings": [
+        "ATDRY"
+      ],
+      "otc": [
+        "ATDRY"
+      ]
+    },
+    {
+      "ticker": "HAG.DE",
+      "name": "Hensoldt AG",
+      "weight": "0.000356970086",
+      "market_cap": 11649654148,
+      "float_factor": 0.4761,
+      "listings": [
+        "HAGHY",
+        "HAG.F"
+      ],
+      "otc": [
+        "HAGHY"
+      ]
+    },
+    {
+      "ticker": "GJF.OL",
+      "name": "Gjensidige Forsikring ASA",
+      "weight": "0.000353610584",
+      "market_cap": 14308970315,
+      "float_factor": 0.384,
+      "listings": [
+        "GJNSY"
+      ],
+      "otc": [
+        "GJNSY"
+      ]
+    },
+    {
+      "ticker": "WTB.L",
+      "name": "Whitbread plc",
+      "weight": "0.000353333009",
+      "market_cap": 6058507807,
+      "float_factor": 0.9062,
+      "listings": [
+        "WTBDY"
+      ],
+      "otc": [
+        "WTBDY"
+      ]
+    },
+    {
+      "ticker": "AMUN.PA",
+      "name": "Amundi S.A.",
+      "weight": "0.000350512830",
+      "market_cap": 20706569507,
+      "float_factor": 0.263,
+      "listings": [
+        "AMDUF"
+      ],
+      "otc": [
+        "AMDUF"
+      ]
+    },
+    {
+      "ticker": "INIO",
+      "name": "INNIO N.V.",
+      "weight": "0.000350334383",
+      "market_cap": 9840000000,
+      "float_factor": 0.5532
+    },
+    {
       "ticker": "P911.DE",
       "name": "Dr. Ing. h.c. F. Porsche AG",
-      "weight": "0.000402452053",
+      "weight": "0.000349203330",
+      "market_cap": 44115509415,
+      "float_factor": 0.123,
       "listings": [
+        "DRPRY"
+      ],
+      "otc": [
         "DRPRY"
       ]
     },
     {
-      "ticker": "JMT.LS",
-      "name": "Jerónimo Martins, SGPS, S.A.",
-      "weight": "0.000398404019",
-      "listings": [
-        "JRONY"
+      "ticker": "VAL",
+      "name": "Valaris",
+      "weight": "0.000349096254",
+      "market_cap": 5426280448,
+      "float_factor": 0.9997,
+      "otc": [
+        "VAL"
       ]
     },
     {
-      "ticker": "ABDN.L",
-      "name": "Aberdeen Group Plc",
-      "weight": "0.000393042203",
+      "ticker": "LIVN",
+      "name": "LivaNova",
+      "weight": "0.000347901672",
+      "market_cap": 5432110080,
+      "float_factor": 0.9952
+    },
+    {
+      "ticker": "ABVX.PA",
+      "name": "ABIVAX Société Anonyme",
+      "weight": "0.000346825642",
+      "market_cap": 6304263680,
+      "float_factor": 0.8549,
       "listings": [
-        "SLFPY"
+        "ABVX"
       ]
     },
     {
-      "ticker": "BARN.SW",
-      "name": "Barry Callebaut AG",
-      "weight": "0.000387150929",
+      "ticker": "AVOL.SW",
+      "name": "Avolta AG",
+      "weight": "0.000336611673",
+      "market_cap": 7997511041,
+      "float_factor": 0.654,
       "listings": [
-        "BRRLY"
-      ]
-    },
-    {
-      "ticker": "RAND.AS",
-      "name": "Randstad N.V.",
-      "weight": "0.000380853125",
-      "listings": [
-        "RANJY"
+        "DUFRY"
+      ],
+      "otc": [
+        "DUFRY"
       ]
     },
     {
       "ticker": "RMV.L",
       "name": "Rightmove plc",
-      "weight": "0.000379607861",
+      "weight": "0.000332662648",
+      "market_cap": 5169185269,
+      "float_factor": 1.0,
       "listings": [
+        "RMVEY"
+      ],
+      "otc": [
         "RMVEY"
       ]
     },
     {
-      "ticker": "VER.VI",
-      "name": "VERBUND AG",
-      "weight": "0.000376459122",
+      "ticker": "ABDN.L",
+      "name": "Aberdeen Group Plc",
+      "weight": "0.000331998367",
+      "market_cap": 5251799499,
+      "float_factor": 0.9823,
       "listings": [
-        "OEZVY"
+        "SLFPY"
+      ],
+      "otc": [
+        "SLFPY"
+      ]
+    },
+    {
+      "ticker": "EVK.DE",
+      "name": "Evonik Industries AG",
+      "weight": "0.000330654013",
+      "market_cap": 9202393596,
+      "float_factor": 0.5583,
+      "listings": [
+        "EVKIY"
+      ],
+      "otc": [
+        "EVKIY"
       ]
     },
     {
       "ticker": "BRBY.L",
       "name": "Burberry Group plc",
-      "weight": "0.000374636700",
+      "weight": "0.000328557730",
+      "market_cap": 5184905112,
+      "float_factor": 0.9847,
       "listings": [
+        "BURBY"
+      ],
+      "otc": [
         "BURBY"
       ]
     },
     {
-      "ticker": "ELISA.HE",
-      "name": "Elisa Oyj",
-      "weight": "0.000373373390",
+      "ticker": "VER.VI",
+      "name": "VERBUND AG",
+      "weight": "0.000325289396",
+      "market_cap": 26603227883,
+      "float_factor": 0.19,
       "listings": [
-        "ELMUY"
+        "OEZVY",
+        "OEWA.F"
+      ],
+      "otc": [
+        "OEZVY"
       ]
     },
     {
       "ticker": "ADEN.SW",
       "name": "Adecco Group AG",
-      "weight": "0.000364652539",
+      "weight": "0.000321841079",
+      "market_cap": 5004251532,
+      "float_factor": 0.9994,
       "listings": [
+        "AHEXY"
+      ],
+      "otc": [
         "AHEXY"
       ]
     },
     {
-      "ticker": "TEMN.SW",
-      "name": "Temenos AG",
-      "weight": "0.000362816545",
+      "ticker": "BMED.MI",
+      "name": "Banca Mediolanum S.p.A.",
+      "weight": "0.000320794187",
+      "market_cap": 16396169045,
+      "float_factor": 0.304,
       "listings": [
-        "TMSNY"
+        "BNCDY"
+      ],
+      "otc": [
+        "BNCDY"
+      ]
+    },
+    {
+      "ticker": "NE",
+      "name": "Noble Corporation",
+      "weight": "0.000320697045",
+      "market_cap": 6311431168,
+      "float_factor": 0.7896
+    },
+    {
+      "ticker": "BTRW.L",
+      "name": "Barratt Redrow plc",
+      "weight": "0.000315316104",
+      "market_cap": 5005061399,
+      "float_factor": 0.9789,
+      "listings": [
+        "BTDPY"
+      ],
+      "otc": [
+        "BTDPY"
+      ]
+    },
+    {
+      "ticker": "GETI-B.ST",
+      "name": "Getinge AB (publ)",
+      "weight": "0.000313063968",
+      "market_cap": 7421613147,
+      "float_factor": 0.6555,
+      "listings": [
+        "GNGBY"
+      ],
+      "otc": [
+        "GNGBY"
+      ]
+    },
+    {
+      "ticker": "PSN.L",
+      "name": "Persimmon Plc",
+      "weight": "0.000311920267",
+      "market_cap": 4919882573,
+      "float_factor": 0.9852,
+      "listings": [
+        "PSMMY"
+      ],
+      "otc": [
+        "PSMMY"
       ]
     },
     {
       "ticker": "ENG.MC",
       "name": "Enagás, S.A.",
-      "weight": "0.000341641027",
+      "weight": "0.000309054786",
+      "market_cap": 5345205894,
+      "float_factor": 0.8984,
       "listings": [
+        "ENGGY"
+      ],
+      "otc": [
         "ENGGY"
       ]
     },
     {
-      "ticker": "BKG.L",
-      "name": "The Berkeley Group Holdings plc",
-      "weight": "0.000328510298",
+      "ticker": "DIE.BR",
+      "name": "D'Ieteren Group SA",
+      "weight": "0.000306081808",
+      "market_cap": 9675676623,
+      "float_factor": 0.4916,
       "listings": [
-        "BKGFY"
+        "SIETY"
+      ],
+      "otc": [
+        "SIETY"
       ]
+    },
+    {
+      "ticker": "VEON",
+      "name": "VEON",
+      "weight": "0.000301554293",
+      "market_cap": 5217612288,
+      "float_factor": 0.8981
+    },
+    {
+      "ticker": "LEG.DE",
+      "name": "LEG Immobilien SE",
+      "weight": "0.000301444246",
+      "market_cap": 4686994346,
+      "float_factor": 0.9994,
+      "listings": [
+        "LGMMY"
+      ],
+      "otc": [
+        "LGMMY"
+      ]
+    },
+    {
+      "ticker": "ANA.MC",
+      "name": "Acciona, S.A.",
+      "weight": "0.000298074754",
+      "market_cap": 10919771437,
+      "float_factor": 0.4242,
+      "listings": [
+        "ACXIF"
+      ],
+      "otc": [
+        "ACXIF"
+      ]
+    },
+    {
+      "ticker": "SW.PA",
+      "name": "Sodexo S.A.",
+      "weight": "0.000296557205",
+      "market_cap": 10128846311,
+      "float_factor": 0.455,
+      "listings": [
+        "SDXAY"
+      ],
+      "otc": [
+        "SDXAY"
+      ]
+    },
+    {
+      "ticker": "RNO.PA",
+      "name": "Renault SA",
+      "weight": "0.000294567967",
+      "market_cap": 8301696048,
+      "float_factor": 0.5514,
+      "listings": [
+        "RNLSY"
+      ],
+      "otc": [
+        "RNLSY"
+      ]
+    },
+    {
+      "ticker": "LISN.SW",
+      "name": "Chocoladefabriken Lindt & Sprüngli AG",
+      "weight": "0.000294145424",
+      "market_cap": 22115003893,
+      "float_factor": 0.2067,
+      "listings": [
+        "LISP.SW",
+        "CHLSY"
+      ],
+      "otc": [
+        "CHLSY"
+      ]
+    },
+    {
+      "ticker": "DEMANT.CO",
+      "name": "Demant A/S",
+      "weight": "0.000291806920",
+      "market_cap": 11407669824,
+      "float_factor": 0.3975,
+      "listings": [
+        "WILYY"
+      ],
+      "otc": [
+        "WILYY"
+      ]
+    },
+    {
+      "ticker": "CPR.MI",
+      "name": "Davide Campari-Milano N.V.",
+      "weight": "0.000289534004",
+      "market_cap": 9398799044,
+      "float_factor": 0.4787,
+      "listings": [
+        "DVCMY"
+      ],
+      "otc": [
+        "DVCMY"
+      ]
+    },
+    {
+      "ticker": "GRFS",
+      "name": "Grifols",
+      "weight": "0.000288225386",
+      "market_cap": 4478682624,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "VAR.OL",
+      "name": "Vår Energi ASA",
+      "weight": "0.000284739627",
+      "market_cap": 11587142594,
+      "float_factor": 0.3818,
+      "listings": [
+        "VARRY"
+      ],
+      "otc": [
+        "VARRY"
+      ]
+    },
+    {
+      "ticker": "EDPR.LS",
+      "name": "EDP Renewables, S.A.",
+      "weight": "0.000283518096",
+      "market_cap": 15383463769,
+      "float_factor": 0.2864,
+      "listings": [
+        "EDRVY"
+      ],
+      "otc": [
+        "EDRVY"
+      ]
+    },
+    {
+      "ticker": "RIG",
+      "name": "Transocean",
+      "weight": "0.000280769025",
+      "market_cap": 9721901056,
+      "float_factor": 0.4488
+    },
+    {
+      "ticker": "ADP.PA",
+      "name": "Aeroports de Paris SA",
+      "weight": "0.000270242081",
+      "market_cap": 13177571010,
+      "float_factor": 0.3187,
+      "listings": [
+        "ARRPY"
+      ],
+      "otc": [
+        "ARRPY"
+      ]
+    },
+    {
+      "ticker": "TEMN.SW",
+      "name": "Temenos AG",
+      "weight": "0.000268115451",
+      "market_cap": 5495671431,
+      "float_factor": 0.7581,
+      "listings": [
+        "TMSNY"
+      ],
+      "otc": [
+        "TMSNY"
+      ]
+    },
+    {
+      "ticker": "MRX",
+      "name": "Marex Group",
+      "weight": "0.000267963079",
+      "market_cap": 4545070592,
+      "float_factor": 0.9161
+    },
+    {
+      "ticker": "CRSP",
+      "name": "CRISPR Therapeutics",
+      "weight": "0.000267172337",
+      "market_cap": 4169094912,
+      "float_factor": 0.9958
     },
     {
       "ticker": "MNDI.L",
       "name": "Mondi plc",
-      "weight": "0.000327167390",
+      "weight": "0.000266465249",
+      "market_cap": 4173948271,
+      "float_factor": 0.992,
       "listings": [
         "MONDY"
-      ]
-    },
-    {
-      "ticker": "PAH3.DE",
-      "name": "Porsche Automobil Holding SE",
-      "weight": "0.000320137649",
-      "listings": [
-        "POAHY"
+      ],
+      "otc": [
+        "MONDY"
       ]
     },
     {
       "ticker": "JMAT.L",
       "name": "Johnson Matthey Plc",
-      "weight": "0.000302812216",
+      "weight": "0.000262998436",
+      "market_cap": 4086685567,
+      "float_factor": 1.0,
       "listings": [
+        "JMPLY"
+      ],
+      "otc": [
         "JMPLY"
       ]
     },
     {
+      "ticker": "BCVN.SW",
+      "name": "Banque Cantonale Vaudoise",
+      "weight": "0.000262711882",
+      "market_cap": 12488475468,
+      "float_factor": 0.3269,
+      "listings": [
+        "BQCNF"
+      ],
+      "otc": [
+        "BQCNF"
+      ]
+    },
+    {
+      "ticker": "SALM.OL",
+      "name": "SalMar ASA",
+      "weight": "0.000260080959",
+      "market_cap": 7843476406,
+      "float_factor": 0.5153,
+      "listings": [
+        "SALRY"
+      ],
+      "otc": [
+        "SALRY"
+      ]
+    },
+    {
+      "ticker": "RAA.DE",
+      "name": "RATIONAL Aktiengesellschaft",
+      "weight": "0.000259952671",
+      "market_cap": 7645809806,
+      "float_factor": 0.5283,
+      "listings": [
+        "RATIY",
+        "RAA.F"
+      ],
+      "otc": [
+        "RATIY"
+      ]
+    },
+    {
+      "ticker": "GTX",
+      "name": "Garrett Motion",
+      "weight": "0.000257976954",
+      "market_cap": 4053939968,
+      "float_factor": 0.9888
+    },
+    {
       "ticker": "ENT.L",
       "name": "Entain Plc",
-      "weight": "0.000288059189",
+      "weight": "0.000257303545",
+      "market_cap": 4013740891,
+      "float_factor": 0.9961,
       "listings": [
+        "GMVHY"
+      ],
+      "otc": [
         "GMVHY"
       ]
     },
     {
-      "ticker": "LEG.DE",
-      "name": "LEG Immobilien SE",
-      "weight": "0.000282233060",
+      "ticker": "BIM.PA",
+      "name": "bioMérieux S.A.",
+      "weight": "0.000255300913",
+      "market_cap": 11665123484,
+      "float_factor": 0.3401,
       "listings": [
-        "LGMMY"
+        "BMXXY"
+      ],
+      "otc": [
+        "BMXXY"
       ]
+    },
+    {
+      "ticker": "SRAD",
+      "name": "Sportradar",
+      "weight": "0.000249501986",
+      "market_cap": 3876966656,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "ELISA.HE",
+      "name": "Elisa Oyj",
+      "weight": "0.000248825016",
+      "market_cap": 5784353011,
+      "float_factor": 0.6684,
+      "listings": [
+        "ELMUY"
+      ],
+      "otc": [
+        "ELMUY"
+      ]
+    },
+    {
+      "ticker": "MAP.MC",
+      "name": "Mapfre, S.A.",
+      "weight": "0.000248621011",
+      "market_cap": 12863869412,
+      "float_factor": 0.3003,
+      "listings": [
+        "MPFRY"
+      ],
+      "otc": [
+        "MPFRY"
+      ]
+    },
+    {
+      "ticker": "PAH3.DE",
+      "name": "Porsche Automobil Holding SE",
+      "weight": "0.000244126883",
+      "market_cap": 7586887296,
+      "float_factor": 0.5,
+      "listings": [
+        "POAHY"
+      ],
+      "otc": [
+        "POAHY"
+      ]
+    },
+    {
+      "ticker": "SMMT",
+      "name": "Summit Therapeutics",
+      "weight": "0.000236538483",
+      "market_cap": 19162343424,
+      "float_factor": 0.1918
+    },
+    {
+      "ticker": "NEM.DE",
+      "name": "Nemetschek SE",
+      "weight": "0.000224481940",
+      "market_cap": 6377403284,
+      "float_factor": 0.547,
+      "listings": [
+        "NEMKY",
+        "NEM.F"
+      ],
+      "otc": [
+        "NEMKY"
+      ]
+    },
+    {
+      "ticker": "RAND.AS",
+      "name": "Randstad N.V.",
+      "weight": "0.000221867071",
+      "market_cap": 7830185583,
+      "float_factor": 0.4403,
+      "listings": [
+        "RANJY"
+      ],
+      "otc": [
+        "RANJY"
+      ]
+    },
+    {
+      "ticker": "BKG.L",
+      "name": "The Berkeley Group Holdings plc",
+      "weight": "0.000218207273",
+      "market_cap": 3460145638,
+      "float_factor": 0.9799,
+      "listings": [
+        "BKGFY"
+      ],
+      "otc": [
+        "BKGFY"
+      ]
+    },
+    {
+      "ticker": "COV.PA",
+      "name": "Covivio",
+      "weight": "0.000217949253",
+      "market_cap": 5360423978,
+      "float_factor": 0.6318,
+      "listings": [
+        "FNCDY"
+      ],
+      "otc": [
+        "FNCDY"
+      ]
+    },
+    {
+      "ticker": "LBTYB",
+      "name": "Liberty Global",
+      "weight": "0.000217428154",
+      "market_cap": 4221374720,
+      "float_factor": 0.8003
     },
     {
       "ticker": "AKE.PA",
       "name": "Arkema S.A.",
-      "weight": "0.000275545356",
+      "weight": "0.000215542568",
+      "market_cap": 4513462132,
+      "float_factor": 0.7421,
       "listings": [
         "ARKAY"
+      ],
+      "otc": [
+        "ARKAY"
+      ]
+    },
+    {
+      "ticker": "KLAR",
+      "name": "Klarna",
+      "weight": "0.000209930622",
+      "market_cap": 5849785344,
+      "float_factor": 0.5576
+    },
+    {
+      "ticker": "ALO.PA",
+      "name": "Alstom SA",
+      "weight": "0.000208951384",
+      "market_cap": 4451564911,
+      "float_factor": 0.7294,
+      "listings": [
+        "ALSMY"
+      ],
+      "otc": [
+        "ALSMY"
+      ]
+    },
+    {
+      "ticker": "VGNT",
+      "name": "Versigent",
+      "weight": "0.000204493177",
+      "market_cap": 3209971456,
+      "float_factor": 0.9899
+    },
+    {
+      "ticker": "GFC.PA",
+      "name": "Gecina",
+      "weight": "0.000198184687",
+      "market_cap": 5072473130,
+      "float_factor": 0.6071,
+      "listings": [
+        "GECFF"
+      ],
+      "otc": [
+        "GECFF"
       ]
     },
     {
       "ticker": "TW.L",
       "name": "Taylor Wimpey plc",
-      "weight": "0.000268328017",
+      "weight": "0.000196910371",
+      "market_cap": 3059754969,
+      "float_factor": 1.0,
       "listings": [
+        "TWODY"
+      ],
+      "otc": [
         "TWODY"
       ]
     },
     {
-      "ticker": "GFC.PA",
-      "name": "Gecina",
-      "weight": "0.000262678437",
+      "ticker": "TRMD",
+      "name": "TORM",
+      "weight": "0.000187625362",
+      "market_cap": 3651591936,
+      "float_factor": 0.7984
+    },
+    {
+      "ticker": "BKW.SW",
+      "name": "BKW AG",
+      "weight": "0.000185103257",
+      "market_cap": 7679284530,
+      "float_factor": 0.3746,
       "listings": [
-        "GECFF"
+        "BKWAF"
+      ],
+      "otc": [
+        "BKWAF"
       ]
     },
     {
-      "ticker": "UNIAXA.MI",
-      "name": "UNIPOL AXA",
-      "weight": "0.000000009243",
-      "listings": []
+      "ticker": "AAF.L",
+      "name": "Airtel Africa Plc",
+      "weight": "0.000173985158",
+      "market_cap": 13226513163,
+      "float_factor": 0.2044,
+      "listings": [
+        "AARTY"
+      ],
+      "otc": [
+        "AARTY"
+      ]
+    },
+    {
+      "ticker": "CSTM",
+      "name": "Constellium",
+      "weight": "0.000164439192",
+      "market_cap": 2807779072,
+      "float_factor": 0.91
+    },
+    {
+      "ticker": "BZU.MI",
+      "name": "Buzzi S.p.A.",
+      "weight": "0.000162142952",
+      "market_cap": 8309867506,
+      "float_factor": 0.3032,
+      "listings": [
+        "BZZUY"
+      ],
+      "otc": [
+        "BZZUY"
+      ]
+    },
+    {
+      "ticker": "LUND-B.ST",
+      "name": "L E Lundbergföretagen AB (publ)",
+      "weight": "0.000156178683",
+      "market_cap": 13567348759,
+      "float_factor": 0.1789,
+      "listings": [
+        "LBGUF"
+      ],
+      "otc": [
+        "LBGUF"
+      ]
+    },
+    {
+      "ticker": "SMDS",
+      "name": "DS Smith plc",
+      "weight": "0.000149084676",
+      "market_cap": 2316600064,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "LKFT",
+      "name": "Lakefront Biotherapeutics",
+      "weight": "0.000144727453",
+      "market_cap": 2248893952,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "SGHC",
+      "name": "Super Group",
+      "weight": "0.000140196535",
+      "market_cap": 5661348352,
+      "float_factor": 0.3848
+    },
+    {
+      "ticker": "PRGO",
+      "name": "Perrigo",
+      "weight": "0.000136198580",
+      "market_cap": 2126444672,
+      "float_factor": 0.9953
+    },
+    {
+      "ticker": "CMBT",
+      "name": "CMB.TECH",
+      "weight": "0.000132362002",
+      "market_cap": 5368140800,
+      "float_factor": 0.3831
+    },
+    {
+      "ticker": "BIRK",
+      "name": "Birkenstock",
+      "weight": "0.000121749520",
+      "market_cap": 4166134272,
+      "float_factor": 0.4541
+    },
+    {
+      "ticker": "NAMS",
+      "name": "NewAmsterdam Pharma Company",
+      "weight": "0.000121138722",
+      "market_cap": 2758390016,
+      "float_factor": 0.6824
+    },
+    {
+      "ticker": "GLOB",
+      "name": "Globant",
+      "weight": "0.000115400780",
+      "market_cap": 1894287104,
+      "float_factor": 0.9466
+    },
+    {
+      "ticker": "NVTS",
+      "name": "Navitas Semiconductor",
+      "weight": "0.000112553677",
+      "market_cap": 1875772288,
+      "float_factor": 0.9324
+    },
+    {
+      "ticker": "CDLR",
+      "name": "Cadeler A/S",
+      "weight": "0.000111931270",
+      "market_cap": 1837443072,
+      "float_factor": 0.9466
+    },
+    {
+      "ticker": "CPRI",
+      "name": "Capri Holdings",
+      "weight": "0.000109894198",
+      "market_cap": 1716638592,
+      "float_factor": 0.9948
+    },
+    {
+      "ticker": "PHVS",
+      "name": "Pharvaris",
+      "weight": "0.000104007448",
+      "market_cap": 2218619136,
+      "float_factor": 0.7284
+    },
+    {
+      "ticker": "AYV.PA",
+      "name": "Ayvens",
+      "weight": "0.000099735204",
+      "market_cap": 8132882384,
+      "float_factor": 0.1906,
+      "listings": [
+        "ALLDF"
+      ],
+      "otc": [
+        "ALLDF"
+      ]
+    },
+    {
+      "ticker": "IMCR",
+      "name": "Immunocore",
+      "weight": "0.000086808930",
+      "market_cap": 1515814784,
+      "float_factor": 0.8899
+    },
+    {
+      "ticker": "NOMD",
+      "name": "Nomad Foods",
+      "weight": "0.000085453436",
+      "market_cap": 1633186176,
+      "float_factor": 0.813
+    },
+    {
+      "ticker": "GSL",
+      "name": "Global Ship Lease",
+      "weight": "0.000084117142",
+      "market_cap": 1476560768,
+      "float_factor": 0.8852
+    },
+    {
+      "ticker": "QURE",
+      "name": "uniQure",
+      "weight": "0.000078597604",
+      "market_cap": 1469409280,
+      "float_factor": 0.8312
+    },
+    {
+      "ticker": "NVCR",
+      "name": "Novocure",
+      "weight": "0.000076084004",
+      "market_cap": 1419359744,
+      "float_factor": 0.8329
+    },
+    {
+      "ticker": "GENI",
+      "name": "Genius Sports",
+      "weight": "0.000075942799",
+      "market_cap": 1508374272,
+      "float_factor": 0.7823
+    },
+    {
+      "ticker": "IQMX",
+      "name": "IQM Quantum Computers",
+      "weight": "0.000072644403",
+      "market_cap": 1773684608,
+      "float_factor": 0.6364
+    },
+    {
+      "ticker": "ADNT",
+      "name": "Adient",
+      "weight": "0.000070415313",
+      "market_cap": 1116626304,
+      "float_factor": 0.9799
+    },
+    {
+      "ticker": "CRTO",
+      "name": "Criteo",
+      "weight": "0.000068626636",
+      "market_cap": 1210183040,
+      "float_factor": 0.8812
+    },
+    {
+      "ticker": "SLN",
+      "name": "Silence Therapeutics",
+      "weight": "0.000068080696",
+      "market_cap": 1254185472,
+      "float_factor": 0.8435
+    },
+    {
+      "ticker": "NBTX",
+      "name": "Nanobiotix",
+      "weight": "0.000067610475",
+      "market_cap": 1522858880,
+      "float_factor": 0.6899
+    },
+    {
+      "ticker": "DOLE",
+      "name": "Dole PLC",
+      "weight": "0.000062801845",
+      "market_cap": 1251785088,
+      "float_factor": 0.7796
+    },
+    {
+      "ticker": "CLVT",
+      "name": "Clarivate",
+      "weight": "0.000061270240",
+      "market_cap": 1298996992,
+      "float_factor": 0.7329
+    },
+    {
+      "ticker": "CMPS",
+      "name": "COMPASS Pathways",
+      "weight": "0.000059793170",
+      "market_cap": 1197452416,
+      "float_factor": 0.7759
+    },
+    {
+      "ticker": "MANU",
+      "name": "Manchester United",
+      "weight": "0.000059070288",
+      "market_cap": 4141518336,
+      "float_factor": 0.2216
+    },
+    {
+      "ticker": "IHS",
+      "name": "IHS Towers",
+      "weight": "0.000058810480",
+      "market_cap": 2875896320,
+      "float_factor": 0.3178
+    },
+    {
+      "ticker": "BRSL",
+      "name": "Brightstar Lottery",
+      "weight": "0.000051273881",
+      "market_cap": 1553688320,
+      "float_factor": 0.5128
+    },
+    {
+      "ticker": "MLTX",
+      "name": "MoonLake Immunotherapeutics",
+      "weight": "0.000049328242",
+      "market_cap": 1200004352,
+      "float_factor": 0.6387
+    },
+    {
+      "ticker": "CMPR",
+      "name": "Cimpress",
+      "weight": "0.000048361939",
+      "market_cap": 1242374400,
+      "float_factor": 0.6049
+    },
+    {
+      "ticker": "STVN",
+      "name": "Stevanato Group",
+      "weight": "0.000045723521",
+      "market_cap": 3960365824,
+      "float_factor": 0.1794
+    },
+    {
+      "ticker": "NVGS",
+      "name": "Navigator Holdings",
+      "weight": "0.000044111672",
+      "market_cap": 1164287488,
+      "float_factor": 0.5887
+    },
+    {
+      "ticker": "ZGN",
+      "name": "Ermenegildo Zegna",
+      "weight": "0.000042913268",
+      "market_cap": 3371872768,
+      "float_factor": 0.1978
+    },
+    {
+      "ticker": "AMBP",
+      "name": "Ardagh Metal Packaging",
+      "weight": "0.000040733784",
+      "market_cap": 2653816064,
+      "float_factor": 0.2385
+    },
+    {
+      "ticker": "GHRS",
+      "name": "GH Research",
+      "weight": "0.000037353197",
+      "market_cap": 1231358976,
+      "float_factor": 0.4714
+    },
+    {
+      "ticker": "WWB",
+      "name": "Windward Bio Group AG",
+      "weight": "0.000036581263",
+      "market_cap": 1604268544,
+      "float_factor": 0.3543
+    },
+    {
+      "ticker": "NEXA",
+      "name": "Nexa Resources",
+      "weight": "0.000030679827",
+      "market_cap": 1349549312,
+      "float_factor": 0.3533
+    },
+    {
+      "ticker": "CAAP",
+      "name": "Corporación América Airports",
+      "weight": "0.000026423522",
+      "market_cap": 3892958720,
+      "float_factor": 0.1055
+    },
+    {
+      "ticker": "OPRA",
+      "name": "Opera",
+      "weight": "0.000023622462",
+      "market_cap": 1152964736,
+      "float_factor": 0.3184
+    },
+    {
+      "ticker": "AGRO",
+      "name": "Adecoagro",
+      "weight": "0.000016554693",
+      "market_cap": 1131174528,
+      "float_factor": 0.2274
+    },
+    {
+      "ticker": "LUXE",
+      "name": "LuxExperience",
+      "weight": "0.000015887799",
+      "market_cap": 1475230208,
+      "float_factor": 0.1673
+    },
+    {
+      "ticker": "VVVV",
+      "name": "vVARDIS Holding AG",
+      "weight": "0.000002881129",
+      "market_cap": 1069662208,
+      "float_factor": 0.0419
+    },
+    {
+      "ticker": "PSQL",
+      "name": "Pasqal Holding SA",
+      "weight": "0.000001346783",
+      "market_cap": 1021132672,
+      "float_factor": 0.0205
     }
   ]
 }

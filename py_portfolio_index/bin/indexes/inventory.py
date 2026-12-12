@@ -67,7 +67,7 @@ class IndexInventory(BaseModel):
         out = []
         start_date = None
         if item in self.json_keys:
-            with open(self.base / f"{item}.json") as f:
+            with open(self.base / f"{item}.json", encoding="utf-8") as f:
                 parsed = json.loads(f.read())
                 start_date = date.fromisoformat(parsed.get("as_of", datetime.now(timezone.utc).astimezone().date().isoformat()))
                 for row in parsed.get("components", []):
