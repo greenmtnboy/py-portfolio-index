@@ -1,15 +1,10 @@
 from __future__ import annotations
 
-import argparse
-import calendar
-import csv
 import json
 import re
-from collections import defaultdict
 from dataclasses import dataclass
-from datetime import date, datetime, timedelta
+from datetime import date, datetime
 from decimal import Decimal
-from io import StringIO
 from pathlib import Path
 from time import sleep
 from typing import TYPE_CHECKING
@@ -23,10 +18,6 @@ if TYPE_CHECKING:
 
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
-CRSP_CURRENT_URL = (
-    "https://crsp.org/wp-content/uploads/quarterly-index-constituents/"
-    "crsp_quarterly_constituents.csv"
-)
 VANGUARD_HOLDINGS_URL = (
     "https://investor.vanguard.com/investment-products/etfs/profile/api/"
     "{symbol}/portfolio-holding/stock.json"
@@ -50,68 +41,6 @@ class IndexSnapshot:
     name: str
     as_of: date
     components: list[IndexHolding]
-
-
-def _crsp_url_candidates(start: datetime) -> list[str]:
-    urls = [CRSP_CURRENT_URL]
-    candidate_months = [
-        start - timedelta(days=days)
-        for days in [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300]
-    ]
-    for candidate in candidate_months:
-        if candidate.month not in [3, 6, 9, 12]:
-            continue
-        _, last_day = calendar.monthrange(candidate.year, candidate.month)
-        for day in reversed(range(1, last_day + 1)):
-            urls.append(
-                "https://crsp.org/wp-content/uploads/"
-                f"crspmi_quarterly_constituents_{candidate.year}"
-                f"{candidate.month:02d}{day:02d}.csv"
-            )
-    return urls
-
-
-def fetch_crsp_indexes(
-    start: datetime | None = None,
-    request_get=requests.get,
-) -> list[IndexSnapshot]:
-    """Fetch CRSP data and normalize each index into an IndexSnapshot."""
-    response = None
-    for address in _crsp_url_candidates(start or datetime.now()):
-        print(f"Attempting CRSP holdings from {address}")
-        try:
-            candidate = request_get(
-                address,
-                allow_redirects=True,
-                headers=REQUEST_HEADERS,
-                timeout=30,
-            )
-        except requests.RequestException as error:
-            print(f"CRSP request failed: {error}")
-            continue
-        if candidate.ok and candidate.text.startswith("TradeDate"):
-            response = candidate
-            break
-
-    if response is None:
-        raise ValueError("Could not find current CRSP index results")
-
-    csv_reader = csv.reader(StringIO(response.text))
-    next(csv_reader)
-    indexes: dict[str, list[IndexHolding]] = defaultdict(list)
-    as_of_dates: dict[str, date] = {}
-    for row in csv_reader:
-        index_name = row[2]
-        ticker = row[-3].strip()
-        if not ticker:
-            continue
-        as_of_dates[index_name] = datetime.strptime(row[0], r"%m/%d/%Y").date()
-        indexes[index_name].append(IndexHolding(ticker=ticker, weight=row[-1]))
-
-    return [
-        IndexSnapshot(name=name, as_of=as_of_dates[name], components=components)
-        for name, components in indexes.items()
-    ]
 
 
 def fetch_vanguard_index(
@@ -246,25 +175,31 @@ def validate_snapshot(
     )
 
 
-def write_snapshot(snapshot: IndexSnapshot) -> None:
-    label = snapshot.name.replace(" ", "_").replace("/", "_").lower()
-    target = (
-        Path(__file__).parent.parent
-        / "py_portfolio_index"
-        / "bin"
-        / "indexes"
-        / f"{label}.json"
-    )
-    output = {
-        "name": snapshot.name,
-        "as_of": snapshot.as_of.isoformat(),
-        "components": [
-            {"ticker": holding.ticker, "weight": holding.weight}
-            for holding in snapshot.components
+TOTAL_MARKET_PATH = (
+    Path(__file__).parent.parent
+    / "py_portfolio_index"
+    / "bin"
+    / "indexes"
+    / "total_market.json"
+)
+
+
+def load_total_market(path: Path = TOTAL_MARKET_PATH) -> IndexSnapshot:
+    """The US symbols of the total market index build_cap_indexes.py wrote.
+
+    A company's other share classes count too, each at the company's weight.
+    """
+    with open(path, "r", encoding="utf-8") as f:
+        document = json.load(f)
+    return IndexSnapshot(
+        name=document["name"],
+        as_of=date.fromisoformat(document["as_of"]),
+        components=[
+            IndexHolding(ticker=symbol, weight=row["weight"])
+            for row in document["components"]
+            for symbol in [row["ticker"], *row.get("listings", [])]
         ],
-    }
-    with open(target, "w") as file:
-        json.dump(output, file, indent=2)
+    )
 
 
 def valid_tickers(info_cache: dict[str, bool]) -> list[str]:
@@ -321,42 +256,18 @@ def dropped_report(
 def main() -> None:
     from py_portfolio_index import PaperAlpacaProvider
 
-    parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "--source",
-        choices=["vanguard", "crsp"],
-        default="crsp",
-        help="Holdings source (default: CRSP)",
-    )
-    args = parser.parse_args()
-
     provider = PaperAlpacaProvider()
     info_cache: dict[str, bool] = {}
     renames = load_renames()
-    total_market: dict[str, str] = {}
     start = datetime.now()
 
-    if args.source == "vanguard":
-        snapshots = [fetch_vanguard_index()]
-    else:
-        snapshots = fetch_crsp_indexes(start=start)
-
-    for snapshot in snapshots:
-        if snapshot.name.lower().startswith("crsp"):
-            continue
-        snapshot = apply_renames(snapshot, renames)
-        if snapshot.name == "Total Market":
-            total_market = {h.ticker: h.weight for h in snapshot.components}
-        validated = validate_snapshot(snapshot, provider, info_cache)
-        if snapshot.name == "Total Market":
-            # build_cap_indexes.py builds total_market.json from market caps; CRSP's
-            # list is still validated, for the ticker cache and the dropped report
-            continue
-        write_snapshot(validated)
-        print(
-            f"Wrote {len(validated.components)} {validated.name} holdings "
-            f"in {datetime.now() - start}"
-        )
+    snapshot = apply_renames(load_total_market(), renames)
+    total_market = {h.ticker: h.weight for h in snapshot.components}
+    validated = validate_snapshot(snapshot, provider, info_cache)
+    print(
+        f"Validated {len(validated.components)} of {len(snapshot.components)} "
+        f"{snapshot.name} symbols in {datetime.now() - start}"
+    )
 
     target = (
         Path(__file__).parent.parent

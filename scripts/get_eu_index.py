@@ -1,6 +1,11 @@
-"""Build the international indexes, giving each company its home listing and its US listings.
+"""Find the US listings of the foreign companies an iShares fund holds, for scripts/data/us_listings.json.
 
-eu_index.json comes from an iShares Europe ETF, and world_ex_us.json from the
+This used to build eu_index.json and world_ex_us.json from the funds' weights.
+build_cap_indexes.py builds those from market caps now and reads each foreign
+company's US lines from us_listings.json, which this adds to; it writes no index.
+resolve_us_listings.py adds to the same file, from the cap ranking, without a fund.
+
+The Europe list comes from an iShares Europe ETF, and the world one from the
 non-US holdings of iShares MSCI ACWI; both name each stock's home exchange.
 Their symbols are bare (MC, ROP), and most of them are also US tickers
 for unrelated companies: MC is LVMH in Paris but Moelis & Co in New York. So each
@@ -16,7 +21,7 @@ what stops a lookalike ticker getting in.
 
     python scripts/get_eu_index.py [--index eu|world_ex_us] [--fund IEUR] [--source FILE] [--cache FILE]
 
-Each fetch of the holdings is saved to scripts/data/<index>_source.json, which
+Each fetch of the holdings is saved to scripts/data/<name>_source.json, which
 --source reads back instead. --cache keeps Yahoo quotes and OpenFIGI answers between runs, saved as it
 goes, as a full build makes a few thousand requests; a stopped build rerun
 with the same --cache resumes.
@@ -38,6 +43,7 @@ import requests
 
 INDEX_DIR = Path(__file__).parent.parent / "py_portfolio_index" / "bin" / "indexes"
 DATA = Path(__file__).parent / "data"
+US_LISTINGS = DATA / "us_listings.json"
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3"
 
@@ -471,6 +477,26 @@ def us_listings(companies: list[Company]) -> dict[str, list[str]]:
     return out
 
 
+def add_us_listings(rows: list[dict], path: Path | None = None) -> tuple[int, int]:
+    """Merge companies and their listings into the registry; returns how many were new and how many gained a listing."""
+    path = path or US_LISTINGS
+    known = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    by_ticker = {row["ticker"]: row for row in known}
+    added = extended = 0
+    for row in rows:
+        found = by_ticker.get(row["ticker"])
+        if found is None:
+            known.append(row)
+            by_ticker[row["ticker"]] = row
+            added += 1
+            continue
+        new = [x for x in row["listings"] if x not in found["listings"]]
+        found["listings"] += new
+        extended += bool(new)
+    path.write_text(json.dumps(known, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    return added, extended
+
+
 def fetch_components(fund: str, ex_us: bool = False) -> tuple[list[dict], str]:
     response = requests.get(FUNDS[fund], headers={"User-Agent": USER_AGENT}, timeout=60)
     response.raise_for_status()
@@ -538,30 +564,20 @@ def build_index(spec: IndexSpec, fund: str | None = None, source: Path | None = 
     if spec.require_us_listing:
         report_dropped(companies, reachable)
         companies = [c for c in companies if reachable(c)]
-    total = sum(c.weight for c in companies)
-
-    output = {
-        "name": spec.name,
-        "source": f"iShares {fund} holdings" + (", outside the US" if spec.ex_us else ""),
-        "as_of": as_of,
-        "components": [
-            {
-                "ticker": company.lines[0].home,
-                "name": company.name,
-                "weight": f"{company.weight / total:.12f}",
-                # other share classes, then the US lines
-                "listings": [x.home for x in company.lines[1:]] + listings[company.lines[0].home],
-                **({"otc": otc} if (otc := [x for x in listings[company.lines[0].home] if x in OTC]) else {}),
-            }
-            for company in companies
-        ],
-    }
-    with open(INDEX_DIR / spec.output, "w", encoding="utf-8") as f:
-        json.dump(output, f, indent=2, ensure_ascii=False)
-        f.write("\n")
+    rows = [
+        {
+            "ticker": company.lines[0].home,
+            "name": company.name,
+            # other share classes, then the US lines
+            "listings": [x.home for x in company.lines[1:]] + listings[company.lines[0].home],
+        }
+        for company in companies
+    ]
+    added, extended = add_us_listings(rows)
+    print(f"{US_LISTINGS.name}: {added} companies added, {extended} given more listings")
 
     covered = sum(c.weight for c in companies if reachable(c)) / fund_total
-    print(f"Saved {spec.output}: {len(companies)} companies, {covered:.1%} of the fund's weight with a US listing")
+    print(f"{spec.name}: {len(companies)} companies, {covered:.1%} of the fund's weight with a US listing")
 
 
 def report_dropped(companies: list[Company], reachable) -> None:

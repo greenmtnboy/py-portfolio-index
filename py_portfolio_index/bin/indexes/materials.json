@@ -1,338 +1,1034 @@
 {
   "name": "Materials",
-  "as_of": "2026-06-30",
+  "source": "company market caps from companiesmarketcap.com, floats from Yahoo",
+  "weighting": "float-adjusted market cap",
+  "as_of": "2026-12-12",
+  "total_market_cap": 1366297500664,
   "components": [
     {
-      "ticker": "LIN",
-      "weight": "0.161667424405"
-    },
-    {
       "ticker": "NEM",
-      "weight": "0.067148513334"
-    },
-    {
-      "ticker": "FCX",
-      "weight": "0.060884635490"
-    },
-    {
-      "ticker": "SHW",
-      "weight": "0.054330266114"
-    },
-    {
-      "ticker": "CRH",
-      "weight": "0.048149365189"
+      "name": "Newmont",
+      "weight": "0.093371573699",
+      "market_cap": 112399138816,
+      "float_factor": 0.9976
     },
     {
       "ticker": "ECL",
-      "weight": "0.047524915542"
+      "name": "Ecolab",
+      "weight": "0.070628931654",
+      "market_cap": 84992958464,
+      "float_factor": 0.998
+    },
+    {
+      "ticker": "SHW",
+      "name": "Sherwin-Williams",
+      "weight": "0.065877275776",
+      "market_cap": 85029330944,
+      "float_factor": 0.9304
+    },
+    {
+      "ticker": "FCX",
+      "name": "Freeport-McMoRan",
+      "weight": "0.060554169115",
+      "market_cap": 73239134208,
+      "float_factor": 0.9929
     },
     {
       "ticker": "APD",
-      "weight": "0.043966011316"
+      "name": "Air Products and Chemicals",
+      "weight": "0.054501644601",
+      "market_cap": 65543356416,
+      "float_factor": 0.9986
     },
     {
       "ticker": "NUE",
-      "weight": "0.034163237248"
+      "name": "Nucor",
+      "weight": "0.046433780640",
+      "market_cap": 56553218048,
+      "float_factor": 0.986
+    },
+    {
+      "ticker": "CTVA",
+      "name": "Corteva",
+      "weight": "0.043107842581",
+      "market_cap": 51807772672,
+      "float_factor": 0.9993
+    },
+    {
+      "ticker": "VYLR",
+      "name": "Vylor Inc.",
+      "weight": "0.037160695633",
+      "market_cap": 44729323520,
+      "float_factor": 0.9977
     },
     {
       "ticker": "VMC",
-      "weight": "0.025778677358"
+      "name": "Vulcan Materials",
+      "weight": "0.030699108686",
+      "market_cap": 36977311744,
+      "float_factor": 0.997
     },
     {
       "ticker": "MLM",
-      "weight": "0.023401943431"
+      "name": "Martin Marietta Materials",
+      "weight": "0.027891645241",
+      "market_cap": 39897473024,
+      "float_factor": 0.8395
     },
     {
       "ticker": "STLD",
-      "weight": "0.021170666113"
+      "name": "Steel Dynamics",
+      "weight": "0.023047411043",
+      "market_cap": 29706389504,
+      "float_factor": 0.9317
     },
     {
-      "ticker": "CRS",
-      "weight": "0.019607713384"
+      "ticker": "ATI",
+      "name": "ATI Inc.",
+      "weight": "0.022941012083",
+      "market_cap": 27808342016,
+      "float_factor": 0.9907
     },
     {
       "ticker": "PPG",
-      "weight": "0.018206867885"
-    },
-    {
-      "ticker": "SW",
-      "weight": "0.016338852503"
-    },
-    {
-      "ticker": "PKG",
-      "weight": "0.014297459561"
-    },
-    {
-      "ticker": "RBC",
-      "weight": "0.013721426740"
-    },
-    {
-      "ticker": "IP",
-      "weight": "0.013586420073"
-    },
-    {
-      "ticker": "DOW",
-      "weight": "0.013279929249"
-    },
-    {
-      "ticker": "IFF",
-      "weight": "0.012939435848"
-    },
-    {
-      "ticker": "RS",
-      "weight": "0.012843701879"
-    },
-    {
-      "ticker": "DD",
-      "weight": "0.012481511849"
+      "name": "PPG Industries",
+      "weight": "0.022123313969",
+      "market_cap": 26622867456,
+      "float_factor": 0.998
     },
     {
       "ticker": "RGLD",
-      "weight": "0.011408256696"
+      "name": "Royal Gold",
+      "weight": "0.018291884152",
+      "market_cap": 22046644224,
+      "float_factor": 0.9964
     },
     {
-      "ticker": "CF",
-      "weight": "0.011200622940"
+      "ticker": "PKG",
+      "name": "Packaging Corporation of America",
+      "weight": "0.017452622236",
+      "market_cap": 21470922752,
+      "float_factor": 0.9762
+    },
+    {
+      "ticker": "DD",
+      "name": "Dupont De Nemours",
+      "weight": "0.017006576089",
+      "market_cap": 20513355776,
+      "float_factor": 0.9956
+    },
+    {
+      "ticker": "IFF",
+      "name": "International Flavors & Fragrances",
+      "weight": "0.016989809096",
+      "market_cap": 20456968192,
+      "float_factor": 0.9974
+    },
+    {
+      "ticker": "RS",
+      "name": "Reliance",
+      "weight": "0.016483370961",
+      "market_cap": 19894855680,
+      "float_factor": 0.995
+    },
+    {
+      "ticker": "DOW",
+      "name": "Dow",
+      "weight": "0.015399985203",
+      "market_cap": 18538616832,
+      "float_factor": 0.9976
     },
     {
       "ticker": "BALL",
-      "weight": "0.011188418207"
+      "name": "Ball Corporation",
+      "weight": "0.013981531093",
+      "market_cap": 16853876736,
+      "float_factor": 0.9963
     },
     {
-      "ticker": "ALB",
-      "weight": "0.010724372001"
+      "ticker": "IP",
+      "name": "International Paper",
+      "weight": "0.013306499823",
+      "market_cap": 16052252672,
+      "float_factor": 0.9955
     },
     {
-      "ticker": "CDE",
-      "weight": "0.010232879373"
+      "ticker": "CF",
+      "name": "CF Industries",
+      "weight": "0.012927775024",
+      "market_cap": 15656873984,
+      "float_factor": 0.9916
     },
     {
-      "ticker": "RPM",
-      "weight": "0.009553237937"
-    },
-    {
-      "ticker": "SOLS",
-      "weight": "0.009475367918"
-    },
-    {
-      "ticker": "AA",
-      "weight": "0.009266034877"
-    },
-    {
-      "ticker": "LYB",
-      "weight": "0.009155911313"
-    },
-    {
-      "ticker": "MLI",
-      "weight": "0.009153723192"
-    },
-    {
-      "ticker": "OC",
-      "weight": "0.008620583520"
-    },
-    {
-      "ticker": "CCK",
-      "weight": "0.008414998608"
+      "ticker": "CRS",
+      "name": "Carpenter Technology",
+      "weight": "0.012575406820",
+      "market_cap": 15469589504,
+      "float_factor": 0.9762
     },
     {
       "ticker": "AVY",
-      "weight": "0.008362946454"
+      "name": "Avery Dennison",
+      "weight": "0.011341203477",
+      "market_cap": 13720428544,
+      "float_factor": 0.9927
     },
     {
-      "ticker": "ESI",
-      "weight": "0.007441959013"
+      "ticker": "SCCO",
+      "name": "Southern Copper",
+      "weight": "0.011251549265",
+      "market_cap": 122660913152,
+      "float_factor": 0.1102
     },
     {
-      "ticker": "VMI",
-      "weight": "0.007173947161"
+      "ticker": "RPM",
+      "name": "RPM International",
+      "weight": "0.011090172319",
+      "market_cap": 13510919168,
+      "float_factor": 0.9858
     },
     {
-      "ticker": "HL",
-      "weight": "0.006969513118"
+      "ticker": "CCK",
+      "name": "Crown Holdings",
+      "weight": "0.010860532437",
+      "market_cap": 13331390464,
+      "float_factor": 0.9783
     },
     {
-      "ticker": "MP",
-      "weight": "0.006043414942"
+      "ticker": "CDE",
+      "name": "Coeur Mining",
+      "weight": "0.010672025709",
+      "market_cap": 12947517440,
+      "float_factor": 0.9899
+    },
+    {
+      "ticker": "LYB",
+      "name": "LyondellBasell",
+      "weight": "0.010219933374",
+      "market_cap": 15324926976,
+      "float_factor": 0.8009
+    },
+    {
+      "ticker": "AA",
+      "name": "Alcoa",
+      "weight": "0.007811440796",
+      "market_cap": 9431643136,
+      "float_factor": 0.9946
+    },
+    {
+      "ticker": "ALB",
+      "name": "Albemarle",
+      "weight": "0.007697526695",
+      "market_cap": 9276753920,
+      "float_factor": 0.9965
     },
     {
       "ticker": "ATR",
-      "weight": "0.005381005741"
+      "name": "AptarGroup",
+      "weight": "0.007248138445",
+      "market_cap": 8788881408,
+      "float_factor": 0.9904
     },
     {
-      "ticker": "EMN",
-      "weight": "0.005157999985"
+      "ticker": "HL",
+      "name": "Hecla Mining",
+      "weight": "0.006755706059",
+      "market_cap": 8155377152,
+      "float_factor": 0.9948
     },
     {
       "ticker": "AXTA",
-      "weight": "0.004932101905"
+      "name": "Axalta",
+      "weight": "0.006743506822",
+      "market_cap": 8144416256,
+      "float_factor": 0.9944
     },
     {
-      "ticker": "EXP",
-      "weight": "0.004689400716"
+      "ticker": "ESI",
+      "name": "Element Solutions",
+      "weight": "0.005806427312",
+      "market_cap": 7413947392,
+      "float_factor": 0.9405
     },
     {
-      "ticker": "CMC",
-      "weight": "0.004685932673"
+      "ticker": "EMN",
+      "name": "Eastman Chemical",
+      "weight": "0.005298540349",
+      "market_cap": 6422870016,
+      "float_factor": 0.9907
     },
     {
       "ticker": "MOS",
-      "weight": "0.004535746387"
+      "name": "The Mosaic Company",
+      "weight": "0.005089946498",
+      "market_cap": 6571068416,
+      "float_factor": 0.9302
     },
     {
-      "ticker": "NEU",
-      "weight": "0.004166022684"
-    },
-    {
-      "ticker": "MTRN",
-      "weight": "0.004166015459"
-    },
-    {
-      "ticker": "SON",
-      "weight": "0.003751913974"
-    },
-    {
-      "ticker": "BCPC",
-      "weight": "0.003655669128"
+      "ticker": "CMC",
+      "name": "Commercial Metals Company",
+      "weight": "0.005038243376",
+      "market_cap": 6099374080,
+      "float_factor": 0.992
     },
     {
       "ticker": "CLF",
-      "weight": "0.003607085568"
+      "name": "Cleveland-Cliffs",
+      "weight": "0.004899204314",
+      "market_cap": 5945495552,
+      "float_factor": 0.9896
+    },
+    {
+      "ticker": "EXP",
+      "name": "Eagle Materials",
+      "weight": "0.004559413288",
+      "market_cap": 5551707136,
+      "float_factor": 0.9863
     },
     {
       "ticker": "SXT",
-      "weight": "0.003534443706"
+      "name": "Sensient Technologies",
+      "weight": "0.004557856031",
+      "market_cap": 5545368064,
+      "float_factor": 0.9871
+    },
+    {
+      "ticker": "NEU",
+      "name": "NewMarket Corp",
+      "weight": "0.004405890017",
+      "market_cap": 6374746112,
+      "float_factor": 0.83
+    },
+    {
+      "ticker": "BCPC",
+      "name": "Balchem",
+      "weight": "0.004298543637",
+      "market_cap": 5192732672,
+      "float_factor": 0.9941
+    },
+    {
+      "ticker": "MP",
+      "name": "MP Materials",
+      "weight": "0.004235920922",
+      "market_cap": 6280380416,
+      "float_factor": 0.81
+    },
+    {
+      "ticker": "SON",
+      "name": "Sonoco",
+      "weight": "0.003792885038",
+      "market_cap": 4607609344,
+      "float_factor": 0.9886
+    },
+    {
+      "ticker": "LPX",
+      "name": "Louisiana-Pacific",
+      "weight": "0.003745608254",
+      "market_cap": 5375302656,
+      "float_factor": 0.8368
     },
     {
       "ticker": "CE",
-      "weight": "0.003397162370"
+      "name": "Celanese",
+      "weight": "0.003536030920",
+      "market_cap": 4569007104,
+      "float_factor": 0.9294
     },
     {
-      "ticker": "VVV",
-      "weight": "0.003396017363"
+      "ticker": "PRM",
+      "name": "Perimeter Solutions",
+      "weight": "0.003519349206",
+      "market_cap": 4627969024,
+      "float_factor": 0.9133
     },
     {
-      "ticker": "KNF",
-      "weight": "0.003197138777"
+      "ticker": "MTRN",
+      "name": "Materion",
+      "weight": "0.003493709631",
+      "market_cap": 4243654656,
+      "float_factor": 0.9887
     },
     {
-      "ticker": "CBT",
-      "weight": "0.003157269073"
-    },
-    {
-      "ticker": "MDU",
-      "weight": "0.002985380202"
+      "ticker": "UFPI",
+      "name": "UFP Industries",
+      "weight": "0.003452681526",
+      "market_cap": 4222949376,
+      "float_factor": 0.9819
     },
     {
       "ticker": "HCC",
-      "weight": "0.002885973184"
-    },
-    {
-      "ticker": "SLGN",
-      "weight": "0.002806307670"
+      "name": "Warrior Met Coal",
+      "weight": "0.003436522988",
+      "market_cap": 4206742272,
+      "float_factor": 0.981
     },
     {
       "ticker": "AVNT",
-      "weight": "0.002282704122"
+      "name": "Avient",
+      "weight": "0.003271019353",
+      "market_cap": 3954245632,
+      "float_factor": 0.9934
     },
     {
-      "ticker": "CENX",
-      "weight": "0.002146702089"
+      "ticker": "SLGN",
+      "name": "Silgan Holdings",
+      "weight": "0.002872297020",
+      "market_cap": 4114200832,
+      "float_factor": 0.8384
     },
     {
-      "ticker": "FUL",
-      "weight": "0.002138895032"
+      "ticker": "CBT",
+      "name": "Cabot Corporation",
+      "weight": "0.002828764778",
+      "market_cap": 3455618048,
+      "float_factor": 0.9831
+    },
+    {
+      "ticker": "KNF",
+      "name": "Knife River Corporation",
+      "weight": "0.002567348962",
+      "market_cap": 3097579776,
+      "float_factor": 0.9954
+    },
+    {
+      "ticker": "HWKN",
+      "name": "Hawkins",
+      "weight": "0.002496190154",
+      "market_cap": 3129829120,
+      "float_factor": 0.9578
     },
     {
       "ticker": "GPK",
-      "weight": "0.002106209737"
-    },
-    {
-      "ticker": "CC",
-      "weight": "0.002078073943"
-    },
-    {
-      "ticker": "KALU",
-      "weight": "0.002045160534"
+      "name": "Graphic Packaging",
+      "weight": "0.002461335311",
+      "market_cap": 3212577024,
+      "float_factor": 0.9201
     },
     {
       "ticker": "ASH",
-      "weight": "0.002031745202"
+      "name": "Ashland",
+      "weight": "0.002429259439",
+      "market_cap": 3292222976,
+      "float_factor": 0.8861
     },
     {
-      "ticker": "NGVT",
-      "weight": "0.001748526130"
+      "ticker": "AUGO",
+      "name": "Aura Minerals",
+      "weight": "0.002362062001",
+      "market_cap": 5905057792,
+      "float_factor": 0.4804
+    },
+    {
+      "ticker": "ARLP",
+      "name": "Alliance Resource Partners",
+      "weight": "0.002343952194",
+      "market_cap": 2878097408,
+      "float_factor": 0.978
+    },
+    {
+      "ticker": "FUL",
+      "name": "H.B. Fuller",
+      "weight": "0.002139858328",
+      "market_cap": 2581644544,
+      "float_factor": 0.9954
+    },
+    {
+      "ticker": "SMG",
+      "name": "ScottsMiracle-Gro",
+      "weight": "0.002074945027",
+      "market_cap": 3257637120,
+      "float_factor": 0.7649
+    },
+    {
+      "ticker": "BCC",
+      "name": "Boise Cascade",
+      "weight": "0.001740570001",
+      "market_cap": 2117749120,
+      "float_factor": 0.987
     },
     {
       "ticker": "WLK",
-      "weight": "0.001574671453"
+      "name": "Westlake Corporation",
+      "weight": "0.001600540632",
+      "market_cap": 7377797632,
+      "float_factor": 0.2605
     },
     {
-      "ticker": "MTX",
-      "weight": "0.001544684649"
-    },
-    {
-      "ticker": "OLN",
-      "weight": "0.001520264113"
+      "ticker": "CENX",
+      "name": "Century Aluminum",
+      "weight": "0.001592764594",
+      "market_cap": 2759932928,
+      "float_factor": 0.6931
     },
     {
       "ticker": "KWR",
-      "weight": "0.001486424835"
+      "name": "Quaker Houghton",
+      "weight": "0.001583608178",
+      "market_cap": 2444696576,
+      "float_factor": 0.7779
     },
     {
       "ticker": "USAR",
-      "weight": "0.001377571914"
+      "name": "USA Rare Earth",
+      "weight": "0.001561407255",
+      "market_cap": 2394541312,
+      "float_factor": 0.7831
     },
     {
       "ticker": "IOSP",
-      "weight": "0.001350063195"
+      "name": "Innospec",
+      "weight": "0.001557843145",
+      "market_cap": 1893430912,
+      "float_factor": 0.9881
     },
     {
-      "ticker": "HUN",
-      "weight": "0.001182055823"
-    },
-    {
-      "ticker": "GEF",
-      "weight": "0.001180766388"
-    },
-    {
-      "ticker": "HLMN",
-      "weight": "0.001115226007"
+      "ticker": "NGVT",
+      "name": "Ingevity",
+      "weight": "0.001528333849",
+      "market_cap": 1847467776,
+      "float_factor": 0.9935
     },
     {
       "ticker": "WOR",
-      "weight": "0.001069900318"
+      "name": "Worthington Enterprises",
+      "weight": "0.001428953182",
+      "market_cap": 2768395776,
+      "float_factor": 0.6199
     },
     {
-      "ticker": "TRS",
-      "weight": "0.000977830036"
+      "ticker": "MTX",
+      "name": "Minerals Technologies",
+      "weight": "0.001399250544",
+      "market_cap": 1705957504,
+      "float_factor": 0.985
     },
     {
-      "ticker": "FMC",
-      "weight": "0.000968423664"
+      "ticker": "GEF",
+      "name": "Greif",
+      "weight": "0.001393599501",
+      "market_cap": 3480174080,
+      "float_factor": 0.4809
     },
     {
-      "ticker": "OI",
-      "weight": "0.000944476129"
+      "ticker": "CC",
+      "name": "Chemours",
+      "weight": "0.001375470682",
+      "market_cap": 1660395392,
+      "float_factor": 0.9949
     },
     {
-      "ticker": "ECVT",
-      "weight": "0.000917696590"
+      "ticker": "OLN",
+      "name": "Olin Corporation",
+      "weight": "0.001333565257",
+      "market_cap": 1609760896,
+      "float_factor": 0.9949
+    },
+    {
+      "ticker": "KALU",
+      "name": "Kaiser Aluminum",
+      "weight": "0.001316058776",
+      "market_cap": 1615041664,
+      "float_factor": 0.9786
     },
     {
       "ticker": "WS",
-      "weight": "0.000861707812"
+      "name": "Worthington Steel",
+      "weight": "0.001264504228",
+      "market_cap": 1718338048,
+      "float_factor": 0.8838
+    },
+    {
+      "ticker": "PPTA",
+      "name": "Perpetua Resources",
+      "weight": "0.001177665507",
+      "market_cap": 2107897984,
+      "float_factor": 0.6709
+    },
+    {
+      "ticker": "AMR",
+      "name": "Alpha Metallurgical Resources",
+      "weight": "0.001165280360",
+      "market_cap": 1653789824,
+      "float_factor": 0.8462
     },
     {
       "ticker": "SCL",
-      "weight": "0.000809684022"
+      "name": "Stepan Company",
+      "weight": "0.001128498811",
+      "market_cap": 1436603136,
+      "float_factor": 0.9434
     },
     {
-      "ticker": "GEF.B",
-      "weight": "0.000334642011"
+      "ticker": "HUN",
+      "name": "Huntsman Corporation",
+      "weight": "0.001063544519",
+      "market_cap": 1358841216,
+      "float_factor": 0.94
     },
     {
-      "ticker": "JBI",
-      "weight": "0.000242145905"
+      "ticker": "USLM",
+      "name": "United States Lime &amp; Minerals",
+      "weight": "0.000996220501",
+      "market_cap": 3205633792,
+      "float_factor": 0.3732
+    },
+    {
+      "ticker": "SLVM",
+      "name": "Sylvamo",
+      "weight": "0.000908763783",
+      "market_cap": 1414212608,
+      "float_factor": 0.7717
+    },
+    {
+      "ticker": "UAN",
+      "name": "CVR Partners",
+      "weight": "0.000859526103",
+      "market_cap": 1032230912,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "HYMC",
+      "name": "Hycroft Mining",
+      "weight": "0.000802422159",
+      "market_cap": 1630712192,
+      "float_factor": 0.5909
+    },
+    {
+      "ticker": "MYE",
+      "name": "Myers Industries",
+      "weight": "0.000799259362",
+      "market_cap": 972516928,
+      "float_factor": 0.987
+    },
+    {
+      "ticker": "ECVT",
+      "name": "Ecovyst",
+      "weight": "0.000753838848",
+      "market_cap": 1009036864,
+      "float_factor": 0.8972
+    },
+    {
+      "ticker": "IAUX",
+      "name": "i-80 Gold",
+      "weight": "0.000730126408",
+      "market_cap": 1015826368,
+      "float_factor": 0.8632
+    },
+    {
+      "ticker": "GPRE",
+      "name": "Green Plains",
+      "weight": "0.000698233562",
+      "market_cap": 853083392,
+      "float_factor": 0.9829
+    },
+    {
+      "ticker": "CMP",
+      "name": "Compass Minerals",
+      "weight": "0.000689377121",
+      "market_cap": 887013248,
+      "float_factor": 0.9334
+    },
+    {
+      "ticker": "SXC",
+      "name": "SunCoke Energy",
+      "weight": "0.000669794502",
+      "market_cap": 813101056,
+      "float_factor": 0.9893
+    },
+    {
+      "ticker": "OI",
+      "name": "O-I Glass",
+      "weight": "0.000512989038",
+      "market_cap": 629626176,
+      "float_factor": 0.9785
+    },
+    {
+      "ticker": "KODK",
+      "name": "Eastman Kodak Company",
+      "weight": "0.000491041008",
+      "market_cap": 807362944,
+      "float_factor": 0.7304
+    },
+    {
+      "ticker": "MTUS",
+      "name": "Metallus",
+      "weight": "0.000481593473",
+      "market_cap": 666743744,
+      "float_factor": 0.8674
+    },
+    {
+      "ticker": "LXU",
+      "name": "LSB Industries",
+      "weight": "0.000463274655",
+      "market_cap": 678265152,
+      "float_factor": 0.8203
+    },
+    {
+      "ticker": "DC",
+      "name": "Dakota Gold",
+      "weight": "0.000421711411",
+      "market_cap": 547526976,
+      "float_factor": 0.925
+    },
+    {
+      "ticker": "KOP",
+      "name": "Koppers Holdings",
+      "weight": "0.000420499378",
+      "market_cap": 566335872,
+      "float_factor": 0.8917
+    },
+    {
+      "ticker": "MATV",
+      "name": "Mativ Holdings",
+      "weight": "0.000414006441",
+      "market_cap": 548608448,
+      "float_factor": 0.9063
+    },
+    {
+      "ticker": "FMC",
+      "name": "FMC Corporation",
+      "weight": "0.000383658690",
+      "market_cap": 581788416,
+      "float_factor": 0.7919
+    },
+    {
+      "ticker": "LWLG",
+      "name": "Lightwave Logic",
+      "weight": "0.000377877923",
+      "market_cap": 458991648,
+      "float_factor": 0.9887
+    },
+    {
+      "ticker": "MAGN",
+      "name": "Magnera",
+      "weight": "0.000323775153",
+      "market_cap": 459957408,
+      "float_factor": 0.8454
+    },
+    {
+      "ticker": "WLKP",
+      "name": "Westlake Chemical Partners",
+      "weight": "0.000322543862",
+      "market_cap": 702247488,
+      "float_factor": 0.5516
+    },
+    {
+      "ticker": "SSMR",
+      "name": "Sunshine Silver Mining & Refining Company",
+      "weight": "0.000320905900",
+      "market_cap": 1760394496,
+      "float_factor": 0.2189
+    },
+    {
+      "ticker": "ASPI",
+      "name": "ASP Isotopes",
+      "weight": "0.000303862810",
+      "market_cap": 417636288,
+      "float_factor": 0.8738
+    },
+    {
+      "ticker": "VGZ",
+      "name": "Vista Gold",
+      "weight": "0.000281992646",
+      "market_cap": 338653504,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "HNRG",
+      "name": "Hallador Energy Company",
+      "weight": "0.000279772866",
+      "market_cap": 424307264,
+      "float_factor": 0.7918
+    },
+    {
+      "ticker": "ASIX",
+      "name": "AdvanSix",
+      "weight": "0.000270157456",
+      "market_cap": 335716992,
+      "float_factor": 0.9664
+    },
+    {
+      "ticker": "IPI",
+      "name": "Intrepid Potash",
+      "weight": "0.000265608281",
+      "market_cap": 404275200,
+      "float_factor": 0.789
+    },
+    {
+      "ticker": "KRT",
+      "name": "Karat Packaging",
+      "weight": "0.000265326633",
+      "market_cap": 748558144,
+      "float_factor": 0.4257
+    },
+    {
+      "ticker": "PCT",
+      "name": "PureCycle Technologies",
+      "weight": "0.000263646490",
+      "market_cap": 393964096,
+      "float_factor": 0.8037
+    },
+    {
+      "ticker": "IPX",
+      "name": "IperionX",
+      "weight": "0.000263518391",
+      "market_cap": 404622272,
+      "float_factor": 0.7821
+    },
+    {
+      "ticker": "NB",
+      "name": "NioCorp Developments",
+      "weight": "0.000251068817",
+      "market_cap": 326634304,
+      "float_factor": 0.9231
+    },
+    {
+      "ticker": "CTGO",
+      "name": "Contango Ore",
+      "weight": "0.000241314319",
+      "market_cap": 345672928,
+      "float_factor": 0.8384
+    },
+    {
+      "ticker": "RYAM",
+      "name": "Rayonier Advanced Materials",
+      "weight": "0.000227713988",
+      "market_cap": 338221056,
+      "float_factor": 0.8085
+    },
+    {
+      "ticker": "UAMY",
+      "name": "United States Antimony Corporation",
+      "weight": "0.000221386964",
+      "market_cap": 301645472,
+      "float_factor": 0.8814
+    },
+    {
+      "ticker": "RMIX",
+      "name": "Suncrete, Inc.",
+      "weight": "0.000220785956",
+      "market_cap": 467353856,
+      "float_factor": 0.5673
+    },
+    {
+      "ticker": "CLW",
+      "name": "Clearwater Paper",
+      "weight": "0.000216605802",
+      "market_cap": 269728064,
+      "float_factor": 0.9644
+    },
+    {
+      "ticker": "TTAM",
+      "name": "Titan America",
+      "weight": "0.000210442059",
+      "market_cap": 1897201664,
+      "float_factor": 0.1332
+    },
+    {
+      "ticker": "FRD",
+      "name": "Friedman Industries",
+      "weight": "0.000203090957",
+      "market_cap": 261054576,
+      "float_factor": 0.9343
+    },
+    {
+      "ticker": "METC",
+      "name": "Ramaco Resources",
+      "weight": "0.000202273871",
+      "market_cap": 353441504,
+      "float_factor": 0.6873,
+      "listings": [
+        "METCB"
+      ]
+    },
+    {
+      "ticker": "IDR",
+      "name": "Idaho Strategic Resources",
+      "weight": "0.000183997514",
+      "market_cap": 233974848,
+      "float_factor": 0.9444
+    },
+    {
+      "ticker": "TROX",
+      "name": "Tronox",
+      "weight": "0.000178865112",
+      "market_cap": 289065408,
+      "float_factor": 0.7431
+    },
+    {
+      "ticker": "ALTO",
+      "name": "Alto Ingredients",
+      "weight": "0.000162629051",
+      "market_cap": 218751968,
+      "float_factor": 0.8928
+    },
+    {
+      "ticker": "TG",
+      "name": "Tredegar",
+      "weight": "0.000129452965",
+      "market_cap": 195334368,
+      "float_factor": 0.7959
+    },
+    {
+      "ticker": "CMT",
+      "name": "Core Molding Technologies",
+      "weight": "0.000124979582",
+      "market_cap": 167248048,
+      "float_factor": 0.8974
+    },
+    {
+      "ticker": "KRO",
+      "name": "Kronos Worldwide",
+      "weight": "0.000120461173",
+      "market_cap": 774606336,
+      "float_factor": 0.1868
+    },
+    {
+      "ticker": "PACK",
+      "name": "Ranpak",
+      "weight": "0.000116786121",
+      "market_cap": 253927888,
+      "float_factor": 0.5523
+    },
+    {
+      "ticker": "HDSN",
+      "name": "Hudson Technologies",
+      "weight": "0.000108521150",
+      "market_cap": 167512416,
+      "float_factor": 0.778
+    },
+    {
+      "ticker": "OEC",
+      "name": "Orion S.A.",
+      "weight": "0.000104184415",
+      "market_cap": 137588304,
+      "float_factor": 0.9094
+    },
+    {
+      "ticker": "NC",
+      "name": "NACCO Industries",
+      "weight": "0.000100933991",
+      "market_cap": 222853904,
+      "float_factor": 0.5439
+    },
+    {
+      "ticker": "ABAT",
+      "name": "American Battery Technology Company",
+      "weight": "0.000098547911",
+      "market_cap": 123522280,
+      "float_factor": 0.9581
+    },
+    {
+      "ticker": "ALOY",
+      "name": "REalloys",
+      "weight": "0.000088357163",
+      "market_cap": 257070016,
+      "float_factor": 0.4128
+    },
+    {
+      "ticker": "SBMT",
+      "name": "Silver Bow Mining",
+      "weight": "0.000087743549",
+      "market_cap": 167846272,
+      "float_factor": 0.6278
+    },
+    {
+      "ticker": "AREC",
+      "name": "American Resources Corp",
+      "weight": "0.000084713001",
+      "market_cap": 126260504,
+      "float_factor": 0.8058
+    },
+    {
+      "ticker": "USAU",
+      "name": "U.S. Gold Corp",
+      "weight": "0.000082829318",
+      "market_cap": 127270704,
+      "float_factor": 0.7816
+    },
+    {
+      "ticker": "ARQ",
+      "name": "Arq Inc.",
+      "weight": "0.000080196854",
+      "market_cap": 128591040,
+      "float_factor": 0.749
+    },
+    {
+      "ticker": "LCU",
+      "name": "Lion Copper Corp.",
+      "weight": "0.000061981937",
+      "market_cap": 104578696,
+      "float_factor": 0.7118
+    },
+    {
+      "ticker": "SMID",
+      "name": "Smith-Midland Corporation",
+      "weight": "0.000061500851",
+      "market_cap": 147533536,
+      "float_factor": 0.5006
+    },
+    {
+      "ticker": "FF",
+      "name": "FutureFuel",
+      "weight": "0.000060850501",
+      "market_cap": 124133192,
+      "float_factor": 0.5887
+    },
+    {
+      "ticker": "EMAT",
+      "name": "Evolution Metals & Technologies",
+      "weight": "0.000046599850",
+      "market_cap": 404387392,
+      "float_factor": 0.1384
+    },
+    {
+      "ticker": "NTIC",
+      "name": "Northern Technologies International",
+      "weight": "0.000046538956",
+      "market_cap": 68870808,
+      "float_factor": 0.8115
+    },
+    {
+      "ticker": "GRML",
+      "name": "Greenland Mines",
+      "weight": "0.000044895674",
+      "market_cap": 61590204,
+      "float_factor": 0.8754
+    },
+    {
+      "ticker": "FEAM",
+      "name": "5E Advanced Materials",
+      "weight": "0.000043366270",
+      "market_cap": 110685768,
+      "float_factor": 0.4705
+    },
+    {
+      "ticker": "VHI",
+      "name": "Valhi",
+      "weight": "0.000036603648",
+      "market_cap": 518561024,
+      "float_factor": 0.0848
+    },
+    {
+      "ticker": "REA",
+      "name": "Rare Earths Americas",
+      "weight": "0.000027200100",
+      "market_cap": 70638632,
+      "float_factor": 0.4624
+    },
+    {
+      "ticker": "USGO",
+      "name": "U.S. GoldMining",
+      "weight": "0.000011565933",
+      "market_cap": 51265524,
+      "float_factor": 0.2709
+    },
+    {
+      "ticker": "USBC",
+      "name": "USBC",
+      "weight": "0.000004824316",
+      "market_cap": 139741136,
+      "float_factor": 0.0415
     }
   ]
 }

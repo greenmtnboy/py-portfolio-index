@@ -1,1102 +1,4023 @@
 {
   "name": "Financials",
-  "as_of": "2026-06-30",
+  "source": "company market caps from companiesmarketcap.com, floats from Yahoo",
+  "weighting": "float-adjusted market cap",
+  "as_of": "2026-12-12",
+  "total_market_cap": 8170994814696,
   "components": [
     {
       "ticker": "JPM",
-      "weight": "0.101679364148"
-    },
-    {
-      "ticker": "BRK.B",
-      "weight": "0.081115355109"
+      "name": "JPMorgan Chase",
+      "weight": "0.108049634196",
+      "market_cap": 804384145408,
+      "float_factor": 0.9947
     },
     {
       "ticker": "V",
-      "weight": "0.066013331671"
+      "name": "Visa",
+      "weight": "0.098574405351",
+      "market_cap": 800530038784,
+      "float_factor": 0.9118
     },
     {
       "ticker": "MA",
-      "weight": "0.046997684119"
+      "name": "Mastercard",
+      "weight": "0.077122984192",
+      "market_cap": 576134905856,
+      "float_factor": 0.9913
     },
     {
       "ticker": "BAC",
-      "weight": "0.042189668046"
+      "name": "Bank of America",
+      "weight": "0.042074465294",
+      "market_cap": 312786485248,
+      "float_factor": 0.9961
     },
     {
       "ticker": "GS",
-      "weight": "0.034588713354"
+      "name": "Goldman Sachs",
+      "weight": "0.030869893328",
+      "market_cap": 228593074176,
+      "float_factor": 1.0
     },
     {
       "ticker": "WFC",
-      "weight": "0.029317708845"
+      "name": "Wells Fargo",
+      "weight": "0.030571923076",
+      "market_cap": 226969911296,
+      "float_factor": 0.9974
     },
     {
       "ticker": "MS",
-      "weight": "0.028667655850"
+      "name": "Morgan Stanley",
+      "weight": "0.025944806647",
+      "market_cap": 253463199744,
+      "float_factor": 0.758
     },
     {
       "ticker": "C",
-      "weight": "0.027673663283"
-    },
-    {
-      "ticker": "BRK.A",
-      "weight": "0.026340715926"
-    },
-    {
-      "ticker": "AXP",
-      "weight": "0.021404810803"
-    },
-    {
-      "ticker": "SCHW",
-      "weight": "0.017672945864"
+      "name": "Citigroup",
+      "weight": "0.024000924733",
+      "market_cap": 178232426496,
+      "float_factor": 0.9972
     },
     {
       "ticker": "BLK",
-      "weight": "0.015573890422"
+      "name": "BlackRock",
+      "weight": "0.021048957546",
+      "market_cap": 167876788224,
+      "float_factor": 0.9285
     },
     {
-      "ticker": "PGR",
-      "weight": "0.014776933150"
+      "ticker": "AXP",
+      "name": "American Express",
+      "weight": "0.021006603292",
+      "market_cap": 201514287104,
+      "float_factor": 0.7719
     },
     {
-      "ticker": "COF",
-      "weight": "0.014473060901"
-    },
-    {
-      "ticker": "CB",
-      "weight": "0.013788979915"
+      "ticker": "SCHW",
+      "name": "Charles Schwab",
+      "weight": "0.019826110681",
+      "market_cap": 155962048512,
+      "float_factor": 0.9413
     },
     {
       "ticker": "SPGI",
-      "weight": "0.013599281336"
+      "name": "S&P Global",
+      "weight": "0.017967128456",
+      "market_cap": 133322113024,
+      "float_factor": 0.9979
     },
     {
-      "ticker": "BNY",
-      "weight": "0.011506778188"
-    },
-    {
-      "ticker": "PNC",
-      "weight": "0.011462258044"
-    },
-    {
-      "ticker": "USB",
-      "weight": "0.010869358770"
-    },
-    {
-      "ticker": "BX",
-      "weight": "0.010133878806"
-    },
-    {
-      "ticker": "MRSH",
-      "weight": "0.009309163830"
+      "ticker": "PGR",
+      "name": "Progressive",
+      "weight": "0.017398880101",
+      "market_cap": 128959963136,
+      "float_factor": 0.9991
     },
     {
       "ticker": "CME",
-      "weight": "0.009276522003"
+      "name": "CME Group",
+      "weight": "0.015000967190",
+      "market_cap": 112616742912,
+      "float_factor": 0.9864
     },
     {
-      "ticker": "HOOD",
-      "weight": "0.009197792412"
+      "ticker": "COF",
+      "name": "Capital One",
+      "weight": "0.013632267791",
+      "market_cap": 102062137344,
+      "float_factor": 0.9891
     },
     {
-      "ticker": "TRV",
-      "weight": "0.008138001847"
+      "ticker": "MRSH",
+      "name": "Marsh & McLennan Companies",
+      "weight": "0.013500757359",
+      "market_cap": 100167090176,
+      "float_factor": 0.9981
     },
     {
       "ticker": "ICE",
-      "weight": "0.008070992349"
+      "name": "Intercontinental Exchange",
+      "weight": "0.013498740325",
+      "market_cap": 100616871936,
+      "float_factor": 0.9935
     },
     {
-      "ticker": "AON",
-      "weight": "0.007801924836"
+      "ticker": "BNY",
+      "name": "BNY Mellon (Bank of New York Mellon)",
+      "weight": "0.012531822622",
+      "market_cap": 93008027648,
+      "float_factor": 0.9978
+    },
+    {
+      "ticker": "BX",
+      "name": "Blackstone Group",
+      "weight": "0.011545987540",
+      "market_cap": 139792793600,
+      "float_factor": 0.6116
+    },
+    {
+      "ticker": "USB",
+      "name": "U.S. Bancorp",
+      "weight": "0.011013076440",
+      "market_cap": 81790377984,
+      "float_factor": 0.9971
+    },
+    {
+      "ticker": "PNC",
+      "name": "PNC Financial Services",
+      "weight": "0.010507943832",
+      "market_cap": 78339850240,
+      "float_factor": 0.9933
+    },
+    {
+      "ticker": "TRV",
+      "name": "The Travelers Companies",
+      "weight": "0.010447186660",
+      "market_cap": 77814030336,
+      "float_factor": 0.9942
     },
     {
       "ticker": "MCO",
-      "weight": "0.007796949629"
-    },
-    {
-      "ticker": "TFC",
-      "weight": "0.007195667446"
-    },
-    {
-      "ticker": "KKR",
-      "weight": "0.007164990182"
-    },
-    {
-      "ticker": "ALL",
-      "weight": "0.007100725294"
+      "name": "Moody's",
+      "weight": "0.010123312777",
+      "market_cap": 81899708416,
+      "float_factor": 0.9153
     },
     {
       "ticker": "AJG",
-      "weight": "0.006837079624"
+      "name": "Arthur J. Gallagher & Co.",
+      "weight": "0.009463142593",
+      "market_cap": 70832078848,
+      "float_factor": 0.9893
+    },
+    {
+      "ticker": "KKR",
+      "name": "KKR & Co.",
+      "weight": "0.008344017726",
+      "market_cap": 82720309248,
+      "float_factor": 0.7469
+    },
+    {
+      "ticker": "ALL",
+      "name": "Allstate",
+      "weight": "0.008336822454",
+      "market_cap": 62119723008,
+      "float_factor": 0.9938
     },
     {
       "ticker": "AFL",
-      "weight": "0.006226609962"
-    },
-    {
-      "ticker": "FITB",
-      "weight": "0.005922661988"
-    },
-    {
-      "ticker": "APO",
-      "weight": "0.005535073587"
-    },
-    {
-      "ticker": "MET",
-      "weight": "0.005364606881"
-    },
-    {
-      "ticker": "STT",
-      "weight": "0.005169579397"
-    },
-    {
-      "ticker": "AMP",
-      "weight": "0.004823194327"
-    },
-    {
-      "ticker": "XYZ",
-      "weight": "0.004715383711"
+      "name": "Aflac",
+      "weight": "0.007750758324",
+      "market_cap": 57883865088,
+      "float_factor": 0.9915
     },
     {
       "ticker": "NDAQ",
-      "weight": "0.004650870845"
+      "name": "Nasdaq",
+      "weight": "0.007402850969",
+      "market_cap": 61784002560,
+      "float_factor": 0.8873
     },
     {
-      "ticker": "AIG",
-      "weight": "0.004581074341"
+      "ticker": "HOOD",
+      "name": "Robinhood",
+      "weight": "0.007126029845",
+      "market_cap": 60449976320,
+      "float_factor": 0.8729
     },
     {
-      "ticker": "MSCI",
-      "weight": "0.004509947222"
+      "ticker": "APO",
+      "name": "Apollo Global Management",
+      "weight": "0.006984616728",
+      "market_cap": 65449451520,
+      "float_factor": 0.7903
+    },
+    {
+      "ticker": "TFC",
+      "name": "Truist Financial Corporation",
+      "weight": "0.006803246920",
+      "market_cap": 50516291584,
+      "float_factor": 0.9973
+    },
+    {
+      "ticker": "MET",
+      "name": "MetLife",
+      "weight": "0.006298773469",
+      "market_cap": 55755386880,
+      "float_factor": 0.8366
     },
     {
       "ticker": "PYPL",
-      "weight": "0.004415649200"
+      "name": "PayPal",
+      "weight": "0.006210375664",
+      "market_cap": 46093230080,
+      "float_factor": 0.9977
     },
     {
-      "ticker": "PRU",
-      "weight": "0.004341732386"
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "weight": "0.005847413396",
+      "market_cap": 45792890880,
+      "float_factor": 0.9456
     },
     {
-      "ticker": "IBKR",
-      "weight": "0.004270378328"
+      "ticker": "FITB",
+      "name": "Fifth Third Bank",
+      "weight": "0.005628906494",
+      "market_cap": 41856872448,
+      "float_factor": 0.9958
     },
     {
-      "ticker": "HIG",
-      "weight": "0.004211440716"
+      "ticker": "AMP",
+      "name": "Ameriprise Financial",
+      "weight": "0.005450301356",
+      "market_cap": 40527536128,
+      "float_factor": 0.9959
     },
     {
-      "ticker": "HBAN",
-      "weight": "0.004166600498"
+      "ticker": "XYZ",
+      "name": "Block",
+      "weight": "0.005442699948",
+      "market_cap": 45115473920,
+      "float_factor": 0.8933
     },
     {
-      "ticker": "MTB",
-      "weight": "0.004040743936"
-    },
-    {
-      "ticker": "ACGL",
-      "weight": "0.003734781945"
-    },
-    {
-      "ticker": "COIN",
-      "weight": "0.003581128710"
-    },
-    {
-      "ticker": "NTRS",
-      "weight": "0.003542806002"
-    },
-    {
-      "ticker": "CINF",
-      "weight": "0.003341502398"
-    },
-    {
-      "ticker": "CFG",
-      "weight": "0.003263369591"
-    },
-    {
-      "ticker": "RJF",
-      "weight": "0.003091272122"
-    },
-    {
-      "ticker": "RF",
-      "weight": "0.002987724631"
-    },
-    {
-      "ticker": "SYF",
-      "weight": "0.002970693187"
+      "ticker": "STT",
+      "name": "State Street Corporation",
+      "weight": "0.005386346234",
+      "market_cap": 42185703424,
+      "float_factor": 0.9455
     },
     {
       "ticker": "CBOE",
-      "weight": "0.002944166896"
+      "name": "Cboe Global Markets",
+      "weight": "0.005256570387",
+      "market_cap": 39068540928,
+      "float_factor": 0.9963
     },
     {
-      "ticker": "KEY",
-      "weight": "0.002897223649"
+      "ticker": "AIG",
+      "name": "American International Group",
+      "weight": "0.005200629319",
+      "market_cap": 38623694848,
+      "float_factor": 0.9971
     },
     {
-      "ticker": "WTW",
-      "weight": "0.002861803382"
+      "ticker": "PRU",
+      "name": "Prudential Financial",
+      "weight": "0.004892343607",
+      "market_cap": 36337422336,
+      "float_factor": 0.997
     },
     {
-      "ticker": "TROW",
-      "weight": "0.002824022523"
+      "ticker": "IBKR",
+      "name": "Interactive Brokers",
+      "weight": "0.004574695585",
+      "market_cap": 131400237056,
+      "float_factor": 0.2578
     },
     {
-      "ticker": "FISV",
-      "weight": "0.002729021960"
+      "ticker": "HIG",
+      "name": "The Hartford",
+      "weight": "0.004529301654",
+      "market_cap": 33699434496,
+      "float_factor": 0.9953
     },
     {
       "ticker": "ARES",
-      "weight": "0.002721809688"
+      "name": "Ares Management",
+      "weight": "0.003854706853",
+      "market_cap": 43068002304,
+      "float_factor": 0.6628
     },
     {
-      "ticker": "PFG",
-      "weight": "0.002699033211"
+      "ticker": "NTRS",
+      "name": "Northern Trust",
+      "weight": "0.003711250980",
+      "market_cap": 27960967168,
+      "float_factor": 0.9829
     },
     {
-      "ticker": "MKL",
-      "weight": "0.002691569134"
-    },
-    {
-      "ticker": "SOFI",
-      "weight": "0.002666310560"
-    },
-    {
-      "ticker": "LPLA",
-      "weight": "0.002611826633"
-    },
-    {
-      "ticker": "AFRM",
-      "weight": "0.002504571441"
+      "ticker": "MTB",
+      "name": "M&T Bank",
+      "weight": "0.003679803166",
+      "market_cap": 27368724480,
+      "float_factor": 0.9956
     },
     {
       "ticker": "CPAY",
-      "weight": "0.002399031885"
+      "name": "Corpay",
+      "weight": "0.003627536068",
+      "market_cap": 27896195072,
+      "float_factor": 0.9629
     },
     {
-      "ticker": "FIS",
-      "weight": "0.002329735783"
+      "ticker": "CINF",
+      "name": "Cincinnati Financial",
+      "weight": "0.003589440354",
+      "market_cap": 27088431104,
+      "float_factor": 0.9812
     },
     {
-      "ticker": "GPN",
-      "weight": "0.002300991868"
+      "ticker": "RJF",
+      "name": "Raymond James Financial",
+      "weight": "0.003496279581",
+      "market_cap": 29036191744,
+      "float_factor": 0.8917
     },
     {
-      "ticker": "WRB",
-      "weight": "0.002282929180"
+      "ticker": "FISV",
+      "name": "Fiserv",
+      "weight": "0.003496187753",
+      "market_cap": 25889441792,
+      "float_factor": 1.0
     },
     {
-      "ticker": "EFX",
-      "weight": "0.002190958715"
+      "ticker": "HBAN",
+      "name": "Huntington Bancshares",
+      "weight": "0.003417963095",
+      "market_cap": 25474496512,
+      "float_factor": 0.9935
     },
     {
-      "ticker": "L",
-      "weight": "0.002160458132"
+      "ticker": "CFG",
+      "name": "Citizens Financial Group",
+      "weight": "0.003072986456",
+      "market_cap": 22950928384,
+      "float_factor": 0.9915
+    },
+    {
+      "ticker": "MKL",
+      "name": "Markel Group",
+      "weight": "0.002955736733",
+      "market_cap": 22464487424,
+      "float_factor": 0.9743
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "weight": "0.002907465221",
+      "market_cap": 25822375936,
+      "float_factor": 0.8338
     },
     {
       "ticker": "BRO",
-      "weight": "0.002142593869"
+      "name": "Brown &amp; Brown",
+      "weight": "0.002810598052",
+      "market_cap": 24246673408,
+      "float_factor": 0.8584
     },
     {
-      "ticker": "EWBC",
-      "weight": "0.002050183422"
+      "ticker": "RF",
+      "name": "Regions Financial",
+      "weight": "0.002785050479",
+      "market_cap": 20711874560,
+      "float_factor": 0.9957
     },
     {
-      "ticker": "NLY",
-      "weight": "0.001899479326"
+      "ticker": "TROW",
+      "name": "T. Rowe Price",
+      "weight": "0.002718053185",
+      "market_cap": 20521955328,
+      "float_factor": 0.9808
     },
     {
-      "ticker": "FCNCA",
-      "weight": "0.001786803645"
+      "ticker": "LPLA",
+      "name": "LPL Financial",
+      "weight": "0.002638665881",
+      "market_cap": 19678128128,
+      "float_factor": 0.993
     },
     {
-      "ticker": "RKT",
-      "weight": "0.001700847692"
+      "ticker": "SYF",
+      "name": "Synchrony Financial",
+      "weight": "0.002608112607",
+      "market_cap": 19453462528,
+      "float_factor": 0.9928
     },
     {
-      "ticker": "PNFP",
-      "weight": "0.001678819944"
+      "ticker": "GPN",
+      "name": "Global Payments",
+      "weight": "0.002573717342",
+      "market_cap": 22965094400,
+      "float_factor": 0.8299
     },
     {
-      "ticker": "EG",
-      "weight": "0.001638788679"
+      "ticker": "PFG",
+      "name": "Principal Financial Group",
+      "weight": "0.002554905977",
+      "market_cap": 19037425664,
+      "float_factor": 0.9938
+    },
+    {
+      "ticker": "AFRM",
+      "name": "Affirm",
+      "weight": "0.002549235927",
+      "market_cap": 22432552960,
+      "float_factor": 0.8415
+    },
+    {
+      "ticker": "KEY",
+      "name": "KeyCorp (KeyBank)",
+      "weight": "0.002543210350",
+      "market_cap": 18912598016,
+      "float_factor": 0.9958
+    },
+    {
+      "ticker": "WRB",
+      "name": "W. R. Berkley",
+      "weight": "0.002457524920",
+      "market_cap": 27224676352,
+      "float_factor": 0.6684
+    },
+    {
+      "ticker": "L",
+      "name": "Loews Corporation",
+      "weight": "0.002311126634",
+      "market_cap": 21300383744,
+      "float_factor": 0.8035
+    },
+    {
+      "ticker": "SOFI",
+      "name": "SoFi",
+      "weight": "0.002198056290",
+      "market_cap": 16534486016,
+      "float_factor": 0.9844
     },
     {
       "ticker": "RGA",
-      "weight": "0.001615047702"
+      "name": "Reinsurance Group of America",
+      "weight": "0.002116770293",
+      "market_cap": 15755365376,
+      "float_factor": 0.9949
     },
     {
-      "ticker": "TRU",
-      "weight": "0.001612406598"
+      "ticker": "FCNCA",
+      "name": "First Citizens BancShares",
+      "weight": "0.002069759368",
+      "market_cap": 21373128704,
+      "float_factor": 0.7171
     },
     {
-      "ticker": "GL",
-      "weight": "0.001608346064"
-    },
-    {
-      "ticker": "TOST",
-      "weight": "0.001580963458"
-    },
-    {
-      "ticker": "UNM",
-      "weight": "0.001573130325"
-    },
-    {
-      "ticker": "RNR",
-      "weight": "0.001566245911"
+      "ticker": "EWBC",
+      "name": "East West Bancorp",
+      "weight": "0.002039606229",
+      "market_cap": 15238550528,
+      "float_factor": 0.9911
     },
     {
       "ticker": "AIZ",
-      "weight": "0.001542436019"
-    },
-    {
-      "ticker": "SSNC",
-      "weight": "0.001472549761"
-    },
-    {
-      "ticker": "ALLY",
-      "weight": "0.001469543953"
-    },
-    {
-      "ticker": "EVR",
-      "weight": "0.001454600589"
-    },
-    {
-      "ticker": "AGNC",
-      "weight": "0.001450551083"
-    },
-    {
-      "ticker": "EQH",
-      "weight": "0.001432076872"
-    },
-    {
-      "ticker": "FHN",
-      "weight": "0.001410761028"
-    },
-    {
-      "ticker": "FNF",
-      "weight": "0.001397961951"
+      "name": "Assurant",
+      "weight": "0.001974722651",
+      "market_cap": 14724962304,
+      "float_factor": 0.9931
     },
     {
       "ticker": "TW",
-      "weight": "0.001340617504"
+      "name": "Tradeweb",
+      "weight": "0.001918726316",
+      "market_cap": 27199326208,
+      "float_factor": 0.5224
     },
     {
-      "ticker": "IVZ",
-      "weight": "0.001288394386"
+      "ticker": "NLY",
+      "name": "Annaly Capital Management",
+      "weight": "0.001875579019",
+      "market_cap": 13913660416,
+      "float_factor": 0.9982
     },
     {
-      "ticker": "WTFC",
-      "weight": "0.001256691936"
+      "ticker": "ARCC",
+      "name": "Ares Capital",
+      "weight": "0.001799379965",
+      "market_cap": 13324496896,
+      "float_factor": 1.0
     },
     {
-      "ticker": "CG",
-      "weight": "0.001230116748"
+      "ticker": "PS",
+      "name": "Pershing Square Inc.",
+      "weight": "0.001738273498",
+      "market_cap": 12872000512,
+      "float_factor": 1.0
     },
     {
-      "ticker": "BEN",
-      "weight": "0.001202529260"
+      "ticker": "PNFP",
+      "name": "Pinnacle Financial Partners",
+      "weight": "0.001699278748",
+      "market_cap": 12792437760,
+      "float_factor": 0.9836
     },
     {
-      "ticker": "ZION",
-      "weight": "0.001179840344"
+      "ticker": "FIS",
+      "name": "Fidelity National Information Services",
+      "weight": "0.001590808886",
+      "market_cap": 11809423360,
+      "float_factor": 0.9975
     },
     {
-      "ticker": "SF",
-      "weight": "0.001178729348"
+      "ticker": "EQH",
+      "name": "Equitable Holdings",
+      "weight": "0.001552151581",
+      "market_cap": 12427162624,
+      "float_factor": 0.9249
     },
     {
-      "ticker": "BPOP",
-      "weight": "0.001166940744"
+      "ticker": "RKT",
+      "name": "Rocket Companies",
+      "weight": "0.001510498364",
+      "market_cap": 44100911104,
+      "float_factor": 0.2536
     },
     {
-      "ticker": "JKHY",
-      "weight": "0.001134541347"
+      "ticker": "GL",
+      "name": "Globe Life",
+      "weight": "0.001487468599",
+      "market_cap": 11116045312,
+      "float_factor": 0.9909
     },
     {
-      "ticker": "UMBF",
-      "weight": "0.001131702978"
-    },
-    {
-      "ticker": "SSB",
-      "weight": "0.001131121801"
-    },
-    {
-      "ticker": "SEIC",
-      "weight": "0.001100654656"
-    },
-    {
-      "ticker": "AFG",
-      "weight": "0.001078329629"
-    },
-    {
-      "ticker": "COLB",
-      "weight": "0.001077477538"
-    },
-    {
-      "ticker": "CFR",
-      "weight": "0.001068658478"
-    },
-    {
-      "ticker": "ONB",
-      "weight": "0.001044096026"
-    },
-    {
-      "ticker": "ORI",
-      "weight": "0.001036731223"
-    },
-    {
-      "ticker": "PRI",
-      "weight": "0.001034438700"
-    },
-    {
-      "ticker": "WAL",
-      "weight": "0.000988442095"
-    },
-    {
-      "ticker": "AMG",
-      "weight": "0.000984346570"
-    },
-    {
-      "ticker": "SNEX",
-      "weight": "0.000979850290"
+      "ticker": "SOLS",
+      "name": "Solstice Advanced Materials",
+      "weight": "0.001479925506",
+      "market_cap": 10971758592,
+      "float_factor": 0.9988
     },
     {
       "ticker": "FDS",
-      "weight": "0.000971723877"
+      "name": "FactSet",
+      "weight": "0.001461591593",
+      "market_cap": 10863679488,
+      "float_factor": 0.9963
     },
     {
-      "ticker": "VOYA",
-      "weight": "0.000951546211"
+      "ticker": "FNF",
+      "name": "Fidelity National Financial",
+      "weight": "0.001411442220",
+      "market_cap": 11070999552,
+      "float_factor": 0.9441
     },
     {
-      "ticker": "FCFS",
-      "weight": "0.000934425592"
+      "ticker": "AGNC",
+      "name": "AGNC Investment",
+      "weight": "0.001375076555",
+      "market_cap": 10241397760,
+      "float_factor": 0.9942
     },
     {
-      "ticker": "CBSH",
-      "weight": "0.000927163811"
+      "ticker": "UNM",
+      "name": "Unum",
+      "weight": "0.001355835825",
+      "market_cap": 11102912512,
+      "float_factor": 0.9043
     },
     {
-      "ticker": "AXS",
-      "weight": "0.000872339208"
+      "ticker": "SEIC",
+      "name": "SEI Investments",
+      "weight": "0.001344394041",
+      "market_cap": 12046155776,
+      "float_factor": 0.8264
     },
     {
-      "ticker": "HLI",
-      "weight": "0.000843976617"
+      "ticker": "EVR",
+      "name": "Evercore",
+      "weight": "0.001335704756",
+      "market_cap": 10461420544,
+      "float_factor": 0.9455
     },
     {
-      "ticker": "OMF",
-      "weight": "0.000841677978"
+      "ticker": "IVZ",
+      "name": "Invesco",
+      "weight": "0.001328690445",
+      "market_cap": 12196927488,
+      "float_factor": 0.8067
+    },
+    {
+      "ticker": "CHYM",
+      "name": "Chime Financial",
+      "weight": "0.001327541792",
+      "market_cap": 12987174912,
+      "float_factor": 0.7569
+    },
+    {
+      "ticker": "AFG",
+      "name": "American Financial Group",
+      "weight": "0.001319974813",
+      "market_cap": 12096676864,
+      "float_factor": 0.808
+    },
+    {
+      "ticker": "ALLY",
+      "name": "Ally Financial",
+      "weight": "0.001318359801",
+      "market_cap": 10815637504,
+      "float_factor": 0.9026
+    },
+    {
+      "ticker": "CG",
+      "name": "Carlyle Group",
+      "weight": "0.001292730057",
+      "market_cap": 13218715648,
+      "float_factor": 0.7242
+    },
+    {
+      "ticker": "FHN",
+      "name": "First Horizon Corporation",
+      "weight": "0.001273638934",
+      "market_cap": 9530283008,
+      "float_factor": 0.9896
+    },
+    {
+      "ticker": "AMG",
+      "name": "Affiliated Managers Group",
+      "weight": "0.001270495030",
+      "market_cap": 9805188096,
+      "float_factor": 0.9595
+    },
+    {
+      "ticker": "BEN",
+      "name": "Franklin Resources",
+      "weight": "0.001257646020",
+      "market_cap": 16256499712,
+      "float_factor": 0.5729
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group",
+      "weight": "0.001240576106",
+      "market_cap": 11308861440,
+      "float_factor": 0.8123
+    },
+    {
+      "ticker": "SF",
+      "name": "Stifel",
+      "weight": "0.001213742874",
+      "market_cap": 9328792576,
+      "float_factor": 0.9635
+    },
+    {
+      "ticker": "WTFC",
+      "name": "Wintrust Financial",
+      "weight": "0.001188447774",
+      "market_cap": 8918053888,
+      "float_factor": 0.9868
+    },
+    {
+      "ticker": "UMBF",
+      "name": "UMB Financial",
+      "weight": "0.001148804170",
+      "market_cap": 8855656448,
+      "float_factor": 0.9606
+    },
+    {
+      "ticker": "SSB",
+      "name": "South State Corp",
+      "weight": "0.001133753158",
+      "market_cap": 8506938368,
+      "float_factor": 0.9869
     },
     {
       "ticker": "KNSL",
-      "weight": "0.000837705204"
+      "name": "Kinsale Capital Group",
+      "weight": "0.001129971639",
+      "market_cap": 8863966208,
+      "float_factor": 0.944
+    },
+    {
+      "ticker": "ORI",
+      "name": "Old Republic International",
+      "weight": "0.001129509231",
+      "market_cap": 9079134208,
+      "float_factor": 0.9212
+    },
+    {
+      "ticker": "BPOP",
+      "name": "Popular, Inc. (Banco Popular de Puerto Rico)",
+      "weight": "0.001097723199",
+      "market_cap": 8365867008,
+      "float_factor": 0.9716
+    },
+    {
+      "ticker": "ONB",
+      "name": "Old National Bank",
+      "weight": "0.001079269246",
+      "market_cap": 8064460288,
+      "float_factor": 0.991
+    },
+    {
+      "ticker": "ZION",
+      "name": "Zions Bancorporation",
+      "weight": "0.001071516117",
+      "market_cap": 8069142016,
+      "float_factor": 0.9833
+    },
+    {
+      "ticker": "PRI",
+      "name": "Primerica",
+      "weight": "0.001069457319",
+      "market_cap": 7960219648,
+      "float_factor": 0.9949
     },
     {
       "ticker": "CRBG",
-      "weight": "0.000833754023"
+      "name": "Corebridge Financial",
+      "weight": "0.001058840606",
+      "market_cap": 13224433664,
+      "float_factor": 0.5929
     },
     {
-      "ticker": "JEF",
-      "weight": "0.000829154045"
+      "ticker": "CFR",
+      "name": "Cullen/Frost Bankers",
+      "weight": "0.001054579272",
+      "market_cap": 7909984256,
+      "float_factor": 0.9873
     },
     {
-      "ticker": "JXN",
-      "weight": "0.000827847258"
-    },
-    {
-      "ticker": "PB",
-      "weight": "0.000811170973"
-    },
-    {
-      "ticker": "VLY",
-      "weight": "0.000799946185"
-    },
-    {
-      "ticker": "FNB",
-      "weight": "0.000787364420"
-    },
-    {
-      "ticker": "LNC",
-      "weight": "0.000783607673"
+      "ticker": "VOYA",
+      "name": "Voya Financial",
+      "weight": "0.001034739713",
+      "market_cap": 7698481152,
+      "float_factor": 0.9953
     },
     {
       "ticker": "THG",
-      "weight": "0.000781619166"
+      "name": "Hanover Insurance Group",
+      "weight": "0.001033628814",
+      "market_cap": 7736074752,
+      "float_factor": 0.9894
     },
     {
-      "ticker": "GBCI",
-      "weight": "0.000778202096"
+      "ticker": "PB",
+      "name": "Prosperity Bancshares",
+      "weight": "0.001004906205",
+      "market_cap": 7711673856,
+      "float_factor": 0.965
     },
     {
-      "ticker": "FAF",
-      "weight": "0.000769750521"
+      "ticker": "FCFS",
+      "name": "FirstCash",
+      "weight": "0.000956945765",
+      "market_cap": 7746800640,
+      "float_factor": 0.9147
     },
     {
-      "ticker": "UBSI",
-      "weight": "0.000732126337"
+      "ticker": "COLB",
+      "name": "Columbia Banking System",
+      "weight": "0.000952802049",
+      "market_cap": 7290391552,
+      "float_factor": 0.9678
+    },
+    {
+      "ticker": "HLI",
+      "name": "Houlihan Lokey",
+      "weight": "0.000952684961",
+      "market_cap": 9143514112,
+      "float_factor": 0.7716
+    },
+    {
+      "ticker": "BMNR",
+      "name": "Bitmine Immersion Technologies",
+      "weight": "0.000943358307",
+      "market_cap": 7085160960,
+      "float_factor": 0.986
     },
     {
       "ticker": "ERIE",
-      "weight": "0.000706076727"
+      "name": "Erie Indemnity",
+      "weight": "0.000909823017",
+      "market_cap": 14007409664,
+      "float_factor": 0.481
     },
     {
-      "ticker": "HWC",
-      "weight": "0.000703006640"
+      "ticker": "JXN",
+      "name": "Jackson Financial",
+      "weight": "0.000897312261",
+      "market_cap": 7266509312,
+      "float_factor": 0.9144
     },
     {
-      "ticker": "AUB",
-      "weight": "0.000701974957"
-    },
-    {
-      "ticker": "MTG",
-      "weight": "0.000691402420"
+      "ticker": "VLY",
+      "name": "Valley Bank",
+      "weight": "0.000893595567",
+      "market_cap": 6690649088,
+      "float_factor": 0.989
     },
     {
       "ticker": "TPG",
-      "weight": "0.000687091865"
+      "name": "TPG Inc.",
+      "weight": "0.000892600975",
+      "market_cap": 17154917376,
+      "float_factor": 0.3853
     },
     {
-      "ticker": "SIGI",
-      "weight": "0.000673307853"
+      "ticker": "LNC",
+      "name": "Lincoln National Corporation",
+      "weight": "0.000874979331",
+      "market_cap": 6516277760,
+      "float_factor": 0.9943
     },
     {
-      "ticker": "ABCB",
-      "weight": "0.000668924368"
+      "ticker": "WAL",
+      "name": "Western Alliance Bancorporation",
+      "weight": "0.000835949148",
+      "market_cap": 6630462464,
+      "float_factor": 0.9336
     },
     {
-      "ticker": "STWD",
-      "weight": "0.000668818669"
-    },
-    {
-      "ticker": "ESNT",
-      "weight": "0.000652378577"
+      "ticker": "CBSH",
+      "name": "Commerce Bancshares",
+      "weight": "0.000796007737",
+      "market_cap": 6911503872,
+      "float_factor": 0.8529
     },
     {
       "ticker": "OWL",
-      "weight": "0.000651242591"
-    },
-    {
-      "ticker": "OZK",
-      "weight": "0.000641820339"
-    },
-    {
-      "ticker": "HOMB",
-      "weight": "0.000633300055"
-    },
-    {
-      "ticker": "RLI",
-      "weight": "0.000629585889"
-    },
-    {
-      "ticker": "AX",
-      "weight": "0.000610132760"
-    },
-    {
-      "ticker": "RITM",
-      "weight": "0.000607756694"
-    },
-    {
-      "ticker": "ACIW",
-      "weight": "0.000592693067"
-    },
-    {
-      "ticker": "HASI",
-      "weight": "0.000581417719"
-    },
-    {
-      "ticker": "RDN",
-      "weight": "0.000580707799"
-    },
-    {
-      "ticker": "GLXY",
-      "weight": "0.000576585543"
-    },
-    {
-      "ticker": "VIRT",
-      "weight": "0.000570931216"
-    },
-    {
-      "ticker": "PIPR",
-      "weight": "0.000566005407"
-    },
-    {
-      "ticker": "WTM",
-      "weight": "0.000565540948"
-    },
-    {
-      "ticker": "MC",
-      "weight": "0.000564057217"
-    },
-    {
-      "ticker": "LAZ",
-      "weight": "0.000543029524"
-    },
-    {
-      "ticker": "SLM",
-      "weight": "0.000538778843"
-    },
-    {
-      "ticker": "WEX",
-      "weight": "0.000538693604"
-    },
-    {
-      "ticker": "EBC",
-      "weight": "0.000536351652"
-    },
-    {
-      "ticker": "FULT",
-      "weight": "0.000535999365"
-    },
-    {
-      "ticker": "CNO",
-      "weight": "0.000524109696"
-    },
-    {
-      "ticker": "SFBS",
-      "weight": "0.000522258442"
-    },
-    {
-      "ticker": "LMND",
-      "weight": "0.000521386728"
-    },
-    {
-      "ticker": "RYAN",
-      "weight": "0.000510068834"
-    },
-    {
-      "ticker": "ASB",
-      "weight": "0.000503145012"
-    },
-    {
-      "ticker": "IBOC",
-      "weight": "0.000492743718"
-    },
-    {
-      "ticker": "FFIN",
-      "weight": "0.000488514934"
-    },
-    {
-      "ticker": "UCB",
-      "weight": "0.000486878339"
-    },
-    {
-      "ticker": "BFH",
-      "weight": "0.000482171159"
-    },
-    {
-      "ticker": "FLG",
-      "weight": "0.000469244099"
-    },
-    {
-      "ticker": "INDB",
-      "weight": "0.000469041687"
-    },
-    {
-      "ticker": "FBP",
-      "weight": "0.000467496983"
-    },
-    {
-      "ticker": "RELY",
-      "weight": "0.000464975723"
-    },
-    {
-      "ticker": "FHI",
-      "weight": "0.000461608803"
-    },
-    {
-      "ticker": "BGC",
-      "weight": "0.000458042099"
-    },
-    {
-      "ticker": "CATY",
-      "weight": "0.000457658286"
-    },
-    {
-      "ticker": "RNST",
-      "weight": "0.000455050278"
+      "name": "Blue Owl Capital",
+      "weight": "0.000791950320",
+      "market_cap": 14058161152,
+      "float_factor": 0.4172
     },
     {
       "ticker": "MKTX",
-      "weight": "0.000444204890"
+      "name": "MarketAxess",
+      "weight": "0.000784272293",
+      "market_cap": 5839399424,
+      "float_factor": 0.9946
     },
     {
-      "ticker": "WSFS",
-      "weight": "0.000439795982"
+      "ticker": "FAF",
+      "name": "First American Financial Corporation",
+      "weight": "0.000782208475",
+      "market_cap": 5988165120,
+      "float_factor": 0.9673
     },
     {
-      "ticker": "CVBF",
-      "weight": "0.000438223841"
-    },
-    {
-      "ticker": "WSBC",
-      "weight": "0.000435188341"
-    },
-    {
-      "ticker": "PJT",
-      "weight": "0.000429292121"
-    },
-    {
-      "ticker": "BHF",
-      "weight": "0.000421554061"
-    },
-    {
-      "ticker": "FHB",
-      "weight": "0.000413206806"
-    },
-    {
-      "ticker": "CBU",
-      "weight": "0.000408937371"
-    },
-    {
-      "ticker": "BKU",
-      "weight": "0.000408235099"
-    },
-    {
-      "ticker": "GNW",
-      "weight": "0.000399460878"
-    },
-    {
-      "ticker": "FFBC",
-      "weight": "0.000390943578"
-    },
-    {
-      "ticker": "AGO",
-      "weight": "0.000390934945"
-    },
-    {
-      "ticker": "STEP",
-      "weight": "0.000386973608"
-    },
-    {
-      "ticker": "SFNC",
-      "weight": "0.000380907812"
-    },
-    {
-      "ticker": "BOH",
-      "weight": "0.000374301291"
-    },
-    {
-      "ticker": "NATL",
-      "weight": "0.000371385715"
-    },
-    {
-      "ticker": "FIBK",
-      "weight": "0.000369112132"
-    },
-    {
-      "ticker": "TOWN",
-      "weight": "0.000368701964"
-    },
-    {
-      "ticker": "MIAX",
-      "weight": "0.000367966474"
-    },
-    {
-      "ticker": "HLNE",
-      "weight": "0.000359402157"
-    },
-    {
-      "ticker": "PRK",
-      "weight": "0.000345498378"
-    },
-    {
-      "ticker": "MORN",
-      "weight": "0.000343910446"
-    },
-    {
-      "ticker": "MCY",
-      "weight": "0.000342310869"
-    },
-    {
-      "ticker": "PFS",
-      "weight": "0.000339275509"
-    },
-    {
-      "ticker": "UPST",
-      "weight": "0.000334153423"
-    },
-    {
-      "ticker": "WAFD",
-      "weight": "0.000328669899"
-    },
-    {
-      "ticker": "BXMT",
-      "weight": "0.000314888907"
-    },
-    {
-      "ticker": "FOUR",
-      "weight": "0.000313122718"
-    },
-    {
-      "ticker": "CACC",
-      "weight": "0.000308850436"
-    },
-    {
-      "ticker": "FRME",
-      "weight": "0.000303245481"
-    },
-    {
-      "ticker": "TRMK",
-      "weight": "0.000296965477"
-    },
-    {
-      "ticker": "BBT",
-      "weight": "0.000295873502"
-    },
-    {
-      "ticker": "SPNT",
-      "weight": "0.000294332830"
-    },
-    {
-      "ticker": "BOKF",
-      "weight": "0.000293474303"
-    },
-    {
-      "ticker": "EEFT",
-      "weight": "0.000290754634"
-    },
-    {
-      "ticker": "PFSI",
-      "weight": "0.000288368431"
-    },
-    {
-      "ticker": "NBTB",
-      "weight": "0.000282791870"
-    },
-    {
-      "ticker": "BANF",
-      "weight": "0.000281254427"
-    },
-    {
-      "ticker": "WU",
-      "weight": "0.000278895783"
-    },
-    {
-      "ticker": "WT",
-      "weight": "0.000270316152"
-    },
-    {
-      "ticker": "APAM",
-      "weight": "0.000269978191"
-    },
-    {
-      "ticker": "HAPN",
-      "weight": "0.000263478292"
-    },
-    {
-      "ticker": "NWBI",
-      "weight": "0.000257145197"
-    },
-    {
-      "ticker": "ARR",
-      "weight": "0.000250940062"
-    },
-    {
-      "ticker": "CNS",
-      "weight": "0.000249561424"
-    },
-    {
-      "ticker": "BANR",
-      "weight": "0.000248550063"
+      "ticker": "OMF",
+      "name": "OneMain Financial",
+      "weight": "0.000768838310",
+      "market_cap": 6084780544,
+      "float_factor": 0.9357
     },
     {
       "ticker": "VCTR",
-      "weight": "0.000243745658"
+      "name": "Victory Capital",
+      "weight": "0.000752080017",
+      "market_cap": 7642955264,
+      "float_factor": 0.7287
     },
     {
-      "ticker": "HMN",
-      "weight": "0.000241791286"
+      "ticker": "SIGI",
+      "name": "Selective Insurance",
+      "weight": "0.000748465095",
+      "market_cap": 5907881984,
+      "float_factor": 0.9381
     },
     {
-      "ticker": "OFG",
-      "weight": "0.000240392223"
+      "ticker": "UBSI",
+      "name": "United Bankshares",
+      "weight": "0.000735203962",
+      "market_cap": 5608971264,
+      "float_factor": 0.9706
     },
     {
-      "ticker": "FCF",
-      "weight": "0.000227670597"
+      "ticker": "JEF",
+      "name": "Jefferies Financial Group",
+      "weight": "0.000726156509",
+      "market_cap": 8885917696,
+      "float_factor": 0.6051
     },
     {
-      "ticker": "FLYW",
-      "weight": "0.000222813344"
+      "ticker": "FNB",
+      "name": "F.N.B. Corporation",
+      "weight": "0.000713705919",
+      "market_cap": 5381901824,
+      "float_factor": 0.982
     },
     {
-      "ticker": "PAYO",
-      "weight": "0.000221064574"
+      "ticker": "GBCI",
+      "name": "Glacier Bancorp",
+      "weight": "0.000702642396",
+      "market_cap": 5229773312,
+      "float_factor": 0.9949
     },
     {
-      "ticker": "ECPG",
-      "weight": "0.000220284133"
+      "ticker": "RLI",
+      "name": "RLI Corp.",
+      "weight": "0.000690026429",
+      "market_cap": 5743342592,
+      "float_factor": 0.8897
     },
     {
-      "ticker": "NBHC",
-      "weight": "0.000219169618"
+      "ticker": "MAIN",
+      "name": "Main Street Capital",
+      "weight": "0.000680608138",
+      "market_cap": 5248840192,
+      "float_factor": 0.9602
     },
     {
-      "ticker": "BWIN",
-      "weight": "0.000210283057"
+      "ticker": "OBDC",
+      "name": "Blue Owl Capital Corporation",
+      "weight": "0.000674985699",
+      "market_cap": 4998302208,
+      "float_factor": 1.0
     },
     {
-      "ticker": "WD",
-      "weight": "0.000206819667"
+      "ticker": "VIRT",
+      "name": "Virtu Financial",
+      "weight": "0.000667287112",
+      "market_cap": 12781515776,
+      "float_factor": 0.3866
     },
     {
-      "ticker": "CHCO",
-      "weight": "0.000206135328"
+      "ticker": "RYAN",
+      "name": "Ryan Specialty",
+      "weight": "0.000662097786",
+      "market_cap": 11969555456,
+      "float_factor": 0.4096
     },
     {
-      "ticker": "PRG",
-      "weight": "0.000205667359"
+      "ticker": "HOMB",
+      "name": "Home BancShares",
+      "weight": "0.000661815420",
+      "market_cap": 5229557760,
+      "float_factor": 0.9371
     },
     {
-      "ticker": "STBA",
-      "weight": "0.000204700792"
+      "ticker": "MTG",
+      "name": "MGIC Investment",
+      "weight": "0.000638236815",
+      "market_cap": 5099069952,
+      "float_factor": 0.9269
     },
     {
-      "ticker": "EVTC",
-      "weight": "0.000198448472"
+      "ticker": "RITM",
+      "name": "Rithm Capital",
+      "weight": "0.000624641958",
+      "market_cap": 4645946368,
+      "float_factor": 0.9956
     },
     {
-      "ticker": "NNI",
-      "weight": "0.000195662453"
+      "ticker": "AUB",
+      "name": "Atlantic Union Bankshares",
+      "weight": "0.000620176966",
+      "market_cap": 4639579136,
+      "float_factor": 0.9898
+    },
+    {
+      "ticker": "CNO",
+      "name": "CNO Financial Group",
+      "weight": "0.000605881141",
+      "market_cap": 4611315712,
+      "float_factor": 0.9729
+    },
+    {
+      "ticker": "HASI",
+      "name": "HASI (HA Sustainable Infrastructure Capita)",
+      "weight": "0.000604515691",
+      "market_cap": 4567638528,
+      "float_factor": 0.98
+    },
+    {
+      "ticker": "RDN",
+      "name": "Radian Group",
+      "weight": "0.000600632452",
+      "market_cap": 4530254336,
+      "float_factor": 0.9818
+    },
+    {
+      "ticker": "MORN",
+      "name": "Morningstar",
+      "weight": "0.000596578378",
+      "market_cap": 8499485184,
+      "float_factor": 0.5198
+    },
+    {
+      "ticker": "OZK",
+      "name": "Bank OZK",
+      "weight": "0.000588652119",
+      "market_cap": 4727148032,
+      "float_factor": 0.9221
+    },
+    {
+      "ticker": "AX",
+      "name": "Axos Financial",
+      "weight": "0.000581342267",
+      "market_cap": 4509320704,
+      "float_factor": 0.9547
+    },
+    {
+      "ticker": "ABCB",
+      "name": "Ameris Bancorp",
+      "weight": "0.000574255414",
+      "market_cap": 4794679296,
+      "float_factor": 0.8869
     },
     {
       "ticker": "PLMR",
-      "weight": "0.000194170579"
+      "name": "Palomar Holdings",
+      "weight": "0.000564158070",
+      "market_cap": 4290809344,
+      "float_factor": 0.9736
     },
     {
-      "ticker": "HOPE",
-      "weight": "0.000192603453"
+      "ticker": "HWC",
+      "name": "Hancock Whitney",
+      "weight": "0.000559979689",
+      "market_cap": 4174198016,
+      "float_factor": 0.9934
     },
     {
-      "ticker": "KMPR",
-      "weight": "0.000184007931"
+      "ticker": "MCY",
+      "name": "Mercury General",
+      "weight": "0.000559567282",
+      "market_cap": 4143623168,
+      "float_factor": 1.0
     },
     {
-      "ticker": "MQ",
-      "weight": "0.000174930050"
+      "ticker": "ASB",
+      "name": "Associated Banc-Corp",
+      "weight": "0.000555357970",
+      "market_cap": 4835778048,
+      "float_factor": 0.8504
     },
     {
-      "ticker": "HTH",
-      "weight": "0.000171037979"
+      "ticker": "FHI",
+      "name": "Federated Hermes",
+      "weight": "0.000548526746",
+      "market_cap": 4474284544,
+      "float_factor": 0.9078
     },
     {
-      "ticker": "WABC",
-      "weight": "0.000159754350"
+      "ticker": "FIGR",
+      "name": "Figure Technology Solutions",
+      "weight": "0.000545897586",
+      "market_cap": 5753484800,
+      "float_factor": 0.7026
     },
     {
-      "ticker": "PAY",
-      "weight": "0.000158647576"
+      "ticker": "SNEX",
+      "name": "StoneX Group",
+      "weight": "0.000542706109",
+      "market_cap": 4440771584,
+      "float_factor": 0.905
     },
     {
-      "ticker": "ACT",
-      "weight": "0.000147951834"
+      "ticker": "ENVA",
+      "name": "Enova International",
+      "weight": "0.000523125716",
+      "market_cap": 4050833408,
+      "float_factor": 0.9563
     },
     {
-      "ticker": "TMP",
-      "weight": "0.000141842156"
+      "ticker": "EBC",
+      "name": "Eastern Bankshares",
+      "weight": "0.000515993441",
+      "market_cap": 4333914624,
+      "float_factor": 0.8816
     },
     {
-      "ticker": "SLDE",
-      "weight": "0.000141486125"
+      "ticker": "FULT",
+      "name": "Fulton Financial",
+      "weight": "0.000513949271",
+      "market_cap": 3855517440,
+      "float_factor": 0.9871
     },
     {
-      "ticker": "SAFT",
-      "weight": "0.000127429171"
+      "ticker": "STWD",
+      "name": "Starwood Property Trust",
+      "weight": "0.000502006828",
+      "market_cap": 4042405888,
+      "float_factor": 0.9196
     },
     {
-      "ticker": "GSHD",
-      "weight": "0.000126434969"
+      "ticker": "UCB",
+      "name": "United Community Bank",
+      "weight": "0.000501493404",
+      "market_cap": 3733707776,
+      "float_factor": 0.9946
     },
     {
-      "ticker": "LADR",
-      "weight": "0.000125174465"
+      "ticker": "PSUS",
+      "name": "Pershing Square USA",
+      "weight": "0.000501144562",
+      "market_cap": 3711000064,
+      "float_factor": 1.0
     },
     {
-      "ticker": "CIM",
-      "weight": "0.000122889876"
+      "ticker": "BGC",
+      "name": "BGC Group",
+      "weight": "0.000499824680",
+      "market_cap": 5237485568,
+      "float_factor": 0.7067
     },
     {
-      "ticker": "NP",
-      "weight": "0.000121287910"
+      "ticker": "FFIN",
+      "name": "First Financial Bankshares",
+      "weight": "0.000491664761",
+      "market_cap": 3805216512,
+      "float_factor": 0.9568
     },
     {
-      "ticker": "TFSL",
-      "weight": "0.000115216028"
+      "ticker": "SFBS",
+      "name": "ServisFirst Bancshares",
+      "weight": "0.000491398533",
+      "market_cap": 3894671104,
+      "float_factor": 0.9343
     },
     {
-      "ticker": "ABR",
-      "weight": "0.000114823763"
+      "ticker": "PIPR",
+      "name": "Piper Sandler",
+      "weight": "0.000490923055",
+      "market_cap": 3956989184,
+      "float_factor": 0.9187
     },
     {
-      "ticker": "MFA",
-      "weight": "0.000114128150"
+      "ticker": "WULF",
+      "name": "TeraWulf",
+      "weight": "0.000481569789",
+      "market_cap": 4634059264,
+      "float_factor": 0.7695
     },
     {
-      "ticker": "PMT",
-      "weight": "0.000114032527"
+      "ticker": "WSFS",
+      "name": "WSFS Financial",
+      "weight": "0.000478497874",
+      "market_cap": 3586554112,
+      "float_factor": 0.9879
     },
     {
-      "ticker": "CFFN",
-      "weight": "0.000112558777"
+      "ticker": "CATY",
+      "name": "Cathay General Bancorp",
+      "weight": "0.000470517754",
+      "market_cap": 3658647040,
+      "float_factor": 0.9523
     },
     {
-      "ticker": "VRTS",
-      "weight": "0.000105604230"
+      "ticker": "STEP",
+      "name": "StepStone Group",
+      "weight": "0.000467767006",
+      "market_cap": 5494173184,
+      "float_factor": 0.6305
     },
     {
-      "ticker": "FG",
-      "weight": "0.000102097808"
+      "ticker": "MC",
+      "name": "Moelis &amp; Company",
+      "weight": "0.000459783843",
+      "market_cap": 3440746496,
+      "float_factor": 0.9895
     },
     {
-      "ticker": "TFIN",
-      "weight": "0.000100036277"
+      "ticker": "MIAX",
+      "name": "MIAX (Miami International Holdings)",
+      "weight": "0.000459394780",
+      "market_cap": 3617055744,
+      "float_factor": 0.9405
     },
     {
-      "ticker": "NIQ",
-      "weight": "0.000095972533"
+      "ticker": "INDB",
+      "name": "Independent Bank Corp.",
+      "weight": "0.000448128888",
+      "market_cap": 3362158080,
+      "float_factor": 0.987
     },
     {
-      "ticker": "TRUP",
-      "weight": "0.000093943996"
+      "ticker": "IBOC",
+      "name": "International Bancshares Corp",
+      "weight": "0.000446247060",
+      "market_cap": 3653702400,
+      "float_factor": 0.9044
     },
     {
-      "ticker": "LOB",
-      "weight": "0.000087612324"
+      "ticker": "CVBF",
+      "name": "CVB Financial",
+      "weight": "0.000438147054",
+      "market_cap": 3425974016,
+      "float_factor": 0.947
     },
     {
-      "ticker": "GCMG",
-      "weight": "0.000081796739"
+      "ticker": "BFH",
+      "name": "Bread Financial",
+      "weight": "0.000427238139",
+      "market_cap": 3213039360,
+      "float_factor": 0.9847
     },
     {
-      "ticker": "UWMC",
-      "weight": "0.000076548084"
+      "ticker": "HLNE",
+      "name": "Hamilton Lane",
+      "weight": "0.000423966078",
+      "market_cap": 5237010944,
+      "float_factor": 0.5995
     },
     {
-      "ticker": "ARX",
-      "weight": "0.000068966395"
+      "ticker": "GBDC",
+      "name": "Golub Capital",
+      "weight": "0.000417714490",
+      "market_cap": 3093196288,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "PJT",
+      "name": "PJT Partners",
+      "weight": "0.000413771638",
+      "market_cap": 5160517120,
+      "float_factor": 0.5937
+    },
+    {
+      "ticker": "RNST",
+      "name": "Renasant Corp",
+      "weight": "0.000410794083",
+      "market_cap": 3107233280,
+      "float_factor": 0.979
+    },
+    {
+      "ticker": "WSBC",
+      "name": "WesBanco",
+      "weight": "0.000406867197",
+      "market_cap": 3124315904,
+      "float_factor": 0.9643
+    },
+    {
+      "ticker": "FSK",
+      "name": "FS KKR Capital",
+      "weight": "0.000399676549",
+      "market_cap": 2959624448,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "NIC",
+      "name": "Nicolet Bankshares",
+      "weight": "0.000396073583",
+      "market_cap": 3097777152,
+      "float_factor": 0.9468
+    },
+    {
+      "ticker": "CBU",
+      "name": "Community Financial System",
+      "weight": "0.000390198121",
+      "market_cap": 2917001728,
+      "float_factor": 0.9906
+    },
+    {
+      "ticker": "FFBC",
+      "name": "First Financial Bank",
+      "weight": "0.000387789023",
+      "market_cap": 2912576768,
+      "float_factor": 0.9859
+    },
+    {
+      "ticker": "BWIN",
+      "name": "Baldwin Insurance Group",
+      "weight": "0.000387298015",
+      "market_cap": 4556398080,
+      "float_factor": 0.6294
+    },
+    {
+      "ticker": "SEZL",
+      "name": "Sezzle",
+      "weight": "0.000383049224",
+      "market_cap": 5118184960,
+      "float_factor": 0.5542
+    },
+    {
+      "ticker": "TOWN",
+      "name": "TowneBank",
+      "weight": "0.000374013687",
+      "market_cap": 2949949696,
+      "float_factor": 0.9389
+    },
+    {
+      "ticker": "SLM",
+      "name": "SLM Corporation (Sallie Mae)",
+      "weight": "0.000370994206",
+      "market_cap": 2780709888,
+      "float_factor": 0.988
+    },
+    {
+      "ticker": "CRVL",
+      "name": "CorVel Corporation",
+      "weight": "0.000370764804",
+      "market_cap": 4501904384,
+      "float_factor": 0.6099
+    },
+    {
+      "ticker": "NMIH",
+      "name": "NMI Holdings",
+      "weight": "0.000363734061",
+      "market_cap": 2736291584,
+      "float_factor": 0.9843
+    },
+    {
+      "ticker": "SBCF",
+      "name": "Seacoast Banking",
+      "weight": "0.000359833512",
+      "market_cap": 2733337344,
+      "float_factor": 0.9748
+    },
+    {
+      "ticker": "AB",
+      "name": "AllianceBernstein",
+      "weight": "0.000359600749",
+      "market_cap": 2685151232,
+      "float_factor": 0.9917
     },
     {
       "ticker": "CLBK",
-      "weight": "0.000063989442"
+      "name": "Columbia Financial",
+      "weight": "0.000359532157",
+      "market_cap": 2741302784,
+      "float_factor": 0.9712
+    },
+    {
+      "ticker": "HTGC",
+      "name": "Hercules Capital",
+      "weight": "0.000356958414",
+      "market_cap": 2879246080,
+      "float_factor": 0.9181
+    },
+    {
+      "ticker": "SFNC",
+      "name": "Simmons First National",
+      "weight": "0.000353101943",
+      "market_cap": 2651325696,
+      "float_factor": 0.9862
+    },
+    {
+      "ticker": "CBC",
+      "name": "Central Bancompany",
+      "weight": "0.000351794154",
+      "market_cap": 7834981376,
+      "float_factor": 0.3325
+    },
+    {
+      "ticker": "DX",
+      "name": "Dynex Capital",
+      "weight": "0.000351702569",
+      "market_cap": 2617041152,
+      "float_factor": 0.9952
+    },
+    {
+      "ticker": "FHB",
+      "name": "First Hawaiian Bank",
+      "weight": "0.000350067276",
+      "market_cap": 2617366016,
+      "float_factor": 0.9904
+    },
+    {
+      "ticker": "LMND",
+      "name": "Lemonade",
+      "weight": "0.000348662019",
+      "market_cap": 2783345920,
+      "float_factor": 0.9276
+    },
+    {
+      "ticker": "FLG",
+      "name": "Flagstar Bank",
+      "weight": "0.000348283754",
+      "market_cap": 3635804928,
+      "float_factor": 0.7094
+    },
+    {
+      "ticker": "BANF",
+      "name": "BancFirst",
+      "weight": "0.000347178100",
+      "market_cap": 3708807168,
+      "float_factor": 0.6932
+    },
+    {
+      "ticker": "WT",
+      "name": "WisdomTree",
+      "weight": "0.000341553379",
+      "market_cap": 2872829952,
+      "float_factor": 0.8804
+    },
+    {
+      "ticker": "BKU",
+      "name": "BankUnited",
+      "weight": "0.000340698691",
+      "market_cap": 2685182976,
+      "float_factor": 0.9396
+    },
+    {
+      "ticker": "PRK",
+      "name": "Park National Corp",
+      "weight": "0.000339294666",
+      "market_cap": 2799997184,
+      "float_factor": 0.8973
+    },
+    {
+      "ticker": "AAMI",
+      "name": "Acadian Asset Management",
+      "weight": "0.000337901041",
+      "market_cap": 3018740736,
+      "float_factor": 0.8289
+    },
+    {
+      "ticker": "GNW",
+      "name": "Genworth Financial",
+      "weight": "0.000336487752",
+      "market_cap": 2552482816,
+      "float_factor": 0.9762
+    },
+    {
+      "ticker": "PFS",
+      "name": "Provident Financial Services",
+      "weight": "0.000331426331",
+      "market_cap": 2531437056,
+      "float_factor": 0.9695
+    },
+    {
+      "ticker": "CIFR",
+      "name": "Cipher Mining",
+      "weight": "0.000330947970",
+      "market_cap": 3021137152,
+      "float_factor": 0.8112
+    },
+    {
+      "ticker": "SKWD",
+      "name": "Skyward Specialty Insurance Group",
+      "weight": "0.000330021544",
+      "market_cap": 2663918592,
+      "float_factor": 0.9174
+    },
+    {
+      "ticker": "FIBK",
+      "name": "First Interstate BancSystem",
+      "weight": "0.000327421674",
+      "market_cap": 2958889728,
+      "float_factor": 0.8194
+    },
+    {
+      "ticker": "NBTB",
+      "name": "NBT Bancorp",
+      "weight": "0.000315232863",
+      "market_cap": 2376836608,
+      "float_factor": 0.9821
+    },
+    {
+      "ticker": "BANR",
+      "name": "Banner Bank",
+      "weight": "0.000310893364",
+      "market_cap": 2354521856,
+      "float_factor": 0.9778
+    },
+    {
+      "ticker": "BANC",
+      "name": "Banc of California",
+      "weight": "0.000310272513",
+      "market_cap": 2323018240,
+      "float_factor": 0.9891
+    },
+    {
+      "ticker": "BOH",
+      "name": "Bank of Hawaii",
+      "weight": "0.000308403182",
+      "market_cap": 2316848384,
+      "float_factor": 0.9857
+    },
+    {
+      "ticker": "KYN",
+      "name": "Kayne Anderson Capital Advisors",
+      "weight": "0.000304904490",
+      "market_cap": 2257832704,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "CUBI",
+      "name": "Customers Bancorp",
+      "weight": "0.000301008562",
+      "market_cap": 2361686272,
+      "float_factor": 0.9438
+    },
+    {
+      "ticker": "DAVE",
+      "name": "Dave Inc.",
+      "weight": "0.000300259162",
+      "market_cap": 3049099264,
+      "float_factor": 0.7292
+    },
+    {
+      "ticker": "BBT",
+      "name": "Beacon Financial Corporation",
+      "weight": "0.000299029905",
+      "market_cap": 2262519296,
+      "float_factor": 0.9787
+    },
+    {
+      "ticker": "FBNC",
+      "name": "First Bancorp",
+      "weight": "0.000298531108",
+      "market_cap": 2255016192,
+      "float_factor": 0.9803
+    },
+    {
+      "ticker": "CACC",
+      "name": "Credit Acceptance",
+      "weight": "0.000297965835",
+      "market_cap": 4616297472,
+      "float_factor": 0.478
+    },
+    {
+      "ticker": "TRMK",
+      "name": "Trustmark",
+      "weight": "0.000297360873",
+      "market_cap": 2258594816,
+      "float_factor": 0.9749
+    },
+    {
+      "ticker": "FBK",
+      "name": "FB Financial",
+      "weight": "0.000296743180",
+      "market_cap": 2251685888,
+      "float_factor": 0.9759
+    },
+    {
+      "ticker": "FRME",
+      "name": "First Merchants Corporation",
+      "weight": "0.000285872377",
+      "market_cap": 2160475904,
+      "float_factor": 0.9798
+    },
+    {
+      "ticker": "APAM",
+      "name": "Artisan Partners",
+      "weight": "0.000278687692",
+      "market_cap": 2281133568,
+      "float_factor": 0.9047
+    },
+    {
+      "ticker": "ECPG",
+      "name": "Encore Capital Group",
+      "weight": "0.000277907433",
+      "market_cap": 2107292032,
+      "float_factor": 0.9766
+    },
+    {
+      "ticker": "BOKF",
+      "name": "BOK Financial",
+      "weight": "0.000277865469",
+      "market_cap": 6656123904,
+      "float_factor": 0.3091
+    },
+    {
+      "ticker": "NNI",
+      "name": "Nelnet",
+      "weight": "0.000277208728",
+      "market_cap": 4010519552,
+      "float_factor": 0.5118
+    },
+    {
+      "ticker": "BUSE",
+      "name": "First Busey",
+      "weight": "0.000264437717",
+      "market_cap": 2024078208,
+      "float_factor": 0.9674
+    },
+    {
+      "ticker": "HCI",
+      "name": "HCI Group",
+      "weight": "0.000260561343",
+      "market_cap": 2263254272,
+      "float_factor": 0.8525
+    },
+    {
+      "ticker": "NWBI",
+      "name": "Northwest Bancshares",
+      "weight": "0.000257910380",
+      "market_cap": 1930475904,
+      "float_factor": 0.9893
+    },
+    {
+      "ticker": "HMN",
+      "name": "Horace Mann Educators",
+      "weight": "0.000255473438",
+      "market_cap": 1901949824,
+      "float_factor": 0.9947
+    },
+    {
+      "ticker": "EFSC",
+      "name": "Enterprise Financial Services Corp",
+      "weight": "0.000250898018",
+      "market_cap": 1929035776,
+      "float_factor": 0.9631
+    },
+    {
+      "ticker": "OFG",
+      "name": "OFG Bancorp",
+      "weight": "0.000249040945",
+      "market_cap": 1861942016,
+      "float_factor": 0.9904
+    },
+    {
+      "ticker": "CNS",
+      "name": "Cohen &amp; Steers",
+      "weight": "0.000245695321",
+      "market_cap": 3345197056,
+      "float_factor": 0.5439
+    },
+    {
+      "ticker": "WU",
+      "name": "Western Union",
+      "weight": "0.000244922071",
+      "market_cap": 1825525888,
+      "float_factor": 0.9935
+    },
+    {
+      "ticker": "ARR",
+      "name": "ARMOUR Residential REIT",
+      "weight": "0.000241765747",
+      "market_cap": 1794342528,
+      "float_factor": 0.9977
+    },
+    {
+      "ticker": "CHCO",
+      "name": "City Holding Company",
+      "weight": "0.000241704598",
+      "market_cap": 1821306624,
+      "float_factor": 0.9827
+    },
+    {
+      "ticker": "PURR",
+      "name": "Hyperliquid Strategies",
+      "weight": "0.000240473395",
+      "market_cap": 1939060992,
+      "float_factor": 0.9183
+    },
+    {
+      "ticker": "SYBT",
+      "name": "Stock Yards Bancorp",
+      "weight": "0.000239938647",
+      "market_cap": 2073011584,
+      "float_factor": 0.8571
+    },
+    {
+      "ticker": "WAFD",
+      "name": "WaFd Bank",
+      "weight": "0.000239456454",
+      "market_cap": 1793924480,
+      "float_factor": 0.9884
+    },
+    {
+      "ticker": "MARA",
+      "name": "MARA Holdings",
+      "weight": "0.000238029623",
+      "market_cap": 1797565696,
+      "float_factor": 0.9806
+    },
+    {
+      "ticker": "TBBK",
+      "name": "The Bancorp, Inc.",
+      "weight": "0.000234881347",
+      "market_cap": 1854767104,
+      "float_factor": 0.9378
+    },
+    {
+      "ticker": "FCF",
+      "name": "First Commonwealth Financial Corp",
+      "weight": "0.000233044171",
+      "market_cap": 1766992128,
+      "float_factor": 0.9766
+    },
+    {
+      "ticker": "EVTC",
+      "name": "Evertec",
+      "weight": "0.000231884379",
+      "market_cap": 1737865344,
+      "float_factor": 0.9881
+    },
+    {
+      "ticker": "GLXY",
+      "name": "Galaxy Digital",
+      "weight": "0.000228399999",
+      "market_cap": 3529492992,
+      "float_factor": 0.4792
+    },
+    {
+      "ticker": "PRG",
+      "name": "PROG Holdings",
+      "weight": "0.000227162217",
+      "market_cap": 1745491200,
+      "float_factor": 0.9637
+    },
+    {
+      "ticker": "PFSI",
+      "name": "PennyMac Financial Services",
+      "weight": "0.000226797097",
+      "market_cap": 3186074624,
+      "float_factor": 0.5271
+    },
+    {
+      "ticker": "HAPN",
+      "name": "Happen, Inc.",
+      "weight": "0.000225496477",
+      "market_cap": 1726886016,
+      "float_factor": 0.967
+    },
+    {
+      "ticker": "KMPR",
+      "name": "Kemper",
+      "weight": "0.000224097168",
+      "market_cap": 1679333760,
+      "float_factor": 0.9882
+    },
+    {
+      "ticker": "AGM",
+      "name": "Federal Agricultural Mortgage Corporation",
+      "weight": "0.000223460628",
+      "market_cap": 1760620672,
+      "float_factor": 0.9399
+    },
+    {
+      "ticker": "STBA",
+      "name": "S&amp;T Bancorp",
+      "weight": "0.000217828191",
+      "market_cap": 1634605184,
+      "float_factor": 0.9868
+    },
+    {
+      "ticker": "GABC",
+      "name": "German American Bancorp",
+      "weight": "0.000215500012",
+      "market_cap": 1643702144,
+      "float_factor": 0.9708
+    },
+    {
+      "ticker": "BXMT",
+      "name": "Blackstone Mortgage Trust",
+      "weight": "0.000214885534",
+      "market_cap": 1689757056,
+      "float_factor": 0.9417
+    },
+    {
+      "ticker": "TSLX",
+      "name": "Sixth Street Specialty Lending",
+      "weight": "0.000213527477",
+      "market_cap": 1581181440,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "SLDE",
+      "name": "Slide Insurance",
+      "weight": "0.000211418044",
+      "market_cap": 2839762432,
+      "float_factor": 0.5513
+    },
+    {
+      "ticker": "TRIN",
+      "name": "Trinity Capital",
+      "weight": "0.000208408486",
+      "market_cap": 1603785856,
+      "float_factor": 0.9623
+    },
+    {
+      "ticker": "CET",
+      "name": "Central Securities",
+      "weight": "0.000207741328",
+      "market_cap": 1538334720,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "LIFE",
+      "name": "Ethos Technologies",
+      "weight": "0.000207040750",
+      "market_cap": 2491382528,
+      "float_factor": 0.6154
+    },
+    {
+      "ticker": "BHF",
+      "name": "Brighthouse Financial",
+      "weight": "0.000205328688",
+      "market_cap": 1543341312,
+      "float_factor": 0.9852
+    },
+    {
+      "ticker": "WD",
+      "name": "Walker &amp; Dunlop",
+      "weight": "0.000205056452",
+      "market_cap": 1582348288,
+      "float_factor": 0.9596
+    },
+    {
+      "ticker": "CSWC",
+      "name": "Capital Southwest Corporation",
+      "weight": "0.000203739093",
+      "market_cap": 1554653568,
+      "float_factor": 0.9704
+    },
+    {
+      "ticker": "SRCE",
+      "name": "1st Source",
+      "weight": "0.000194789356",
+      "market_cap": 1955936384,
+      "float_factor": 0.7375
+    },
+    {
+      "ticker": "DFIN",
+      "name": "Donnelley Financial Solutions",
+      "weight": "0.000193187637",
+      "market_cap": 1501132160,
+      "float_factor": 0.953
+    },
+    {
+      "ticker": "DCOM",
+      "name": "Dime Community Bancshares",
+      "weight": "0.000191867514",
+      "market_cap": 1483743616,
+      "float_factor": 0.9576
+    },
+    {
+      "ticker": "SAFT",
+      "name": "Safety Insurance",
+      "weight": "0.000190843269",
+      "market_cap": 1525742464,
+      "float_factor": 0.9262
+    },
+    {
+      "ticker": "EFC",
+      "name": "Ellington Financial",
+      "weight": "0.000190018021",
+      "market_cap": 1486586496,
+      "float_factor": 0.9465
+    },
+    {
+      "ticker": "OBK",
+      "name": "Origin Bancorp",
+      "weight": "0.000189378720",
+      "market_cap": 1484904576,
+      "float_factor": 0.9444
+    },
+    {
+      "ticker": "QCRH",
+      "name": "QCR Holdings",
+      "weight": "0.000189108510",
+      "market_cap": 1447383296,
+      "float_factor": 0.9675
+    },
+    {
+      "ticker": "UPST",
+      "name": "Upstart",
+      "weight": "0.000188977130",
+      "market_cap": 1631003776,
+      "float_factor": 0.858
+    },
+    {
+      "ticker": "OCFC",
+      "name": "OceanFirst Financial",
+      "weight": "0.000187802390",
+      "market_cap": 1556224256,
+      "float_factor": 0.8936
+    },
+    {
+      "ticker": "TCBK",
+      "name": "TriCo Bancshares",
+      "weight": "0.000183991439",
+      "market_cap": 1436260736,
+      "float_factor": 0.9486
+    },
+    {
+      "ticker": "HOPE",
+      "name": "Hope Bancorp",
+      "weight": "0.000183876398",
+      "market_cap": 1390011648,
+      "float_factor": 0.9796
+    },
+    {
+      "ticker": "CASH",
+      "name": "Pathward Financial",
+      "weight": "0.000183671042",
+      "market_cap": 1381127680,
+      "float_factor": 0.9848
+    },
+    {
+      "ticker": "EZPW",
+      "name": "EZCorp",
+      "weight": "0.000183250119",
+      "market_cap": 1514076800,
+      "float_factor": 0.8962
+    },
+    {
+      "ticker": "NP",
+      "name": "Neptune Insurance Holdings",
+      "weight": "0.000180346932",
+      "market_cap": 3725617664,
+      "float_factor": 0.3585
+    },
+    {
+      "ticker": "BULL",
+      "name": "Webull",
+      "weight": "0.000178148204",
+      "market_cap": 2016704640,
+      "float_factor": 0.6541
+    },
+    {
+      "ticker": "TRUP",
+      "name": "Trupanion",
+      "weight": "0.000176131356",
+      "market_cap": 1641509376,
+      "float_factor": 0.7946
+    },
+    {
+      "ticker": "CNOB",
+      "name": "ConnectOne Bancorp",
+      "weight": "0.000174836899",
+      "market_cap": 1370832384,
+      "float_factor": 0.9444
+    },
+    {
+      "ticker": "LKFN",
+      "name": "Lakeland Financial Corp",
+      "weight": "0.000173495342",
+      "market_cap": 1338802304,
+      "float_factor": 0.9596
+    },
+    {
+      "ticker": "BFC",
+      "name": "Bank First",
+      "weight": "0.000170363570",
+      "market_cap": 1587756288,
+      "float_factor": 0.7945
+    },
+    {
+      "ticker": "MBIN",
+      "name": "Merchants Bancorp",
+      "weight": "0.000169594710",
+      "market_cap": 2048940544,
+      "float_factor": 0.6129
+    },
+    {
+      "ticker": "NBHC",
+      "name": "National Bank Holdings",
+      "weight": "0.000168961143",
+      "market_cap": 1310244480,
+      "float_factor": 0.9549
+    },
+    {
+      "ticker": "HTH",
+      "name": "Hilltop Holdings",
+      "weight": "0.000165129725",
+      "market_cap": 1841667840,
+      "float_factor": 0.664
+    },
+    {
+      "ticker": "ESQ",
+      "name": "Esquire Financial Holdings",
+      "weight": "0.000163081154",
+      "market_cap": 1401119488,
+      "float_factor": 0.8619
+    },
+    {
+      "ticker": "WABC",
+      "name": "Westamerica Bancorporation",
+      "weight": "0.000160844378",
+      "market_cap": 1259035776,
+      "float_factor": 0.946
+    },
+    {
+      "ticker": "BHRB",
+      "name": "Burke & Herbert Financial Services",
+      "weight": "0.000157535033",
+      "market_cap": 1359034752,
+      "float_factor": 0.8584
+    },
+    {
+      "ticker": "TMP",
+      "name": "Tompkins Financial",
+      "weight": "0.000155372042",
+      "market_cap": 1268005632,
+      "float_factor": 0.9074
+    },
+    {
+      "ticker": "PEBO",
+      "name": "Peoples Bancorp",
+      "weight": "0.000153858302",
+      "market_cap": 1306426624,
+      "float_factor": 0.8721
+    },
+    {
+      "ticker": "BOW",
+      "name": "Bowhead Specialty Holdings",
+      "weight": "0.000151488886",
+      "market_cap": 1121782656,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "BY",
+      "name": "Byline Bancorp",
+      "weight": "0.000149617027",
+      "market_cap": 1550060800,
+      "float_factor": 0.7148
+    },
+    {
+      "ticker": "UVE",
+      "name": "Universal Insurance Holdings",
+      "weight": "0.000149540352",
+      "market_cap": 1232707712,
+      "float_factor": 0.8983
+    },
+    {
+      "ticker": "ACT",
+      "name": "Enact Holdings",
+      "weight": "0.000145859002",
+      "market_cap": 5595467264,
+      "float_factor": 0.193
+    },
+    {
+      "ticker": "FSUN",
+      "name": "FirstSun Capital Bancorp",
+      "weight": "0.000144867463",
+      "market_cap": 1496338432,
+      "float_factor": 0.7169
+    },
+    {
+      "ticker": "FMBH",
+      "name": "First Mid Bancshares",
+      "weight": "0.000144012674",
+      "market_cap": 1178964864,
+      "float_factor": 0.9045
+    },
+    {
+      "ticker": "UFCS",
+      "name": "United Fire Group",
+      "weight": "0.000142518345",
+      "market_cap": 1222169216,
+      "float_factor": 0.8635
+    },
+    {
+      "ticker": "TFIN",
+      "name": "Triumph Financial",
+      "weight": "0.000142417240",
+      "market_cap": 1182440192,
+      "float_factor": 0.8919
+    },
+    {
+      "ticker": "CTBI",
+      "name": "Community Trust Bancorp",
+      "weight": "0.000142076237",
+      "market_cap": 1145471744,
+      "float_factor": 0.9185
+    },
+    {
+      "ticker": "OSBC",
+      "name": "Old Second Bancorp",
+      "weight": "0.000141418277",
+      "market_cap": 1084730112,
+      "float_factor": 0.9654
+    },
+    {
+      "ticker": "LOB",
+      "name": "Live Oak Bank",
+      "weight": "0.000140393650",
+      "market_cap": 1328726016,
+      "float_factor": 0.7824
+    },
+    {
+      "ticker": "OCSL",
+      "name": "Oaktree Specialty Lending Corporation",
+      "weight": "0.000137391092",
+      "market_cap": 1017387776,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "ASST",
+      "name": "Strive Asset Management, LLC",
+      "weight": "0.000135728877",
+      "market_cap": 1096986752,
+      "float_factor": 0.9162
     },
     {
       "ticker": "HGTY",
-      "weight": "0.000063304930"
+      "name": "Hagerty",
+      "weight": "0.000133958322",
+      "market_cap": 5034279936,
+      "float_factor": 0.197
     },
     {
-      "ticker": "RPC",
-      "weight": "0.000057091760"
+      "ticker": "HFWA",
+      "name": "Heritage Financial",
+      "weight": "0.000133704446",
+      "market_cap": 1005900800,
+      "float_factor": 0.9843
+    },
+    {
+      "ticker": "PFBC",
+      "name": "Preferred Bank",
+      "weight": "0.000130625993",
+      "market_cap": 1049396608,
+      "float_factor": 0.9218
+    },
+    {
+      "ticker": "MCB",
+      "name": "Metropolitan Bank Holding",
+      "weight": "0.000129496384",
+      "market_cap": 991867008,
+      "float_factor": 0.9668
+    },
+    {
+      "ticker": "WLTH",
+      "name": "Wealthfront Corporation",
+      "weight": "0.000127997216",
+      "market_cap": 1558744320,
+      "float_factor": 0.6081
+    },
+    {
+      "ticker": "CNA",
+      "name": "CNA Financial",
+      "weight": "0.000127550256",
+      "market_cap": 12372490240,
+      "float_factor": 0.0763
+    },
+    {
+      "ticker": "LADR",
+      "name": "Ladder Capital",
+      "weight": "0.000127460170",
+      "market_cap": 1082271360,
+      "float_factor": 0.8721
+    },
+    {
+      "ticker": "LCLN",
+      "name": "Lincoln International, Inc.",
+      "weight": "0.000127451084",
+      "market_cap": 2842241024,
+      "float_factor": 0.3321
+    },
+    {
+      "ticker": "UVSP",
+      "name": "Univest Financial Corporation",
+      "weight": "0.000127423806",
+      "market_cap": 966594176,
+      "float_factor": 0.9762
+    },
+    {
+      "ticker": "HBNC",
+      "name": "Horizon Bancorp",
+      "weight": "0.000123625733",
+      "market_cap": 936583936,
+      "float_factor": 0.9774
+    },
+    {
+      "ticker": "ORC",
+      "name": "Orchid Island Capital",
+      "weight": "0.000122183168",
+      "market_cap": 904772352,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "AMAL",
+      "name": "Amalgamated Financial",
+      "weight": "0.000121993553",
+      "market_cap": 1268401536,
+      "float_factor": 0.7122
+    },
+    {
+      "ticker": "MBWM",
+      "name": "Mercantile Bank",
+      "weight": "0.000121225343",
+      "market_cap": 921472000,
+      "float_factor": 0.9742
+    },
+    {
+      "ticker": "GSHD",
+      "name": "Goosehead Insurance",
+      "weight": "0.000120216275",
+      "market_cap": 1534061824,
+      "float_factor": 0.5803
+    },
+    {
+      "ticker": "CAC",
+      "name": "Camden National Corporation",
+      "weight": "0.000119873975",
+      "market_cap": 910835136,
+      "float_factor": 0.9746
+    },
+    {
+      "ticker": "BFST",
+      "name": "Business First Bancshares",
+      "weight": "0.000118257603",
+      "market_cap": 921744448,
+      "float_factor": 0.9501
+    },
+    {
+      "ticker": "CCNE",
+      "name": "CNB Financial Corp",
+      "weight": "0.000116790022",
+      "market_cap": 899184704,
+      "float_factor": 0.9618
+    },
+    {
+      "ticker": "NBN",
+      "name": "Northeast Bank",
+      "weight": "0.000116364423",
+      "market_cap": 977842176,
+      "float_factor": 0.8812
+    },
+    {
+      "ticker": "SBSI",
+      "name": "Southside Bancshares",
+      "weight": "0.000114021527",
+      "market_cap": 892248768,
+      "float_factor": 0.9463
+    },
+    {
+      "ticker": "AMTB",
+      "name": "Amerant Bancorp",
+      "weight": "0.000111752097",
+      "market_cap": 1006400896,
+      "float_factor": 0.8223
+    },
+    {
+      "ticker": "BBDC",
+      "name": "Barings BDC",
+      "weight": "0.000110998453",
+      "market_cap": 821948992,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "EGBN",
+      "name": "Eagle Bancorp",
+      "weight": "0.000109887568",
+      "market_cap": 887491072,
+      "float_factor": 0.9169
+    },
+    {
+      "ticker": "HAFC",
+      "name": "Hanmi Financial",
+      "weight": "0.000108951782",
+      "market_cap": 832104384,
+      "float_factor": 0.9696
+    },
+    {
+      "ticker": "HIPO",
+      "name": "Hippo Holdings",
+      "weight": "0.000107166306",
+      "market_cap": 926701760,
+      "float_factor": 0.8563
+    },
+    {
+      "ticker": "NBBK",
+      "name": "NB Bancorp",
+      "weight": "0.000104982967",
+      "market_cap": 883818880,
+      "float_factor": 0.8796
+    },
+    {
+      "ticker": "CPF",
+      "name": "Central Pacific Financial",
+      "weight": "0.000104138468",
+      "market_cap": 868647424,
+      "float_factor": 0.8878
+    },
+    {
+      "ticker": "TRST",
+      "name": "Trustco Bank",
+      "weight": "0.000104030761",
+      "market_cap": 848368896,
+      "float_factor": 0.908
+    },
+    {
+      "ticker": "PWP",
+      "name": "Perella Weinberg Partners",
+      "weight": "0.000103645397",
+      "market_cap": 1052812992,
+      "float_factor": 0.729
+    },
+    {
+      "ticker": "EQBK",
+      "name": "Equity Bancshares",
+      "weight": "0.000103497996",
+      "market_cap": 892624960,
+      "float_factor": 0.8586
+    },
+    {
+      "ticker": "CFFN",
+      "name": "Capitol Federal Financial",
+      "weight": "0.000102959974",
+      "market_cap": 905279232,
+      "float_factor": 0.8422
+    },
+    {
+      "ticker": "THFF",
+      "name": "First Financial",
+      "weight": "0.000102122276",
+      "market_cap": 796281344,
+      "float_factor": 0.9497
+    },
+    {
+      "ticker": "GCMG",
+      "name": "GCM Grosvenor",
+      "weight": "0.000100323681",
+      "market_cap": 764451648,
+      "float_factor": 0.9718
+    },
+    {
+      "ticker": "FDUS",
+      "name": "Fidus Investment Corporation",
+      "weight": "0.000099573548",
+      "market_cap": 737347008,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "TFSL",
+      "name": "TFS Financial",
+      "weight": "0.000099155098",
+      "market_cap": 4079579392,
+      "float_factor": 0.18
+    },
+    {
+      "ticker": "CGBD",
+      "name": "Carlyle Secured Lending",
+      "weight": "0.000097905342",
+      "market_cap": 724993856,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "ORRF",
+      "name": "Orrstown Financial Services",
+      "weight": "0.000096400050",
+      "market_cap": 748071360,
+      "float_factor": 0.9543
     },
     {
       "ticker": "EIG",
-      "weight": "0.000050710595"
+      "name": "Employers Holdings",
+      "weight": "0.000095699070",
+      "market_cap": 725524672,
+      "float_factor": 0.9768
+    },
+    {
+      "ticker": "RBCAA",
+      "name": "Republic Bank",
+      "weight": "0.000095367657",
+      "market_cap": 1557192064,
+      "float_factor": 0.4535
+    },
+    {
+      "ticker": "MCBS",
+      "name": "MetroCity Bankshares",
+      "weight": "0.000094445124",
+      "market_cap": 913803968,
+      "float_factor": 0.7653
+    },
+    {
+      "ticker": "IBCP",
+      "name": "Independent Bank Corporation",
+      "weight": "0.000093919174",
+      "market_cap": 714239104,
+      "float_factor": 0.9737
+    },
+    {
+      "ticker": "FSBC",
+      "name": "Five Star Bancorp",
+      "weight": "0.000092833465",
+      "market_cap": 943205312,
+      "float_factor": 0.7288
+    },
+    {
+      "ticker": "SECZ",
+      "name": "Securitize Corp.",
+      "weight": "0.000092610114",
+      "market_cap": 798056576,
+      "float_factor": 0.8593
+    },
+    {
+      "ticker": "HRTG",
+      "name": "Heritage Insurance",
+      "weight": "0.000091707646",
+      "market_cap": 891639424,
+      "float_factor": 0.7616
+    },
+    {
+      "ticker": "ALRS",
+      "name": "Alerus Financial",
+      "weight": "0.000090882587",
+      "market_cap": 729006912,
+      "float_factor": 0.9232
+    },
+    {
+      "ticker": "MPB",
+      "name": "Mid Penn Bancorp",
+      "weight": "0.000090673944",
+      "market_cap": 776003776,
+      "float_factor": 0.8653
+    },
+    {
+      "ticker": "PMT",
+      "name": "PennyMac Mortgage Investment Trust",
+      "weight": "0.000090204676",
+      "market_cap": 667970048,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "PSEC",
+      "name": "Prospect Capital",
+      "weight": "0.000089880694",
+      "market_cap": 665570944,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "VRTS",
+      "name": "Virtus Investment Partners",
+      "weight": "0.000087792419",
+      "market_cap": 694306688,
+      "float_factor": 0.9363
+    },
+    {
+      "ticker": "BCSF",
+      "name": "Bain Capital Specialty Finance",
+      "weight": "0.000087512770",
+      "market_cap": 648036352,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "MCHB",
+      "name": "Mechanics Bancorp",
+      "weight": "0.000086336951",
+      "market_cap": 2874742272,
+      "float_factor": 0.2224
+    },
+    {
+      "ticker": "PGC",
+      "name": "Peapack-Gladstone Financial",
+      "weight": "0.000085824874",
+      "market_cap": 688533440,
+      "float_factor": 0.923
+    },
+    {
+      "ticker": "CCBG",
+      "name": "Capital City Bank Group",
+      "weight": "0.000084864940",
+      "market_cap": 785438208,
+      "float_factor": 0.8001
+    },
+    {
+      "ticker": "FG",
+      "name": "F&G Annuities & Life, Inc.",
+      "weight": "0.000084669230",
+      "market_cap": 2554721792,
+      "float_factor": 0.2454
+    },
+    {
+      "ticker": "WASH",
+      "name": "Washington Trust Bancorp",
+      "weight": "0.000084567973",
+      "market_cap": 640199104,
+      "float_factor": 0.9782
+    },
+    {
+      "ticker": "FISI",
+      "name": "Financial Institutions",
+      "weight": "0.000083754779",
+      "market_cap": 706025728,
+      "float_factor": 0.8784
+    },
+    {
+      "ticker": "PFLT",
+      "name": "PennantPark Floating Rate Capital Ltd.",
+      "weight": "0.000083607776",
+      "market_cap": 619119680,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "SMBK",
+      "name": "SmartFinancial (SmartBank)",
+      "weight": "0.000083019411",
+      "market_cap": 691202944,
+      "float_factor": 0.8894
+    },
+    {
+      "ticker": "SHBI",
+      "name": "Shore Bancshares",
+      "weight": "0.000080945984",
+      "market_cap": 659314240,
+      "float_factor": 0.9091
+    },
+    {
+      "ticker": "RPC",
+      "name": "Ridgepost Capital",
+      "weight": "0.000080816316",
+      "market_cap": 1170164224,
+      "float_factor": 0.5114
+    },
+    {
+      "ticker": "NMFC",
+      "name": "New Mountain Finance Corporation",
+      "weight": "0.000080229791",
+      "market_cap": 594105536,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "ACNB",
+      "name": "ACNB Corporation",
+      "weight": "0.000079640847",
+      "market_cap": 614637184,
+      "float_factor": 0.9595
+    },
+    {
+      "ticker": "BHB",
+      "name": "Bar Harbor Bankshares",
+      "weight": "0.000078203926",
+      "market_cap": 599219712,
+      "float_factor": 0.9664
+    },
+    {
+      "ticker": "PFIS",
+      "name": "Peoples Financial Services",
+      "weight": "0.000077391052",
+      "market_cap": 623060224,
+      "float_factor": 0.9198
+    },
+    {
+      "ticker": "SLRC",
+      "name": "SLR Investment",
+      "weight": "0.000077262008",
+      "market_cap": 572128960,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "CARE",
+      "name": "Carter Bankshares",
+      "weight": "0.000076386618",
+      "market_cap": 580889216,
+      "float_factor": 0.9738
+    },
+    {
+      "ticker": "CIM",
+      "name": "Chimera Investment Corporation",
+      "weight": "0.000075784617",
+      "market_cap": 577616256,
+      "float_factor": 0.9716
+    },
+    {
+      "ticker": "SPFI",
+      "name": "South Plains Financial",
+      "weight": "0.000075681420",
+      "market_cap": 703202944,
+      "float_factor": 0.797
+    },
+    {
+      "ticker": "SMBC",
+      "name": "Southern Missouri Bancorp",
+      "weight": "0.000075472699",
+      "market_cap": 662650048,
+      "float_factor": 0.8434
+    },
+    {
+      "ticker": "HTB",
+      "name": "HomeTrust Bancshares",
+      "weight": "0.000075300065",
+      "market_cap": 635977856,
+      "float_factor": 0.8768
+    },
+    {
+      "ticker": "AROW",
+      "name": "Arrow Financial",
+      "weight": "0.000074939437",
+      "market_cap": 634271232,
+      "float_factor": 0.8749
+    },
+    {
+      "ticker": "CWBC",
+      "name": "Community West Bancshares",
+      "weight": "0.000073978680",
+      "market_cap": 600839872,
+      "float_factor": 0.9118
+    },
+    {
+      "ticker": "OXLC",
+      "name": "Oxford Lane Capital",
+      "weight": "0.000073604940",
+      "market_cap": 545048192,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "GSBC",
+      "name": "Great Southern Bancorp",
+      "weight": "0.000073542239",
+      "market_cap": 757713600,
+      "float_factor": 0.7187
+    },
+    {
+      "ticker": "TREE",
+      "name": "LendingTree",
+      "weight": "0.000073036448",
+      "market_cap": 564154944,
+      "float_factor": 0.9587
+    },
+    {
+      "ticker": "GAIN",
+      "name": "Gladstone Investment",
+      "weight": "0.000071630668",
+      "market_cap": 530428608,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "FBIZ",
+      "name": "First Business Financial Services",
+      "weight": "0.000071362431",
+      "market_cap": 564937280,
+      "float_factor": 0.9354
+    },
+    {
+      "ticker": "MSBI",
+      "name": "Midland States Bancorp",
+      "weight": "0.000070510229",
+      "market_cap": 555630720,
+      "float_factor": 0.9397
+    },
+    {
+      "ticker": "HBT",
+      "name": "HBT Financial",
+      "weight": "0.000069819667",
+      "market_cap": 1187155456,
+      "float_factor": 0.4355
+    },
+    {
+      "ticker": "TCBX",
+      "name": "Third Coast Bancshares",
+      "weight": "0.000069512894",
+      "market_cap": 566376512,
+      "float_factor": 0.9088
+    },
+    {
+      "ticker": "CIVB",
+      "name": "Civista Bancshares",
+      "weight": "0.000068039405",
+      "market_cap": 515521952,
+      "float_factor": 0.9773
+    },
+    {
+      "ticker": "BCAL",
+      "name": "California BanCorp",
+      "weight": "0.000067178806",
+      "market_cap": 641373760,
+      "float_factor": 0.7756
+    },
+    {
+      "ticker": "ASBH",
+      "name": "American Savings Bank",
+      "weight": "0.000067164522",
+      "market_cap": 1227161856,
+      "float_factor": 0.4053
+    },
+    {
+      "ticker": "OPY",
+      "name": "Oppenheimer Holdings",
+      "weight": "0.000066909307",
+      "market_cap": 873284544,
+      "float_factor": 0.5674
+    },
+    {
+      "ticker": "WCCB",
+      "name": "West Coast Community Bancorp",
+      "weight": "0.000066536065",
+      "market_cap": 594857792,
+      "float_factor": 0.8283
+    },
+    {
+      "ticker": "RRBI",
+      "name": "Red River Bancshares",
+      "weight": "0.000065844260",
+      "market_cap": 614560448,
+      "float_factor": 0.7934
+    },
+    {
+      "ticker": "ASA",
+      "name": "ASA Gold and Precious Metals",
+      "weight": "0.000065775989",
+      "market_cap": 827960128,
+      "float_factor": 0.5883
+    },
+    {
+      "ticker": "KRNY",
+      "name": "Kearny Financial",
+      "weight": "0.000064379052",
+      "market_cap": 501361920,
+      "float_factor": 0.9509
+    },
+    {
+      "ticker": "CCB",
+      "name": "Coastal Financial Corporation",
+      "weight": "0.000062826709",
+      "market_cap": 539021504,
+      "float_factor": 0.8631
+    },
+    {
+      "ticker": "RHLD",
+      "name": "Resolute Holdings Management",
+      "weight": "0.000062634491",
+      "market_cap": 1326046976,
+      "float_factor": 0.3498
+    },
+    {
+      "ticker": "GDOT",
+      "name": "Green Dot",
+      "weight": "0.000061815854",
+      "market_cap": 587820736,
+      "float_factor": 0.7787
+    },
+    {
+      "ticker": "NRIM",
+      "name": "Northrim BanCorp",
+      "weight": "0.000061340569",
+      "market_cap": 463136032,
+      "float_factor": 0.9808
+    },
+    {
+      "ticker": "ROOT",
+      "name": "Root Insurance",
+      "weight": "0.000061158687",
+      "market_cap": 571988224,
+      "float_factor": 0.7918
+    },
+    {
+      "ticker": "CBAN",
+      "name": "Colony Bankcorp",
+      "weight": "0.000060415341",
+      "market_cap": 470865312,
+      "float_factor": 0.9501
+    },
+    {
+      "ticker": "COFS",
+      "name": "ChoiceOne Financial Services",
+      "weight": "0.000059654856",
+      "market_cap": 482193568,
+      "float_factor": 0.9161
+    },
+    {
+      "ticker": "ATLC",
+      "name": "Atlanticus",
+      "weight": "0.000059511477",
+      "market_cap": 1190526720,
+      "float_factor": 0.3702
+    },
+    {
+      "ticker": "CZNC",
+      "name": "Citizens &amp; Northern Corp",
+      "weight": "0.000058043876",
+      "market_cap": 452892608,
+      "float_factor": 0.9491
+    },
+    {
+      "ticker": "BSRR",
+      "name": "Sierra Bancorp",
+      "weight": "0.000057702025",
+      "market_cap": 484165280,
+      "float_factor": 0.8825
+    },
+    {
+      "ticker": "BWB",
+      "name": "Bridgewater Bancshares",
+      "weight": "0.000057590277",
+      "market_cap": 526667904,
+      "float_factor": 0.8097
+    },
+    {
+      "ticker": "FMAO",
+      "name": "Farmers &amp; Merchants Bancorp",
+      "weight": "0.000057455509",
+      "market_cap": 444476928,
+      "float_factor": 0.9572
+    },
+    {
+      "ticker": "FBRT",
+      "name": "Franklin BSP Realty Trust",
+      "weight": "0.000057368132",
+      "market_cap": 457064288,
+      "float_factor": 0.9294
+    },
+    {
+      "ticker": "JCAP",
+      "name": "Jefferson Capital",
+      "weight": "0.000057171051",
+      "market_cap": 1074488064,
+      "float_factor": 0.394
+    },
+    {
+      "ticker": "TRTX",
+      "name": "TPG Real Estate Finance Trust",
+      "weight": "0.000056972228",
+      "market_cap": 483017664,
+      "float_factor": 0.8734
+    },
+    {
+      "ticker": "HIFS",
+      "name": "Hingham Institution for Savings",
+      "weight": "0.000056729970",
+      "market_cap": 578044608,
+      "float_factor": 0.7267
+    },
+    {
+      "ticker": "OBT",
+      "name": "Orange County Bancorp",
+      "weight": "0.000054098397",
+      "market_cap": 472206688,
+      "float_factor": 0.8484
+    },
+    {
+      "ticker": "WTBA",
+      "name": "West Bancorporation",
+      "weight": "0.000053405372",
+      "market_cap": 441944288,
+      "float_factor": 0.8948
+    },
+    {
+      "ticker": "GLAD",
+      "name": "Gladstone Capital Corporation",
+      "weight": "0.000053301591",
+      "market_cap": 394700896,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "UNTY",
+      "name": "Unity Bancorp",
+      "weight": "0.000053090123",
+      "market_cap": 537789632,
+      "float_factor": 0.731
+    },
+    {
+      "ticker": "CBNK",
+      "name": "Capital Bancorp",
+      "weight": "0.000053025590",
+      "market_cap": 598307264,
+      "float_factor": 0.6563
+    },
+    {
+      "ticker": "RCBC",
+      "name": "River City Bank",
+      "weight": "0.000052663334",
+      "market_cap": 772721984,
+      "float_factor": 0.5047
+    },
+    {
+      "ticker": "SFST",
+      "name": "Southern First Bancshares",
+      "weight": "0.000052502137",
+      "market_cap": 496191456,
+      "float_factor": 0.7835
+    },
+    {
+      "ticker": "PDLB",
+      "name": "Ponce Financial Group",
+      "weight": "0.000052107525",
+      "market_cap": 488849568,
+      "float_factor": 0.7893
+    },
+    {
+      "ticker": "BWFG",
+      "name": "Bankwell Financial Group",
+      "weight": "0.000050961898",
+      "market_cap": 504107648,
+      "float_factor": 0.7486
+    },
+    {
+      "ticker": "HBCP",
+      "name": "Home Bancorp",
+      "weight": "0.000050185644",
+      "market_cap": 432441408,
+      "float_factor": 0.8594
+    },
+    {
+      "ticker": "GBC",
+      "name": "Georgia Banking Company",
+      "weight": "0.000050112705",
+      "market_cap": 371820768,
+      "float_factor": 0.998
+    },
+    {
+      "ticker": "FRBT",
+      "name": "Forbright, Inc.",
+      "weight": "0.000050101754",
+      "market_cap": 908682368,
+      "float_factor": 0.4083
+    },
+    {
+      "ticker": "TIPT",
+      "name": "Tiptree",
+      "weight": "0.000049682633",
+      "market_cap": 613037760,
+      "float_factor": 0.6001
+    },
+    {
+      "ticker": "BMRC",
+      "name": "Bank of Marin Bancorp",
+      "weight": "0.000048891651",
+      "market_cap": 385397536,
+      "float_factor": 0.9394
+    },
+    {
+      "ticker": "BRSP",
+      "name": "BrightSpire Capital",
+      "weight": "0.000048716866",
+      "market_cap": 410186464,
+      "float_factor": 0.8795
+    },
+    {
+      "ticker": "CD",
+      "name": "Chaince Digital Holdings",
+      "weight": "0.000048445988",
+      "market_cap": 431214912,
+      "float_factor": 0.8319
+    },
+    {
+      "ticker": "PLBC",
+      "name": "Plumas Bancorp",
+      "weight": "0.000048434887",
+      "market_cap": 385426720,
+      "float_factor": 0.9306
+    },
+    {
+      "ticker": "AII",
+      "name": "American Integrity Insurance Group",
+      "weight": "0.000048263965",
+      "market_cap": 564340800,
+      "float_factor": 0.6333
+    },
+    {
+      "ticker": "PRAA",
+      "name": "PRA Group",
+      "weight": "0.000047945759",
+      "market_cap": 407507232,
+      "float_factor": 0.8713
+    },
+    {
+      "ticker": "FNLC",
+      "name": "First Bancorp",
+      "weight": "0.000047912977",
+      "market_cap": 373361472,
+      "float_factor": 0.9503
+    },
+    {
+      "ticker": "RBB",
+      "name": "RBB Bancorp",
+      "weight": "0.000046925758",
+      "market_cap": 372193760,
+      "float_factor": 0.9336
+    },
+    {
+      "ticker": "ITIC",
+      "name": "Investors Title Company",
+      "weight": "0.000046692888",
+      "market_cap": 431534976,
+      "float_factor": 0.8012
+    },
+    {
+      "ticker": "CZFS",
+      "name": "Citizens Financial Services",
+      "weight": "0.000046062752",
+      "market_cap": 365082880,
+      "float_factor": 0.9343
+    },
+    {
+      "ticker": "AVBC",
+      "name": "Avidia Bancorp",
+      "weight": "0.000045314611",
+      "market_cap": 362768192,
+      "float_factor": 0.925
+    },
+    {
+      "ticker": "ECC",
+      "name": "Eagle Point Credit Company",
+      "weight": "0.000045211902",
+      "market_cap": 334796352,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "OPRT",
+      "name": "Oportun Financial",
+      "weight": "0.000045186113",
+      "market_cap": 484759712,
+      "float_factor": 0.6902
     },
     {
       "ticker": "NAVI",
-      "weight": "0.000030135839"
+      "name": "Navient",
+      "weight": "0.000044644591",
+      "market_cap": 495806656,
+      "float_factor": 0.6668
+    },
+    {
+      "ticker": "NECB",
+      "name": "Northeast Community Bancorp",
+      "weight": "0.000042470194",
+      "market_cap": 366568128,
+      "float_factor": 0.8579
+    },
+    {
+      "ticker": "PBAM",
+      "name": "Private Bancorp of America",
+      "weight": "0.000042231966",
+      "market_cap": 433997312,
+      "float_factor": 0.7206
+    },
+    {
+      "ticker": "ISTR",
+      "name": "Investar Holding",
+      "weight": "0.000041617017",
+      "market_cap": 338900800,
+      "float_factor": 0.9093
+    },
+    {
+      "ticker": "FRST",
+      "name": "Primis Financial",
+      "weight": "0.000041444095",
+      "market_cap": 320652000,
+      "float_factor": 0.9571
+    },
+    {
+      "ticker": "TRON",
+      "name": "Tron Inc.",
+      "weight": "0.000040745096",
+      "market_cap": 778068608,
+      "float_factor": 0.3878
+    },
+    {
+      "ticker": "CFFI",
+      "name": "C&amp;F Financial Corporation",
+      "weight": "0.000040712863",
+      "market_cap": 322215296,
+      "float_factor": 0.9357
+    },
+    {
+      "ticker": "DGICA",
+      "name": "Donegal Group",
+      "weight": "0.000040635434",
+      "market_cap": 639874496,
+      "float_factor": 0.4703,
+      "listings": [
+        "DGICB"
+      ]
+    },
+    {
+      "ticker": "TSBK",
+      "name": "Timberland Bancorp",
+      "weight": "0.000040210604",
+      "market_cap": 323060384,
+      "float_factor": 0.9217
+    },
+    {
+      "ticker": "ABX",
+      "name": "Abacus Global Management",
+      "weight": "0.000040045477",
+      "market_cap": 620594560,
+      "float_factor": 0.4778
+    },
+    {
+      "ticker": "UWMC",
+      "name": "UWM Holdings",
+      "weight": "0.000039989239",
+      "market_cap": 2030983168,
+      "float_factor": 0.1458
+    },
+    {
+      "ticker": "FCBM",
+      "name": "First Carolina Financial Services",
+      "weight": "0.000038887638",
+      "market_cap": 386198272,
+      "float_factor": 0.7456
+    },
+    {
+      "ticker": "CBK",
+      "name": "Commercial Bancgroup",
+      "weight": "0.000038812785",
+      "market_cap": 414596288,
+      "float_factor": 0.6932
+    },
+    {
+      "ticker": "PKBK",
+      "name": "Parke Bancorp",
+      "weight": "0.000038458134",
+      "market_cap": 336270784,
+      "float_factor": 0.8469
+    },
+    {
+      "ticker": "RWT",
+      "name": "Redwood Trust",
+      "weight": "0.000038259438",
+      "market_cap": 321456832,
+      "float_factor": 0.8813
+    },
+    {
+      "ticker": "USCB",
+      "name": "USCB Financial Holdings",
+      "weight": "0.000038099072",
+      "market_cap": 320102464,
+      "float_factor": 0.8814
+    },
+    {
+      "ticker": "AMSF",
+      "name": "AMERISAFE",
+      "weight": "0.000038051743",
+      "market_cap": 303941536,
+      "float_factor": 0.9271
+    },
+    {
+      "ticker": "BCML",
+      "name": "BayCom (United Business Bank)",
+      "weight": "0.000037548949",
+      "market_cap": 300303232,
+      "float_factor": 0.9259
+    },
+    {
+      "ticker": "WRLD",
+      "name": "World Acceptance Corporation",
+      "weight": "0.000037386241",
+      "market_cap": 549691392,
+      "float_factor": 0.5036
+    },
+    {
+      "ticker": "BSVN",
+      "name": "Bank7",
+      "weight": "0.000036993625",
+      "market_cap": 560398528,
+      "float_factor": 0.4888
+    },
+    {
+      "ticker": "PSBD",
+      "name": "Palmer Square Capital BDC",
+      "weight": "0.000036461915",
+      "market_cap": 270002272,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "FRAF",
+      "name": "Franklin Financial Services Corporation",
+      "weight": "0.000036368723",
+      "market_cap": 289979008,
+      "float_factor": 0.9287
+    },
+    {
+      "ticker": "PCB",
+      "name": "PCB Bancorp",
+      "weight": "0.000036036574",
+      "market_cap": 364778656,
+      "float_factor": 0.7315
+    },
+    {
+      "ticker": "TWFG",
+      "name": "TWFG, Inc.",
+      "weight": "0.000035823201",
+      "market_cap": 304882944,
+      "float_factor": 0.8701
+    },
+    {
+      "ticker": "FCCO",
+      "name": "First Community Corporation",
+      "weight": "0.000034896901",
+      "market_cap": 279658944,
+      "float_factor": 0.924
+    },
+    {
+      "ticker": "LCNB",
+      "name": "LCNB Corp.",
+      "weight": "0.000034756441",
+      "market_cap": 272981920,
+      "float_factor": 0.9428
+    },
+    {
+      "ticker": "CMTV",
+      "name": "Community Bancorp",
+      "weight": "0.000034595233",
+      "market_cap": 289373440,
+      "float_factor": 0.8853
+    },
+    {
+      "ticker": "RWAY",
+      "name": "Runway Growth Finance",
+      "weight": "0.000034427364",
+      "market_cap": 254936320,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "FSBW",
+      "name": "FS Bancorp",
+      "weight": "0.000034409370",
+      "market_cap": 306681056,
+      "float_factor": 0.8308
+    },
+    {
+      "ticker": "JMSB",
+      "name": "John Marshall Bancorp",
+      "weight": "0.000034322781",
+      "market_cap": 292681504,
+      "float_factor": 0.8684
+    },
+    {
+      "ticker": "ATLO",
+      "name": "Ames National Corp.",
+      "weight": "0.000034296986",
+      "market_cap": 257922256,
+      "float_factor": 0.9847
+    },
+    {
+      "ticker": "CION",
+      "name": "CION Investment Corporation",
+      "weight": "0.000034285519",
+      "market_cap": 253885952,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "WSBF",
+      "name": "Waterstone Financial",
+      "weight": "0.000034086275",
+      "market_cap": 303089856,
+      "float_factor": 0.8328
+    },
+    {
+      "ticker": "ISBA",
+      "name": "Isabella Bank Corporation",
+      "weight": "0.000033363801",
+      "market_cap": 299697120,
+      "float_factor": 0.8244
+    },
+    {
+      "ticker": "FUNC",
+      "name": "First United Corporation",
+      "weight": "0.000033188060",
+      "market_cap": 267315536,
+      "float_factor": 0.9194
+    },
+    {
+      "ticker": "MVBF",
+      "name": "MVB Financial",
+      "weight": "0.000032150588",
+      "market_cap": 261396752,
+      "float_factor": 0.9108
+    },
+    {
+      "ticker": "CHMG",
+      "name": "Chemung Financial Corporation",
+      "weight": "0.000031976883",
+      "market_cap": 345024608,
+      "float_factor": 0.6863
+    },
+    {
+      "ticker": "HWBK",
+      "name": "Hawthorn Bancshares",
+      "weight": "0.000031829484",
+      "market_cap": 286247296,
+      "float_factor": 0.8234
+    },
+    {
+      "ticker": "KINS",
+      "name": "Kingstone Companies",
+      "weight": "0.000031396553",
+      "market_cap": 290936288,
+      "float_factor": 0.7991
+    },
+    {
+      "ticker": "NEWT",
+      "name": "NewtekOne",
+      "weight": "0.000031305395",
+      "market_cap": 267419552,
+      "float_factor": 0.8669
+    },
+    {
+      "ticker": "GCBC",
+      "name": "Greene County Bancorp",
+      "weight": "0.000031277765",
+      "market_cap": 552987712,
+      "float_factor": 0.4188
+    },
+    {
+      "ticker": "FVCB",
+      "name": "FVCBankcorp",
+      "weight": "0.000030925650",
+      "market_cap": 271234432,
+      "float_factor": 0.8443
+    },
+    {
+      "ticker": "ASIC",
+      "name": "Ategrity Specialty Insurance Company",
+      "weight": "0.000030308865",
+      "market_cap": 1217789568,
+      "float_factor": 0.1843
+    },
+    {
+      "ticker": "MYFW",
+      "name": "First Western Financial",
+      "weight": "0.000030163752",
+      "market_cap": 273717056,
+      "float_factor": 0.816
+    },
+    {
+      "ticker": "VABK",
+      "name": "Virginia National Bankshares",
+      "weight": "0.000030083652",
+      "market_cap": 278927360,
+      "float_factor": 0.7987
+    },
+    {
+      "ticker": "PMTS",
+      "name": "CPI Card Group",
+      "weight": "0.000029948218",
+      "market_cap": 314886144,
+      "float_factor": 0.7043
+    },
+    {
+      "ticker": "COSO",
+      "name": "CoastalSouth Bancshares",
+      "weight": "0.000029909658",
+      "market_cap": 301525408,
+      "float_factor": 0.7345
+    },
+    {
+      "ticker": "ACIC",
+      "name": "American Coastal Insurance Corporation",
+      "weight": "0.000029358585",
+      "market_cap": 451138848,
+      "float_factor": 0.4819
+    },
+    {
+      "ticker": "WNEB",
+      "name": "Western New England Bancorp",
+      "weight": "0.000028583077",
+      "market_cap": 245704512,
+      "float_factor": 0.8614
+    },
+    {
+      "ticker": "NKSH",
+      "name": "National Bankshares",
+      "weight": "0.000028288453",
+      "market_cap": 216792192,
+      "float_factor": 0.9663
+    },
+    {
+      "ticker": "BTGO",
+      "name": "BitGo",
+      "weight": "0.000028070861",
+      "market_cap": 381727872,
+      "float_factor": 0.5445
+    },
+    {
+      "ticker": "REFI",
+      "name": "Chicago Atlantic Real Estate Finance",
+      "weight": "0.000027739555",
+      "market_cap": 232133696,
+      "float_factor": 0.8849
+    },
+    {
+      "ticker": "AVBH",
+      "name": "Avidbank Holdings",
+      "weight": "0.000027363516",
+      "market_cap": 347817728,
+      "float_factor": 0.5826
+    },
+    {
+      "ticker": "BCBP",
+      "name": "BCB Bancorp",
+      "weight": "0.000027333324",
+      "market_cap": 251549920,
+      "float_factor": 0.8046
+    },
+    {
+      "ticker": "HRZN",
+      "name": "Horizon Technology Finance",
+      "weight": "0.000027179505",
+      "market_cap": 201265568,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "BPRN",
+      "name": "Princeton Bancorp",
+      "weight": "0.000027048432",
+      "market_cap": 272017888,
+      "float_factor": 0.7363
+    },
+    {
+      "ticker": "ACRE",
+      "name": "Ares Commercial Real Estate",
+      "weight": "0.000026930525",
+      "market_cap": 203649952,
+      "float_factor": 0.9792
+    },
+    {
+      "ticker": "SWRD",
+      "name": "Stewards Inc.",
+      "weight": "0.000026852966",
+      "market_cap": 624804864,
+      "float_factor": 0.3183
+    },
+    {
+      "ticker": "GIX",
+      "name": "GigCapital9",
+      "weight": "0.000026309370",
+      "market_cap": 372046560,
+      "float_factor": 0.5236
+    },
+    {
+      "ticker": "QNBC",
+      "name": "QNB Corp.",
+      "weight": "0.000026295649",
+      "market_cap": 261166544,
+      "float_factor": 0.7456
+    },
+    {
+      "ticker": "RM",
+      "name": "Regional Management Corp.",
+      "weight": "0.000026209677",
+      "market_cap": 272896448,
+      "float_factor": 0.7112
+    },
+    {
+      "ticker": "LIEN",
+      "name": "Chicago Atlantic BDC",
+      "weight": "0.000026194966",
+      "market_cap": 193975008,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "KREF",
+      "name": "KKR Real Estate Finance Trust",
+      "weight": "0.000025822622",
+      "market_cap": 271631584,
+      "float_factor": 0.704
+    },
+    {
+      "ticker": "NPB",
+      "name": "Northpointe Bancshares",
+      "weight": "0.000025246559",
+      "market_cap": 465471552,
+      "float_factor": 0.4016
+    },
+    {
+      "ticker": "RMBI",
+      "name": "Richmond Mutual Bancorporation",
+      "weight": "0.000025208012",
+      "market_cap": 235432608,
+      "float_factor": 0.7929
+    },
+    {
+      "ticker": "PNNT",
+      "name": "PennantPark Investment",
+      "weight": "0.000024689785",
+      "market_cap": 182829072,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "WHF",
+      "name": "WhiteHorse Finance",
+      "weight": "0.000024536091",
+      "market_cap": 181690960,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "CFBK",
+      "name": "CF Bankshares",
+      "weight": "0.000023824471",
+      "market_cap": 208449648,
+      "float_factor": 0.8464
+    },
+    {
+      "ticker": "ECBK",
+      "name": "ECB Bancorp",
+      "weight": "0.000023489666",
+      "market_cap": 190807616,
+      "float_factor": 0.9116
+    },
+    {
+      "ticker": "OSG",
+      "name": "Octave Specialty Group",
+      "weight": "0.000023234433",
+      "market_cap": 182948528,
+      "float_factor": 0.9404
+    },
+    {
+      "ticker": "CBNA",
+      "name": "Chain Bridge Bancorp",
+      "weight": "0.000023087921",
+      "market_cap": 334521440,
+      "float_factor": 0.5111
+    },
+    {
+      "ticker": "EFSI",
+      "name": "Eagle Financial Services",
+      "weight": "0.000022844137",
+      "market_cap": 223784256,
+      "float_factor": 0.7559
+    },
+    {
+      "ticker": "PEBK",
+      "name": "Peoples Bancorp of North Carolina",
+      "weight": "0.000022408754",
+      "market_cap": 193891216,
+      "float_factor": 0.8558
+    },
+    {
+      "ticker": "SCM",
+      "name": "Stellus Capital Investment Corporation",
+      "weight": "0.000022185639",
+      "market_cap": 164285744,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "OPBK",
+      "name": "OP Bancorp (Open Bank)",
+      "weight": "0.000022180503",
+      "market_cap": 201590304,
+      "float_factor": 0.8148
+    },
+    {
+      "ticker": "MBI",
+      "name": "MBIA",
+      "weight": "0.000022106637",
+      "market_cap": 199481792,
+      "float_factor": 0.8206
+    },
+    {
+      "ticker": "RBKB",
+      "name": "Rhinebeck Bancorp",
+      "weight": "0.000022082156",
+      "market_cap": 194042336,
+      "float_factor": 0.8427
+    },
+    {
+      "ticker": "FWDI",
+      "name": "Forward Industries",
+      "weight": "0.000021898054",
+      "market_cap": 215814400,
+      "float_factor": 0.7514
+    },
+    {
+      "ticker": "ONIT",
+      "name": "Onity Group",
+      "weight": "0.000021584881",
+      "market_cap": 212433520,
+      "float_factor": 0.7524
+    },
+    {
+      "ticker": "LARK",
+      "name": "Landmark Bancorp",
+      "weight": "0.000021421625",
+      "market_cap": 193039392,
+      "float_factor": 0.8217
+    },
+    {
+      "ticker": "CMTG",
+      "name": "Claros Mortgage Trust",
+      "weight": "0.000021404161",
+      "market_cap": 173535744,
+      "float_factor": 0.9133
+    },
+    {
+      "ticker": "INBK",
+      "name": "First Internet Bancorp",
+      "weight": "0.000020922435",
+      "market_cap": 178426912,
+      "float_factor": 0.8683
+    },
+    {
+      "ticker": "CIA",
+      "name": "Citizens Inc",
+      "weight": "0.000020804758",
+      "market_cap": 172903264,
+      "float_factor": 0.891
+    },
+    {
+      "ticker": "XZO",
+      "name": "Exzeo Group",
+      "weight": "0.000020679924",
+      "market_cap": 1247949184,
+      "float_factor": 0.1227
+    },
+    {
+      "ticker": "SEVN",
+      "name": "Seven Hills Realty Trust",
+      "weight": "0.000020596407",
+      "market_cap": 158867328,
+      "float_factor": 0.96
+    },
+    {
+      "ticker": "SAR",
+      "name": "Saratoga Investment",
+      "weight": "0.000019919566",
+      "market_cap": 147505360,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "NXDT",
+      "name": "NexPoint Diversified Real Estate Trust",
+      "weight": "0.000019738933",
+      "market_cap": 181459904,
+      "float_factor": 0.8055
+    },
+    {
+      "ticker": "MFIN",
+      "name": "Medallion Financial Corp.",
+      "weight": "0.000019568083",
+      "market_cap": 197842896,
+      "float_factor": 0.7324
+    },
+    {
+      "ticker": "SBFG",
+      "name": "SB Financial Group",
+      "weight": "0.000018993634",
+      "market_cap": 160400512,
+      "float_factor": 0.8769
+    },
+    {
+      "ticker": "OVBC",
+      "name": "Ohio Valley Banc Corp",
+      "weight": "0.000018812761",
+      "market_cap": 196213248,
+      "float_factor": 0.71
+    },
+    {
+      "ticker": "SNFCA",
+      "name": "Security National Financial Corporation",
+      "weight": "0.000018014746",
+      "market_cap": 257004768,
+      "float_factor": 0.5191
+    },
+    {
+      "ticker": "BVFL",
+      "name": "BV Financial",
+      "weight": "0.000017924005",
+      "market_cap": 168454672,
+      "float_factor": 0.7879
+    },
+    {
+      "ticker": "PBFS",
+      "name": "Pioneer Bancorp",
+      "weight": "0.000017902531",
+      "market_cap": 431670112,
+      "float_factor": 0.3071
+    },
+    {
+      "ticker": "XRPN",
+      "name": "Evernorth Holdings",
+      "weight": "0.000017710230",
+      "market_cap": 381968640,
+      "float_factor": 0.3433
+    },
+    {
+      "ticker": "ABR",
+      "name": "Arbor Realty Trust",
+      "weight": "0.000017552640",
+      "market_cap": 148196560,
+      "float_factor": 0.8771
+    },
+    {
+      "ticker": "FINW",
+      "name": "FinWise Bancorp",
+      "weight": "0.000017493605",
+      "market_cap": 197808768,
+      "float_factor": 0.6549
+    },
+    {
+      "ticker": "MRBK",
+      "name": "Meridian Corporation",
+      "weight": "0.000017387859",
+      "market_cap": 171480624,
+      "float_factor": 0.7509
+    },
+    {
+      "ticker": "GBFH",
+      "name": "GBank Financial Holdings",
+      "weight": "0.000017338572",
+      "market_cap": 211141408,
+      "float_factor": 0.6081
+    },
+    {
+      "ticker": "MITT",
+      "name": "TPG Mortgage Investment Trust",
+      "weight": "0.000017006432",
+      "market_cap": 130394248,
+      "float_factor": 0.9658
+    },
+    {
+      "ticker": "NREF",
+      "name": "NexPoint Real Estate Finance",
+      "weight": "0.000016148911",
+      "market_cap": 243701184,
+      "float_factor": 0.4907
+    },
+    {
+      "ticker": "MGYR",
+      "name": "Magyar Bancorp",
+      "weight": "0.000016056899",
+      "market_cap": 137176896,
+      "float_factor": 0.8668
+    },
+    {
+      "ticker": "AOMR",
+      "name": "Angel Oak Mortgage REIT",
+      "weight": "0.000015502602",
+      "market_cap": 117915208,
+      "float_factor": 0.9736
+    },
+    {
+      "ticker": "NSLR",
+      "name": "Neostellar Capital Corp.",
+      "weight": "0.000015396320",
+      "market_cap": 125747808,
+      "float_factor": 0.9067
+    },
+    {
+      "ticker": "RVSB",
+      "name": "Riverview Bancorp",
+      "weight": "0.000014113151",
+      "market_cap": 121765128,
+      "float_factor": 0.8583
+    },
+    {
+      "ticker": "GCTS",
+      "name": "GCT Semiconductor",
+      "weight": "0.000013993189",
+      "market_cap": 117108856,
+      "float_factor": 0.8848
+    },
+    {
+      "ticker": "TMS",
+      "name": "Teamshares",
+      "weight": "0.000013832306",
+      "market_cap": 249394720,
+      "float_factor": 0.4107
+    },
+    {
+      "ticker": "OFED",
+      "name": "Oconee Federal Financial",
+      "weight": "0.000013501191",
+      "market_cap": 105451632,
+      "float_factor": 0.9481
+    },
+    {
+      "ticker": "LSBK",
+      "name": "Lake Shore Bancorp",
+      "weight": "0.000012947129",
+      "market_cap": 141866128,
+      "float_factor": 0.6758
+    },
+    {
+      "ticker": "NARA",
+      "name": "Narragansett Bancorp",
+      "weight": "0.000012906199",
+      "market_cap": 217736400,
+      "float_factor": 0.4389
+    },
+    {
+      "ticker": "WHG",
+      "name": "Westwood Holdings Group",
+      "weight": "0.000012553952",
+      "market_cap": 150851648,
+      "float_factor": 0.6163
+    },
+    {
+      "ticker": "OXSQ",
+      "name": "Oxford Square Capital",
+      "weight": "0.000011954738",
+      "market_cap": 88525424,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "BETR",
+      "name": "Better Home & Finance Holding Company",
+      "weight": "0.000011847606",
+      "market_cap": 196163376,
+      "float_factor": 0.4472
+    },
+    {
+      "ticker": "MNSB",
+      "name": "MainStreet Bancshares",
+      "weight": "0.000011592186",
+      "market_cap": 118505408,
+      "float_factor": 0.7244
+    },
+    {
+      "ticker": "HNVR",
+      "name": "Hanover Bancorp",
+      "weight": "0.000011551537",
+      "market_cap": 144429312,
+      "float_factor": 0.5923
+    },
+    {
+      "ticker": "UNB",
+      "name": "Union Bankshares",
+      "weight": "0.000011267400",
+      "market_cap": 105810296,
+      "float_factor": 0.7885
+    },
+    {
+      "ticker": "NODK",
+      "name": "NI Holdings",
+      "weight": "0.000011155945",
+      "market_cap": 290830208,
+      "float_factor": 0.284
+    },
+    {
+      "ticker": "SFBC",
+      "name": "Sound Financial Bancorp",
+      "weight": "0.000010671666",
+      "market_cap": 107902608,
+      "float_factor": 0.7324
+    },
+    {
+      "ticker": "CHMI",
+      "name": "Cherry Hill Mortgage Investment",
+      "weight": "0.000010572708",
+      "market_cap": 80580080,
+      "float_factor": 0.9716
+    },
+    {
+      "ticker": "OPTX",
+      "name": "Syntec Optics",
+      "weight": "0.000009743608",
+      "market_cap": 283973152,
+      "float_factor": 0.2541
+    },
+    {
+      "ticker": "RILY",
+      "name": "BRC Group Holdings",
+      "weight": "0.000009685106",
+      "market_cap": 100901384,
+      "float_factor": 0.7108
+    },
+    {
+      "ticker": "VEL",
+      "name": "Velocity Financial",
+      "weight": "0.000009679458",
+      "market_cap": 584020736,
+      "float_factor": 0.1227
+    },
+    {
+      "ticker": "ALTI",
+      "name": "AlTi Global",
+      "weight": "0.000009662951",
+      "market_cap": 208082336,
+      "float_factor": 0.3439
+    },
+    {
+      "ticker": "PROV",
+      "name": "Provident Financial Holdings",
+      "weight": "0.000009631615",
+      "market_cap": 104807544,
+      "float_factor": 0.6805
+    },
+    {
+      "ticker": "BCIC",
+      "name": "BCP Investment Corporation",
+      "weight": "0.000009503525",
+      "market_cap": 70374072,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "GECC",
+      "name": "Great Elm Capital",
+      "weight": "0.000009223065",
+      "market_cap": 68297248,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "SSBI",
+      "name": "Summit State Bank",
+      "weight": "0.000009204592",
+      "market_cap": 77680752,
+      "float_factor": 0.8774
+    },
+    {
+      "ticker": "PBHC",
+      "name": "Pathfinder Bancorp",
+      "weight": "0.000008595500",
+      "market_cap": 111445912,
+      "float_factor": 0.5711
+    },
+    {
+      "ticker": "SAMG",
+      "name": "Silvercrest Asset Management Group",
+      "weight": "0.000008383528",
+      "market_cap": 73915840,
+      "float_factor": 0.8399
+    },
+    {
+      "ticker": "RC",
+      "name": "Ready Capital",
+      "weight": "0.000008079399",
+      "market_cap": 68580920,
+      "float_factor": 0.8724
+    },
+    {
+      "ticker": "ACR",
+      "name": "ACRES Commercial Realty",
+      "weight": "0.000008074987",
+      "market_cap": 108427064,
+      "float_factor": 0.5515
+    },
+    {
+      "ticker": "PFX",
+      "name": "PhenixFIN",
+      "weight": "0.000007806743",
+      "market_cap": 80340952,
+      "float_factor": 0.7195
+    },
+    {
+      "ticker": "DFDV",
+      "name": "DeFi Development",
+      "weight": "0.000007221335",
+      "market_cap": 78504816,
+      "float_factor": 0.6812
+    },
+    {
+      "ticker": "HSDT",
+      "name": "Solana Company",
+      "weight": "0.000007164143",
+      "market_cap": 77350488,
+      "float_factor": 0.6858
+    },
+    {
+      "ticker": "FNWB",
+      "name": "First Northwest Bancorp",
+      "weight": "0.000006851973",
+      "market_cap": 74639408,
+      "float_factor": 0.6798
+    },
+    {
+      "ticker": "SIEB",
+      "name": "Siebert Financial",
+      "weight": "0.000006030014",
+      "market_cap": 81493160,
+      "float_factor": 0.5479
+    },
+    {
+      "ticker": "HNNA",
+      "name": "Hennessy Advisors",
+      "weight": "0.000005949163",
+      "market_cap": 80299824,
+      "float_factor": 0.5486
+    },
+    {
+      "ticker": "AFCG",
+      "name": "Advanced Flower Capital",
+      "weight": "0.000005785615",
+      "market_cap": 77068256,
+      "float_factor": 0.5559
+    },
+    {
+      "ticker": "FGBI",
+      "name": "First Guaranty Bancshares",
+      "weight": "0.000005779832",
+      "market_cap": 161059440,
+      "float_factor": 0.2657
+    },
+    {
+      "ticker": "LDI",
+      "name": "loanDepot",
+      "weight": "0.000005349914",
+      "market_cap": 230209072,
+      "float_factor": 0.1721
+    },
+    {
+      "ticker": "HFBL",
+      "name": "Home Federal Bancorp (HFB Bank)",
+      "weight": "0.000005016950",
+      "market_cap": 66694776,
+      "float_factor": 0.557
+    },
+    {
+      "ticker": "VALU",
+      "name": "Value Line",
+      "weight": "0.000003875492",
+      "market_cap": 361210784,
+      "float_factor": 0.0795
+    },
+    {
+      "ticker": "MGLD",
+      "name": "the Marygold Companies",
+      "weight": "0.000002755540",
+      "market_cap": 84761848,
+      "float_factor": 0.2407
+    },
+    {
+      "ticker": "GEG",
+      "name": "Great Elm Group",
+      "weight": "0.000002677164",
+      "market_cap": 60154544,
+      "float_factor": 0.3296
+    },
+    {
+      "ticker": "FLYX",
+      "name": "flyExclusive",
+      "weight": "0.000001866754",
+      "market_cap": 79749368,
+      "float_factor": 0.1733
     }
   ]
 }

@@ -1,446 +1,1094 @@
 {
   "name": "Real Estate & REITs",
-  "as_of": "2026-06-30",
+  "source": "company market caps from companiesmarketcap.com, floats from Yahoo",
+  "weighting": "float-adjusted market cap",
+  "as_of": "2026-12-12",
+  "total_market_cap": 1688204508232,
   "components": [
     {
       "ticker": "WELL",
-      "weight": "0.098777117182"
+      "name": "Welltower",
+      "weight": "0.115715131165",
+      "market_cap": 184370839552,
+      "float_factor": 0.9986
     },
     {
       "ticker": "PLD",
-      "weight": "0.077857837679"
+      "name": "Prologis",
+      "weight": "0.074480650126",
+      "market_cap": 121806110720,
+      "float_factor": 0.9729
     },
     {
       "ticker": "EQIX",
-      "weight": "0.063379638630"
+      "name": "Equinix",
+      "weight": "0.061102114108",
+      "market_cap": 97583677440,
+      "float_factor": 0.9963
     },
     {
       "ticker": "AMT",
-      "weight": "0.046981374747"
+      "name": "American Tower",
+      "weight": "0.054974672735",
+      "market_cap": 87744061440,
+      "float_factor": 0.9969
     },
     {
       "ticker": "SPG",
-      "weight": "0.042476727437"
+      "name": "Simon Property Group",
+      "weight": "0.045639508653",
+      "market_cap": 86222512128,
+      "float_factor": 0.8422
     },
     {
       "ticker": "DLR",
-      "weight": "0.038904787158"
+      "name": "Digital Realty",
+      "weight": "0.036656222442",
+      "market_cap": 62618763264,
+      "float_factor": 0.9314
     },
     {
       "ticker": "O",
-      "weight": "0.035619891154"
+      "name": "Realty Income",
+      "weight": "0.035064122333",
+      "market_cap": 56066781184,
+      "float_factor": 0.9951
     },
     {
       "ticker": "PSA",
-      "weight": "0.031004085337"
+      "name": "Public Storage",
+      "weight": "0.035049273249",
+      "market_cap": 61762973696,
+      "float_factor": 0.9029
+    },
+    {
+      "ticker": "VMRK",
+      "name": "Vivmark Residential",
+      "weight": "0.029798845164",
+      "market_cap": 51268415488,
+      "float_factor": 0.9248
     },
     {
       "ticker": "VTR",
-      "weight": "0.026615626428"
+      "name": "Ventas",
+      "weight": "0.029339427489",
+      "market_cap": 46901047296,
+      "float_factor": 0.9953
     },
     {
       "ticker": "CBRE",
-      "weight": "0.024314583398"
-    },
-    {
-      "ticker": "IRM",
-      "weight": "0.022010005760"
+      "name": "CBRE Group",
+      "weight": "0.024287666735",
+      "market_cap": 38912258048,
+      "float_factor": 0.9931
     },
     {
       "ticker": "CCI",
-      "weight": "0.020376999995"
+      "name": "Crown Castle",
+      "weight": "0.022840107957",
+      "market_cap": 36425445376,
+      "float_factor": 0.9977
     },
     {
       "ticker": "EXR",
-      "weight": "0.018924335176"
+      "name": "Extra Space Storage",
+      "weight": "0.020442911747",
+      "market_cap": 34387431424,
+      "float_factor": 0.9459
+    },
+    {
+      "ticker": "IRM",
+      "name": "Iron Mountain",
+      "weight": "0.018994879946",
+      "market_cap": 30516049920,
+      "float_factor": 0.9904
     },
     {
       "ticker": "VICI",
-      "weight": "0.017887831141"
-    },
-    {
-      "ticker": "TPL",
-      "weight": "0.015818302229"
-    },
-    {
-      "ticker": "ESS",
-      "weight": "0.011552302001"
+      "name": "VICI Properties",
+      "weight": "0.016428469464",
+      "market_cap": 26249879552,
+      "float_factor": 0.9958
     },
     {
       "ticker": "SBAC",
-      "weight": "0.011538412713"
+      "name": "SBA Communications",
+      "weight": "0.011734965489",
+      "market_cap": 18828367872,
+      "float_factor": 0.9917
     },
     {
-      "ticker": "INVH",
-      "weight": "0.011063783332"
-    },
-    {
-      "ticker": "WY",
-      "weight": "0.010641947904"
-    },
-    {
-      "ticker": "KIM",
-      "weight": "0.010539825271"
+      "ticker": "ESS",
+      "name": "Essex Property Trust",
+      "weight": "0.010731140589",
+      "market_cap": 18523576320,
+      "float_factor": 0.9218
     },
     {
       "ticker": "HST",
-      "weight": "0.010011090781"
-    },
-    {
-      "ticker": "MAA",
-      "weight": "0.009969178773"
-    },
-    {
-      "ticker": "WPC",
-      "weight": "0.009818345930"
-    },
-    {
-      "ticker": "SUI",
-      "weight": "0.009109831347"
-    },
-    {
-      "ticker": "DOC",
-      "weight": "0.009095640383"
-    },
-    {
-      "ticker": "REG",
-      "weight": "0.009001041815"
+      "name": "Host Hotels & Resorts",
+      "weight": "0.010637386122",
+      "market_cap": 17405517824,
+      "float_factor": 0.9724
     },
     {
       "ticker": "JLL",
-      "weight": "0.008865133865"
+      "name": "Jones Lang LaSalle",
+      "weight": "0.010234115898",
+      "market_cap": 16504852480,
+      "float_factor": 0.9866
+    },
+    {
+      "ticker": "KIM",
+      "name": "Kimco Realty",
+      "weight": "0.010135145040",
+      "market_cap": 16552412160,
+      "float_factor": 0.9742
+    },
+    {
+      "ticker": "WPC",
+      "name": "W. P. Carey",
+      "weight": "0.009334086653",
+      "market_cap": 15022135296,
+      "float_factor": 0.9886
+    },
+    {
+      "ticker": "WY",
+      "name": "Weyerhaeuser",
+      "weight": "0.009145714039",
+      "market_cap": 14615780352,
+      "float_factor": 0.9956
     },
     {
       "ticker": "OHI",
-      "weight": "0.008753861565"
-    },
-    {
-      "ticker": "LAMR",
-      "weight": "0.008371408470"
-    },
-    {
-      "ticker": "UDR",
-      "weight": "0.007996445550"
-    },
-    {
-      "ticker": "ELS",
-      "weight": "0.007705851772"
-    },
-    {
-      "ticker": "GLPI",
-      "weight": "0.007386502648"
-    },
-    {
-      "ticker": "CSGP",
-      "weight": "0.007129641693"
-    },
-    {
-      "ticker": "CPT",
-      "weight": "0.007095037495"
-    },
-    {
-      "ticker": "EGP",
-      "weight": "0.006711906478"
+      "name": "Omega Healthcare Investors",
+      "weight": "0.009092303248",
+      "market_cap": 15173284864,
+      "float_factor": 0.9534
     },
     {
       "ticker": "AHR",
-      "weight": "0.006708519650"
+      "name": "American Healthcare REIT",
+      "weight": "0.008986424031",
+      "market_cap": 14388242432,
+      "float_factor": 0.9937
+    },
+    {
+      "ticker": "INVH",
+      "name": "Invitation Homes",
+      "weight": "0.008940027141",
+      "market_cap": 15754284032,
+      "float_factor": 0.9029
+    },
+    {
+      "ticker": "SUI",
+      "name": "Sun Communities",
+      "weight": "0.008831497737",
+      "market_cap": 14814792704,
+      "float_factor": 0.9485
+    },
+    {
+      "ticker": "NVR",
+      "name": "NVR",
+      "weight": "0.008697507621",
+      "market_cap": 14072364032,
+      "float_factor": 0.9834
+    },
+    {
+      "ticker": "DOC",
+      "name": "Healthpeak Properties",
+      "weight": "0.008650703417",
+      "market_cap": 14549416960,
+      "float_factor": 0.946
+    },
+    {
+      "ticker": "LAMR",
+      "name": "Lamar Advertising",
+      "weight": "0.008332749819",
+      "market_cap": 15589535744,
+      "float_factor": 0.8504
+    },
+    {
+      "ticker": "CSGP",
+      "name": "CoStar Group",
+      "weight": "0.008168795496",
+      "market_cap": 13108151296,
+      "float_factor": 0.9915
+    },
+    {
+      "ticker": "REG",
+      "name": "Regency Centers",
+      "weight": "0.007645233543",
+      "market_cap": 13835281408,
+      "float_factor": 0.8792
+    },
+    {
+      "ticker": "ELS",
+      "name": "Equity LifeStyle Properties",
+      "weight": "0.007562679352",
+      "market_cap": 12530711552,
+      "float_factor": 0.9603
+    },
+    {
+      "ticker": "MAA",
+      "name": "Mid-America Apartment Communities",
+      "weight": "0.007368608559",
+      "market_cap": 13692818432,
+      "float_factor": 0.8562
+    },
+    {
+      "ticker": "UDR",
+      "name": "UDR Apartments",
+      "weight": "0.006537692357",
+      "market_cap": 13259978752,
+      "float_factor": 0.7845
+    },
+    {
+      "ticker": "GLPI",
+      "name": "Gaming and Leisure Properties",
+      "weight": "0.006467132493",
+      "market_cap": 11056709632,
+      "float_factor": 0.9306
+    },
+    {
+      "ticker": "EGP",
+      "name": "EastGroup Properties",
+      "weight": "0.006404216543",
+      "market_cap": 10353231872,
+      "float_factor": 0.9842
     },
     {
       "ticker": "AMH",
-      "weight": "0.006694793771"
-    },
-    {
-      "ticker": "FRT",
-      "weight": "0.006574324973"
+      "name": "AMH (American Homes 4 Rent)",
+      "weight": "0.006379215739",
+      "market_cap": 13517109248,
+      "float_factor": 0.7509
     },
     {
       "ticker": "BXP",
-      "weight": "0.006519495164"
-    },
-    {
-      "ticker": "BRX",
-      "weight": "0.005964402938"
+      "name": "BXP, Inc.",
+      "weight": "0.006283376467",
+      "market_cap": 11384005632,
+      "float_factor": 0.8782
     },
     {
       "ticker": "CTRE",
-      "weight": "0.005876695962"
+      "name": "CareTrust REIT",
+      "weight": "0.006252947383",
+      "market_cap": 10025470976,
+      "float_factor": 0.9924
     },
     {
-      "ticker": "COMP",
-      "weight": "0.005679478565"
-    },
-    {
-      "ticker": "ARE",
-      "weight": "0.005678088332"
-    },
-    {
-      "ticker": "ADC",
-      "weight": "0.005608085367"
-    },
-    {
-      "ticker": "CUBE",
-      "weight": "0.005551290775"
-    },
-    {
-      "ticker": "NNN",
-      "weight": "0.005457445080"
-    },
-    {
-      "ticker": "FR",
-      "weight": "0.005010877421"
+      "ticker": "CPT",
+      "name": "Camden Property Trust",
+      "weight": "0.005964299455",
+      "market_cap": 9671734272,
+      "float_factor": 0.9812
     },
     {
       "ticker": "RHP",
-      "weight": "0.004751433674"
+      "name": "Ryman Hospitality Properties",
+      "weight": "0.005920493908",
+      "market_cap": 9701346304,
+      "float_factor": 0.971
+    },
+    {
+      "ticker": "ADC",
+      "name": "Agree Realty",
+      "weight": "0.005820828954",
+      "market_cap": 9466658816,
+      "float_factor": 0.9783
+    },
+    {
+      "ticker": "CUBE",
+      "name": "CubeSmart",
+      "weight": "0.005754533874",
+      "market_cap": 9828146176,
+      "float_factor": 0.9316
+    },
+    {
+      "ticker": "BRX",
+      "name": "Brixmor Property Group",
+      "weight": "0.005697372803",
+      "market_cap": 9175482368,
+      "float_factor": 0.988
+    },
+    {
+      "ticker": "FRT",
+      "name": "Federal Realty Investment Trust",
+      "weight": "0.005534799553",
+      "market_cap": 9491715072,
+      "float_factor": 0.9278
+    },
+    {
+      "ticker": "NNN",
+      "name": "NNN REIT",
+      "weight": "0.004863156918",
+      "market_cap": 7839456256,
+      "float_factor": 0.987
     },
     {
       "ticker": "REXR",
-      "weight": "0.004661729256"
+      "name": "Rexford Industrial",
+      "weight": "0.004673500396",
+      "market_cap": 7693503488,
+      "float_factor": 0.9665
+    },
+    {
+      "ticker": "FR",
+      "name": "First Industrial Realty Trust",
+      "weight": "0.004463499165",
+      "market_cap": 7386952704,
+      "float_factor": 0.9614
     },
     {
       "ticker": "STAG",
-      "weight": "0.004486461768"
-    },
-    {
-      "ticker": "MAC",
-      "weight": "0.004357350878"
-    },
-    {
-      "ticker": "HR",
-      "weight": "0.004308955402"
+      "name": "STAG Industrial",
+      "weight": "0.004345379017",
+      "market_cap": 7085490176,
+      "float_factor": 0.9758
     },
     {
       "ticker": "TRNO",
-      "weight": "0.004244948550"
+      "name": "Terreno Realty",
+      "weight": "0.004311252997",
+      "market_cap": 6957959168,
+      "float_factor": 0.9859
     },
     {
-      "ticker": "VNO",
-      "weight": "0.004101611204"
+      "ticker": "HR",
+      "name": "Healthcare Realty Trust",
+      "weight": "0.004311094068",
+      "market_cap": 7080442368,
+      "float_factor": 0.9688
+    },
+    {
+      "ticker": "MAC",
+      "name": "Macerich",
+      "weight": "0.004125797938",
+      "market_cap": 6848282112,
+      "float_factor": 0.9586
     },
     {
       "ticker": "EPRT",
-      "weight": "0.003979496668"
+      "name": "Essential Properties Realty Trust",
+      "weight": "0.003857125148",
+      "market_cap": 6181534208,
+      "float_factor": 0.9928
+    },
+    {
+      "ticker": "VNO",
+      "name": "Vornado Realty Trust",
+      "weight": "0.003718862729",
+      "market_cap": 7447856640,
+      "float_factor": 0.7945
+    },
+    {
+      "ticker": "ARE",
+      "name": "Alexandria Real Estate Equities",
+      "weight": "0.003660298297",
+      "market_cap": 6553665024,
+      "float_factor": 0.8886
     },
     {
       "ticker": "RYN",
-      "weight": "0.003945563770"
-    },
-    {
-      "ticker": "KRG",
-      "weight": "0.003552929592"
+      "name": "Rayonier",
+      "weight": "0.003644863537",
+      "market_cap": 5883597824,
+      "float_factor": 0.9857
     },
     {
       "ticker": "OUT",
-      "weight": "0.003378101312"
-    },
-    {
-      "ticker": "PECO",
-      "weight": "0.003233020352"
-    },
-    {
-      "ticker": "Z",
-      "weight": "0.003155542694"
-    },
-    {
-      "ticker": "CUZ",
-      "weight": "0.003041163839"
+      "name": "Outfront Media",
+      "weight": "0.003612299369",
+      "market_cap": 5813520384,
+      "float_factor": 0.9886
     },
     {
       "ticker": "SBRA",
-      "weight": "0.003033340140"
+      "name": "Sabra Health Care REIT",
+      "weight": "0.003522877529",
+      "market_cap": 5700281344,
+      "float_factor": 0.9833
     },
     {
-      "ticker": "MRP",
-      "weight": "0.002857221091"
+      "ticker": "PECO",
+      "name": "Phillips Edison &amp; Company",
+      "weight": "0.003209263575",
+      "market_cap": 5631962112,
+      "float_factor": 0.9066
     },
     {
-      "ticker": "COLD",
-      "weight": "0.002765026789"
+      "ticker": "KRG",
+      "name": "Kite Realty",
+      "weight": "0.003040659101",
+      "market_cap": 5008682496,
+      "float_factor": 0.9659
+    },
+    {
+      "ticker": "CUZ",
+      "name": "Cousins Properties",
+      "weight": "0.003002139001",
+      "market_cap": 4851517952,
+      "float_factor": 0.9846
     },
     {
       "ticker": "EPR",
-      "weight": "0.002736173524"
+      "name": "EPR Properties",
+      "weight": "0.002805084527",
+      "market_cap": 4525563904,
+      "float_factor": 0.9862
     },
     {
-      "ticker": "KRC",
-      "weight": "0.002686087018"
-    },
-    {
-      "ticker": "SKT",
-      "weight": "0.002655554929"
-    },
-    {
-      "ticker": "CDP",
-      "weight": "0.002543562339"
-    },
-    {
-      "ticker": "BNL",
-      "weight": "0.002443707156"
-    },
-    {
-      "ticker": "IRT",
-      "weight": "0.002425374396"
-    },
-    {
-      "ticker": "SLG",
-      "weight": "0.002270037884"
+      "ticker": "COLD",
+      "name": "Americold",
+      "weight": "0.002789234872",
+      "market_cap": 4472745472,
+      "float_factor": 0.9922
     },
     {
       "ticker": "APLE",
-      "weight": "0.002201822682"
+      "name": "Apple Hospitality REIT",
+      "weight": "0.002734826150",
+      "market_cap": 4688998400,
+      "float_factor": 0.928
     },
     {
-      "ticker": "OPEN",
-      "weight": "0.002198247306"
-    },
-    {
-      "ticker": "NHI",
-      "weight": "0.002164905335"
-    },
-    {
-      "ticker": "HIW",
-      "weight": "0.002050383750"
-    },
-    {
-      "ticker": "CWK",
-      "weight": "0.001911892553"
-    },
-    {
-      "ticker": "LINE",
-      "weight": "0.001821198656"
-    },
-    {
-      "ticker": "CURB",
-      "weight": "0.001780189777"
-    },
-    {
-      "ticker": "UE",
-      "weight": "0.001777588747"
-    },
-    {
-      "ticker": "AKR",
-      "weight": "0.001721182313"
-    },
-    {
-      "ticker": "IVT",
-      "weight": "0.001700890654"
-    },
-    {
-      "ticker": "PK",
-      "weight": "0.001680550033"
-    },
-    {
-      "ticker": "JOE",
-      "weight": "0.001551679035"
-    },
-    {
-      "ticker": "DRH",
-      "weight": "0.001535523389"
-    },
-    {
-      "ticker": "MPT",
-      "weight": "0.001362829678"
-    },
-    {
-      "ticker": "SHO",
-      "weight": "0.001315024389"
-    },
-    {
-      "ticker": "HHH",
-      "weight": "0.001313942953"
-    },
-    {
-      "ticker": "NMRK",
-      "weight": "0.001309908902"
-    },
-    {
-      "ticker": "PEB",
-      "weight": "0.001288784111"
+      "ticker": "SKT",
+      "name": "Tanger Inc.",
+      "weight": "0.002696929820",
+      "market_cap": 4568753152,
+      "float_factor": 0.9392
     },
     {
       "ticker": "JAN",
-      "weight": "0.001277048440"
+      "name": "Janus Living",
+      "weight": "0.002430523293",
+      "market_cap": 11862285312,
+      "float_factor": 0.326
     },
     {
-      "ticker": "GTY",
-      "weight": "0.001243599339"
+      "ticker": "MRP",
+      "name": "Millrose Properties",
+      "weight": "0.002324956258",
+      "market_cap": 4011717632,
+      "float_factor": 0.9221
+    },
+    {
+      "ticker": "KRC",
+      "name": "Kilroy Realty",
+      "weight": "0.002234971494",
+      "market_cap": 3991872512,
+      "float_factor": 0.8908
+    },
+    {
+      "ticker": "JOE",
+      "name": "St. Joe Company",
+      "weight": "0.002190451167",
+      "market_cap": 3621547264,
+      "float_factor": 0.9623
+    },
+    {
+      "ticker": "BNL",
+      "name": "Broadstone Net Lease",
+      "weight": "0.002181976598",
+      "market_cap": 3665126400,
+      "float_factor": 0.9472
+    },
+    {
+      "ticker": "CDP",
+      "name": "COPT Defense Properties",
+      "weight": "0.002170138593",
+      "market_cap": 3570582528,
+      "float_factor": 0.967
+    },
+    {
+      "ticker": "IRT",
+      "name": "Independence Realty Trust",
+      "weight": "0.002148007432",
+      "market_cap": 3535282176,
+      "float_factor": 0.9667
+    },
+    {
+      "ticker": "SLG",
+      "name": "SL Green Realty",
+      "weight": "0.002103117514",
+      "market_cap": 3856285696,
+      "float_factor": 0.8677
+    },
+    {
+      "ticker": "CURB",
+      "name": "Curbline Properties",
+      "weight": "0.002063352717",
+      "market_cap": 3510373376,
+      "float_factor": 0.9352
+    },
+    {
+      "ticker": "PK",
+      "name": "Park Hotels &amp; Resorts",
+      "weight": "0.002049200214",
+      "market_cap": 3409125632,
+      "float_factor": 0.9564
+    },
+    {
+      "ticker": "HIW",
+      "name": "Highwoods Properties",
+      "weight": "0.001965819679",
+      "market_cap": 3228438016,
+      "float_factor": 0.9688
+    },
+    {
+      "ticker": "CWK",
+      "name": "Cushman &amp; Wakefield",
+      "weight": "0.001945461843",
+      "market_cap": 3122248192,
+      "float_factor": 0.9914
+    },
+    {
+      "ticker": "DRH",
+      "name": "Diamondrock Hospitality Company",
+      "weight": "0.001895030733",
+      "market_cap": 3063674368,
+      "float_factor": 0.9842
+    },
+    {
+      "ticker": "NHI",
+      "name": "National Health Investors",
+      "weight": "0.001869674343",
+      "market_cap": 3048775680,
+      "float_factor": 0.9757
+    },
+    {
+      "ticker": "AKR",
+      "name": "Acadia Realty Trust",
+      "weight": "0.001718433803",
+      "market_cap": 2917494272,
+      "float_factor": 0.9372
+    },
+    {
+      "ticker": "UE",
+      "name": "Urban Edge Properties",
+      "weight": "0.001615206094",
+      "market_cap": 2805952512,
+      "float_factor": 0.9159
+    },
+    {
+      "ticker": "FCPT",
+      "name": "Four Corners Property Trust",
+      "weight": "0.001528159394",
+      "market_cap": 2465504512,
+      "float_factor": 0.9862
+    },
+    {
+      "ticker": "PEB",
+      "name": "Pebblebrook Hotel Trust",
+      "weight": "0.001484079623",
+      "market_cap": 2424878336,
+      "float_factor": 0.9738
+    },
+    {
+      "ticker": "IVT",
+      "name": "InvenTrust Properties",
+      "weight": "0.001481525304",
+      "market_cap": 2379121920,
+      "float_factor": 0.9908
     },
     {
       "ticker": "LTC",
-      "weight": "0.001213234630"
+      "name": "LTC Properties",
+      "weight": "0.001475523470",
+      "market_cap": 2396574720,
+      "float_factor": 0.9796
     },
     {
-      "ticker": "GNL",
-      "weight": "0.001168069672"
+      "ticker": "NTST",
+      "name": "Netstreit",
+      "weight": "0.001466350199",
+      "market_cap": 2353085184,
+      "float_factor": 0.9915
+    },
+    {
+      "ticker": "SHO",
+      "name": "Sunstone Hotel Investors",
+      "weight": "0.001437708808",
+      "market_cap": 2325493504,
+      "float_factor": 0.9837
+    },
+    {
+      "ticker": "HHH",
+      "name": "Howard Hughes Holdings",
+      "weight": "0.001371359263",
+      "market_cap": 4279846144,
+      "float_factor": 0.5098
+    },
+    {
+      "ticker": "SMA",
+      "name": "SmartStop Self Storage REIT",
+      "weight": "0.001287129492",
+      "market_cap": 2248214528,
+      "float_factor": 0.9109
     },
     {
       "ticker": "XHR",
-      "weight": "0.001157871482"
+      "name": "Xenia Hotels &amp; Resorts",
+      "weight": "0.001247268035",
+      "market_cap": 2145690624,
+      "float_factor": 0.9249
     },
     {
-      "ticker": "DEI",
-      "weight": "0.001157492114"
+      "ticker": "GTY",
+      "name": "Getty Realty",
+      "weight": "0.001113905702",
+      "market_cap": 1839860992,
+      "float_factor": 0.9633
     },
     {
-      "ticker": "IIPR",
-      "weight": "0.001099498706"
+      "ticker": "LINE",
+      "name": "Lineage",
+      "weight": "0.001086744587",
+      "market_cap": 7463400448,
+      "float_factor": 0.2317
+    },
+    {
+      "ticker": "NMRK",
+      "name": "Newmark",
+      "weight": "0.001029028660",
+      "market_cap": 2559470080,
+      "float_factor": 0.6397
     },
     {
       "ticker": "RLJ",
-      "weight": "0.000998940062"
+      "name": "RLJ Lodging Trust",
+      "weight": "0.000992888981",
+      "market_cap": 1988867712,
+      "float_factor": 0.7943
+    },
+    {
+      "ticker": "DEI",
+      "name": "Douglas Emmett",
+      "weight": "0.000980306044",
+      "market_cap": 1926640640,
+      "float_factor": 0.8096
+    },
+    {
+      "ticker": "GNL",
+      "name": "Global Net Lease",
+      "weight": "0.000821479390",
+      "market_cap": 1334811008,
+      "float_factor": 0.9792
+    },
+    {
+      "ticker": "IIPR",
+      "name": "Innovative Industrial Properties",
+      "weight": "0.000766826824",
+      "market_cap": 1246478592,
+      "float_factor": 0.9788
+    },
+    {
+      "ticker": "UMH",
+      "name": "UMH Properties",
+      "weight": "0.000723925025",
+      "market_cap": 1231081216,
+      "float_factor": 0.9356
     },
     {
       "ticker": "PDM",
-      "weight": "0.000705233514"
+      "name": "Piedmont Realty Trust",
+      "weight": "0.000721150502",
+      "market_cap": 1162713728,
+      "float_factor": 0.9868
+    },
+    {
+      "ticker": "NHP",
+      "name": "National Healthcare Properties",
+      "weight": "0.000711542582",
+      "market_cap": 1135292800,
+      "float_factor": 0.9972
+    },
+    {
+      "ticker": "CBL",
+      "name": "CBL Properties",
+      "weight": "0.000634318713",
+      "market_cap": 1493821184,
+      "float_factor": 0.6756
     },
     {
       "ticker": "AAT",
-      "weight": "0.000700845720"
+      "name": "American Assets Trust",
+      "weight": "0.000633852612",
+      "market_cap": 1537715840,
+      "float_factor": 0.6559
+    },
+    {
+      "ticker": "DEA",
+      "name": "Easterly Government Properties",
+      "weight": "0.000582766319",
+      "market_cap": 1016870528,
+      "float_factor": 0.9118
+    },
+    {
+      "ticker": "OPEN",
+      "name": "Opendoor",
+      "weight": "0.000581379928",
+      "market_cap": 944192512,
+      "float_factor": 0.9797
     },
     {
       "ticker": "CSR",
-      "weight": "0.000582083821"
+      "name": "Centerspace",
+      "weight": "0.000538797921",
+      "market_cap": 1911701760,
+      "float_factor": 0.4484
     },
     {
-      "ticker": "ZG",
-      "weight": "0.000573464946"
+      "ticker": "MPT",
+      "name": "Medical Properties Trust",
+      "weight": "0.000535803414",
+      "market_cap": 1042352960,
+      "float_factor": 0.8179
+    },
+    {
+      "ticker": "UNIT",
+      "name": "Uniti",
+      "weight": "0.000459224673",
+      "market_cap": 990733376,
+      "float_factor": 0.7375
+    },
+    {
+      "ticker": "INN",
+      "name": "Summit Hotel Properties",
+      "weight": "0.000459178521",
+      "market_cap": 1077121152,
+      "float_factor": 0.6783
     },
     {
       "ticker": "FRMI",
-      "weight": "0.000540074052"
+      "name": "Fermi Inc.",
+      "weight": "0.000456434968",
+      "market_cap": 1358602240,
+      "float_factor": 0.5345
+    },
+    {
+      "ticker": "CLDT",
+      "name": "Chatham Lodging Trust",
+      "weight": "0.000447122157",
+      "market_cap": 768833344,
+      "float_factor": 0.9253
+    },
+    {
+      "ticker": "PSTL",
+      "name": "Postal Realty Trust",
+      "weight": "0.000442818642",
+      "market_cap": 948079936,
+      "float_factor": 0.7431
+    },
+    {
+      "ticker": "CTO",
+      "name": "CTO Realty Growth",
+      "weight": "0.000425766586",
+      "market_cap": 743033664,
+      "float_factor": 0.9117
     },
     {
       "ticker": "JBGS",
-      "weight": "0.000526872838"
-    },
-    {
-      "ticker": "SAFE",
-      "weight": "0.000519840873"
+      "name": "JBG SMITH",
+      "weight": "0.000406958683",
+      "market_cap": 930858944,
+      "float_factor": 0.6956
     },
     {
       "ticker": "ESRT",
-      "weight": "0.000457495333"
+      "name": "Empire State Realty Trust",
+      "weight": "0.000375704823",
+      "market_cap": 1518838912,
+      "float_factor": 0.3936
+    },
+    {
+      "ticker": "SVC",
+      "name": "Service Properties Trust",
+      "weight": "0.000362508365",
+      "market_cap": 632193728,
+      "float_factor": 0.9123
     },
     {
       "ticker": "MMI",
-      "weight": "0.000436079991"
-    },
-    {
-      "ticker": "FOR",
-      "weight": "0.000398120055"
+      "name": "Marcus &amp; Millichap",
+      "weight": "0.000318536393",
+      "market_cap": 831142144,
+      "float_factor": 0.6098
     },
     {
       "ticker": "ALX",
-      "weight": "0.000347058355"
+      "name": "Alexander's, Inc.",
+      "weight": "0.000316149259",
+      "market_cap": 1212623872,
+      "float_factor": 0.4148
+    },
+    {
+      "ticker": "UHT",
+      "name": "Universal Health Realty Income Trust",
+      "weight": "0.000303847958",
+      "market_cap": 526242240,
+      "float_factor": 0.9187
+    },
+    {
+      "ticker": "SAFE",
+      "name": "Safehold",
+      "weight": "0.000300243261",
+      "market_cap": 621479744,
+      "float_factor": 0.7687
+    },
+    {
+      "ticker": "BDN",
+      "name": "Brandywine Realty Trust",
+      "weight": "0.000299406922",
+      "market_cap": 501449888,
+      "float_factor": 0.95
+    },
+    {
+      "ticker": "FVR",
+      "name": "FrontView REIT",
+      "weight": "0.000293317179",
+      "market_cap": 571379328,
+      "float_factor": 0.8168
+    },
+    {
+      "ticker": "AHRT",
+      "name": "AH Realty Trust",
+      "weight": "0.000280723462",
+      "market_cap": 583270720,
+      "float_factor": 0.7658
+    },
+    {
+      "ticker": "GOOD",
+      "name": "Gladstone Commercial",
+      "weight": "0.000271084796",
+      "market_cap": 436572288,
+      "float_factor": 0.988
+    },
+    {
+      "ticker": "XRN",
+      "name": "Chiron Real Estate",
+      "weight": "0.000269628408",
+      "market_cap": 508417920,
+      "float_factor": 0.8438
+    },
+    {
+      "ticker": "FOR",
+      "name": "Forestar Group",
+      "weight": "0.000254427460",
+      "market_cap": 1071480192,
+      "float_factor": 0.3778
+    },
+    {
+      "ticker": "HPP",
+      "name": "Hudson Pacific Properties",
+      "weight": "0.000246279133",
+      "market_cap": 398332544,
+      "float_factor": 0.9837
+    },
+    {
+      "ticker": "OLP",
+      "name": "One Liberty Properties",
+      "weight": "0.000244351082",
+      "market_cap": 455248160,
+      "float_factor": 0.854
+    },
+    {
+      "ticker": "ARL",
+      "name": "American Realty Investors",
+      "weight": "0.000244145594",
+      "market_cap": 388456608,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "FPI",
+      "name": "Farmland Partners",
+      "weight": "0.000243684850",
+      "market_cap": 429052896,
+      "float_factor": 0.9037
+    },
+    {
+      "ticker": "CHCT",
+      "name": "Community Healthcare Trust",
+      "weight": "0.000238962418",
+      "market_cap": 432527744,
+      "float_factor": 0.879
     },
     {
       "ticker": "BFS",
-      "weight": "0.000282787702"
+      "name": "Saul Centers",
+      "weight": "0.000237314257",
+      "market_cap": 949552768,
+      "float_factor": 0.3976
     },
     {
       "ticker": "AGNT",
-      "weight": "0.000164420185"
+      "name": "AGNT, Inc",
+      "weight": "0.000214417307",
+      "market_cap": 385430784,
+      "float_factor": 0.8851
+    },
+    {
+      "ticker": "NXRT",
+      "name": "NexPoint Residential Trust",
+      "weight": "0.000199242903",
+      "market_cap": 752899456,
+      "float_factor": 0.4211
+    },
+    {
+      "ticker": "ILPT",
+      "name": "Industrial Logistics Properties Trust",
+      "weight": "0.000193028940",
+      "market_cap": 365056416,
+      "float_factor": 0.8413
+    },
+    {
+      "ticker": "PINE",
+      "name": "Alpine Income Property Trust",
+      "weight": "0.000167024486",
+      "market_cap": 287409504,
+      "float_factor": 0.9246
+    },
+    {
+      "ticker": "LAND",
+      "name": "Gladstone Land",
+      "weight": "0.000163480419",
+      "market_cap": 270147360,
+      "float_factor": 0.9629
+    },
+    {
+      "ticker": "FPH",
+      "name": "Five Point Holdings",
+      "weight": "0.000151440816",
+      "market_cap": 635089728,
+      "float_factor": 0.3794
+    },
+    {
+      "ticker": "RMR",
+      "name": "The RMR Group",
+      "weight": "0.000136716461",
+      "market_cap": 281472576,
+      "float_factor": 0.7728
+    },
+    {
+      "ticker": "FRPH",
+      "name": "FRP Holdings",
+      "weight": "0.000127060955",
+      "market_cap": 343858752,
+      "float_factor": 0.5879
+    },
+    {
+      "ticker": "BRT",
+      "name": "BRT Apartments",
+      "weight": "0.000082129523",
+      "market_cap": 229106288,
+      "float_factor": 0.5704
+    },
+    {
+      "ticker": "AIV",
+      "name": "Aimco",
+      "weight": "0.000075390446",
+      "market_cap": 190537264,
+      "float_factor": 0.6295
+    },
+    {
+      "ticker": "OZ",
+      "name": "Belpointe PREP, LLC",
+      "weight": "0.000072974642",
+      "market_cap": 126024504,
+      "float_factor": 0.9213
+    },
+    {
+      "ticker": "STRW",
+      "name": "Strawberry Fields REIT",
+      "weight": "0.000070009655",
+      "market_cap": 713738176,
+      "float_factor": 0.1561
+    },
+    {
+      "ticker": "ONL",
+      "name": "Orion Properties",
+      "weight": "0.000069620972",
+      "market_cap": 127209712,
+      "float_factor": 0.8708
+    },
+    {
+      "ticker": "MLP",
+      "name": "Maui Land &amp; Pineapple Company",
+      "weight": "0.000068882806",
+      "market_cap": 291330336,
+      "float_factor": 0.3762
+    },
+    {
+      "ticker": "STRS",
+      "name": "Stratus Properties",
+      "weight": "0.000065974815",
+      "market_cap": 137701968,
+      "float_factor": 0.7623
+    },
+    {
+      "ticker": "DOUG",
+      "name": "Douglas Elliman",
+      "weight": "0.000061105874",
+      "market_cap": 127335792,
+      "float_factor": 0.7635
+    },
+    {
+      "ticker": "EARN",
+      "name": "Ellington Credit Company",
+      "weight": "0.000057531859",
+      "market_cap": 91538128,
+      "float_factor": 1.0
+    },
+    {
+      "ticker": "BHR",
+      "name": "Braemar Hotels &amp; Resorts",
+      "weight": "0.000056746701",
+      "market_cap": 127025808,
+      "float_factor": 0.7108
+    },
+    {
+      "ticker": "LODE",
+      "name": "Comstock Inc.",
+      "weight": "0.000053523511",
+      "market_cap": 87465208,
+      "float_factor": 0.9737
+    },
+    {
+      "ticker": "TCI",
+      "name": "Transcontinental Realty Investors",
+      "weight": "0.000035618343",
+      "market_cap": 412551840,
+      "float_factor": 0.1374
+    },
+    {
+      "ticker": "SELF",
+      "name": "Global Self Storage",
+      "weight": "0.000031505312",
+      "market_cap": 54710184,
+      "float_factor": 0.9162
+    },
+    {
+      "ticker": "SRG",
+      "name": "Seritage Growth Properties",
+      "weight": "0.000030580943",
+      "market_cap": 69279272,
+      "float_factor": 0.7023
+    },
+    {
+      "ticker": "CLPR",
+      "name": "Clipper Realty",
+      "weight": "0.000022224222",
+      "market_cap": 112983400,
+      "float_factor": 0.313
+    },
+    {
+      "ticker": "LPA",
+      "name": "Logistic Properties of the Americas",
+      "weight": "0.000007664882",
+      "market_cap": 74491792,
+      "float_factor": 0.1637
     }
   ]
 }

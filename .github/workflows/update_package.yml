@@ -33,9 +33,12 @@ jobs:
                 ALPACA_PAPER_API_KEY: ${{ secrets.ALPACA_PAPER_API_KEY}}
                 ALPACA_PAPER_API_SECRET: ${{ secrets.ALPACA_PAPER_API_SECRET}}
               run: |
-                python scripts/ingest_index_data.py
-                # total_market, eu_index and world_ex_us, from current market caps
+                # US lines for foreign companies new to the cap ranking; the indexes can be built without
+                python scripts/resolve_us_listings.py || echo "::warning::US listing lookup failed; building with the listings already known"
+                # the total market, international, size and sector indexes, from current market caps
                 python scripts/build_cap_indexes.py
+                # checks the total market's tickers trade, for the ticker cache and the PR body
+                python scripts/ingest_index_data.py
                 python scripts/clean_stock_lists_invalid_tickers.py
                 # after the cleaner, so the blends are joined from what is left and sum to 1
                 python scripts/blend_indices.py

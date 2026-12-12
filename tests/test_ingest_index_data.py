@@ -1,4 +1,4 @@
-from datetime import date, datetime, timezone
+from datetime import date
 from decimal import Decimal
 
 from scripts.ingest_index_data import (
@@ -6,9 +6,9 @@ from scripts.ingest_index_data import (
     IndexSnapshot,
     apply_renames,
     dropped_report,
-    fetch_crsp_indexes,
     fetch_vanguard_index,
     load_renames,
+    load_total_market,
     valid_tickers,
 )
 
@@ -68,22 +68,6 @@ def test_fetch_vanguard_index_normalizes_and_paginates():
     assert [call[1]["params"]["start"] for call in calls] == [1, 2]
 
 
-def test_fetch_crsp_indexes_normalizes_csv():
-    csv_text = "TradeDate,Foo,Index,Ticker,Other,Weight\n03/31/2026,,Total Market,NVDA,,0.067\n03/31/2026,,Total Market,AAPL,,0.0629\n"
-
-    snapshot = fetch_crsp_indexes(
-        start=datetime(2026, 4, 1, tzinfo=timezone.utc),
-        request_get=lambda *args, **kwargs: FakeResponse(text=csv_text),
-    )[0]
-
-    assert snapshot.name == "Total Market"
-    assert snapshot.as_of.isoformat() == "2026-03-31"
-    assert [(item.ticker, item.weight) for item in snapshot.components] == [
-        ("NVDA", "0.067"),
-        ("AAPL", "0.0629"),
-    ]
-
-
 def test_valid_tickers_excludes_failed_validations():
     assert valid_tickers({"NVDA": True, "INVALID": False, "AAPL": True}) == [
         "AAPL",
@@ -138,3 +122,15 @@ def test_dropped_report_gives_weight_and_reason():
 def test_dropped_report_with_nothing_dropped():
     report = dropped_report({"AAPL"}, {"AAPL"}, {}, {}, {})
     assert "No tickers were dropped." in report
+
+
+def test_load_total_market_lists_every_us_symbol(tmp_path):
+    path = tmp_path / "total_market.json"
+    path.write_text(
+        '{"name": "Total Market", "as_of": "2026-12-11", "components": ['
+        '{"ticker": "GOOGL", "weight": "0.6", "listings": ["GOOG"]}, {"ticker": "AAPL", "weight": "0.4"}]}',
+        encoding="utf-8",
+    )
+    loaded = load_total_market(path)
+    assert loaded.as_of == date(2026, 12, 11)
+    assert [(h.ticker, h.weight) for h in loaded.components] == [("GOOGL", "0.6"), ("GOOG", "0.6"), ("AAPL", "0.4")]
