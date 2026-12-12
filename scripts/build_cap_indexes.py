@@ -7,9 +7,13 @@ current market cap and weights each by its share of the total:
     total_market.json    companies domiciled in the US
     eu_index.json        companies domiciled in developed Europe that a US broker can reach
     world_ex_us.json     companies domiciled anywhere outside the US that a US broker can reach
+    mega_cap.json ...    the US companies by size, cut where CRSP cut them: the largest
+                         making up 70% of the float cap are mega caps, the next 15% mid,
+                         the next 13% small and the last 2% micro
+    technology.json ...  the US companies by sector
 
-blend_indices.py then joins them into the blends, at fixed splits and at their
-natural one.
+blend_indices.py then joins the first three into the blends, at fixed splits and at
+their natural one.
 
 Sources:
   - companiesmarketcap.com's CSV download: one row per company, with its country of
@@ -20,9 +24,9 @@ Sources:
     company's other share classes (GOOGL beside GOOG) and to tell exchange-listed
     symbols from over-the-counter ones.
   - scripts/data/us_listings.json: the US lines of foreign companies, which
-    get_eu_index.py verified against OpenFIGI and Yahoo when the international
-    indexes were still copied from iShares funds. A foreign company with no entry
+    resolve_us_listings.py finds and checks. A foreign company with no entry
     there is reachable only if the ranking already names it by a US symbol.
+  - stock_info.json: each US company's sector, which ingest_finance_db.py keeps.
 
   - Yahoo's quote API: each company's float, the shares the public can trade.
 
@@ -56,6 +60,7 @@ except ImportError:  # imported as scripts.build_cap_indexes, as the tests do
 
 INDEX_DIR = Path(__file__).parent.parent / "py_portfolio_index" / "bin" / "indexes"
 US_LISTINGS_PATH = Path(__file__).parent / "data" / "us_listings.json"
+STOCK_INFO_PATH = Path(__file__).parent.parent / "py_portfolio_index" / "bin" / "stock_info.json"
 
 MARKET_CAP_URL = "https://companiesmarketcap.com/?download=csv"
 YAHOO_QUOTE_URL = "https://query1.finance.yahoo.com/v7/finance/quote"
@@ -98,6 +103,34 @@ EXCLUDED_COUNTRIES = {"Russia", "Russian Federation"}
 # and the second is roughly where large and mid caps end
 US_MIN_CAP = 50e6
 FOREIGN_MIN_CAP = 1e9
+
+# where each size band ends, as a share of the US float cap counted from the largest company
+SIZE_BANDS = (("mega", 0.70), ("mid", 0.85), ("small", 0.98), ("micro", 1.0))
+# file -> (display name, bands)
+SIZE_INDEXES: dict[str, tuple[str, set[str]]] = {
+    "mega_cap": ("Mega Cap", {"mega"}),
+    "mid_cap": ("Mid Cap", {"mid"}),
+    "small_cap": ("Small Cap", {"small"}),
+    "micro_cap": ("Micro Cap", {"micro"}),
+    "large_cap": ("Large Cap", {"mega", "mid"}),
+    "small_mid_cap": ("Small/Mid Cap", {"mid", "small"}),
+    "small_micro_cap": ("Small/Micro Cap", {"small", "micro"}),
+    "total_market_ex-mega": ("Total Market ex-Mega", {"mid", "small", "micro"}),
+}
+# stock_info sector -> (file, display name)
+SECTOR_INDEXES = {
+    "Consumer Discretionary": ("consumer_discretionary", "Consumer Discretionary"),
+    "Consumer Staples": ("consumer_staples", "Consumer Staples"),
+    "Energy": ("energy", "Energy"),
+    "Financials": ("financials", "Financials"),
+    "Health Care": ("healthcare", "Healthcare"),
+    "Industrials": ("industrials", "Industrials"),
+    "Materials": ("materials", "Materials"),
+    "Communication Services": ("media_&_communications", "Media & Communications"),
+    "Real Estate": ("real_estate_&_reits", "Real Estate & REITs"),
+    "Information Technology": ("technology", "Technology"),
+    "Utilities": ("utilities", "Utilities"),
+}
 
 # a rebuild that moves this far from the saved file is more likely a broken
 # source than a market move
@@ -227,7 +260,8 @@ def foreign_components(
     min_cap: float = FOREIGN_MIN_CAP,
 ) -> tuple[list[Component], list[Component]]:
     """Companies outside the US, in countries if given, split into those with a US line and those without."""
-    by_symbol = {symbol: row for row in known for symbol in [row["ticker"], *row.get("listings", [])]}
+    # aliases are other listings the cap ranking may name the company by; they aren't US lines
+    by_symbol = {symbol: row for row in known for symbol in [row["ticker"], *row.get("listings", []), *row.get("aliases", [])]}
     by_name: dict[str, list[dict]] = defaultdict(list)
     for row in known:
         by_name[normalize_name(row.get("name", ""))].append(row)
@@ -246,7 +280,7 @@ def foreign_components(
             row = named[0] if len(named) == 1 else None
         if row:
             listings = list(row.get("listings", []))
-            if symbol not in [row["ticker"], *listings]:
+            if symbol not in [row["ticker"], *listings, *row.get("aliases", [])]:
                 listings.append(symbol)
             component = Component(ticker=row["ticker"], name=row.get("name") or company.name, market_cap=company.market_cap, listings=listings)
         else:
@@ -260,6 +294,25 @@ def foreign_components(
     return reachable, unreachable
 
 
+def yahoo_quotes(symbols: list[str], fields: str, session: requests.Session | None = None) -> dict[str, dict]:
+    """Yahoo's quote for each symbol it knows, 500 a request, keyed by the symbol as it was asked."""
+    session = session or requests.Session()
+    session.headers["User-Agent"] = REQUEST_HEADERS["User-Agent"]
+    # the quote API wants a cookie and the crumb issued with it
+    session.get(YAHOO_COOKIE_URL, timeout=30)
+    crumb = session.get(YAHOO_CRUMB_URL, timeout=30).text
+    asked = {yahoo_symbol(s): s for s in symbols}
+    names = sorted(asked)
+    quotes: dict[str, dict] = {}
+    for i in range(0, len(names), 500):
+        response = session.get(YAHOO_QUOTE_URL, params={"symbols": ",".join(names[i : i + 500]), "crumb": crumb, "fields": fields}, timeout=60)
+        response.raise_for_status()
+        for quote in response.json()["quoteResponse"]["result"]:
+            if quote["symbol"] in asked:
+                quotes[asked[quote["symbol"]]] = quote
+    return quotes
+
+
 def fetch_float_ratios(symbols: list[str], session: requests.Session | None = None) -> dict[str, float]:
     """For each symbol Yahoo has a float for, the value of that float over the company's market cap.
 
@@ -268,25 +321,11 @@ def fetch_float_ratios(symbols: list[str], session: requests.Session | None = No
     Taiwan shares under its ADR. So this is only a float fraction for the line whose
     units match; float_factor picks that line out.
     """
-    session = session or requests.Session()
-    session.headers["User-Agent"] = REQUEST_HEADERS["User-Agent"]
-    # the quote API wants a cookie and the crumb issued with it
-    session.get(YAHOO_COOKIE_URL, timeout=30)
-    crumb = session.get(YAHOO_CRUMB_URL, timeout=30).text
-    asked = {yahoo_symbol(s): s for s in symbols}
-    names = sorted(asked)
     ratios: dict[str, float] = {}
-    for i in range(0, len(names), 500):
-        response = session.get(
-            YAHOO_QUOTE_URL,
-            params={"symbols": ",".join(names[i : i + 500]), "crumb": crumb, "fields": "floatShares,marketCap,regularMarketPrice"},
-            timeout=60,
-        )
-        response.raise_for_status()
-        for quote in response.json()["quoteResponse"]["result"]:
-            shares, price, market_cap = quote.get("floatShares"), quote.get("regularMarketPrice"), quote.get("marketCap")
-            if shares and price and market_cap and quote["symbol"] in asked:
-                ratios[asked[quote["symbol"]]] = shares * price / market_cap
+    for symbol, quote in yahoo_quotes(symbols, "floatShares,marketCap,regularMarketPrice", session).items():
+        shares, price, market_cap = quote.get("floatShares"), quote.get("regularMarketPrice"), quote.get("marketCap")
+        if shares and price and market_cap:
+            ratios[symbol] = shares * price / market_cap
     return ratios
 
 
@@ -336,6 +375,35 @@ def merge(components: list[Component]) -> list[Component]:
             owner.setdefault(symbol, found)
         found.otc += [x for x in component.otc if x not in found.otc]
     return sorted(merged, key=lambda x: -x.float_cap)
+
+
+def size_bands(components: list[Component]) -> dict[str, str]:
+    """Each company's size band, by where it falls in the float cap counted from the largest."""
+    ranked = sorted(components, key=lambda x: -x.float_cap)
+    total = sum(x.float_cap for x in ranked)
+    bands: dict[str, str] = {}
+    counted = 0.0
+    for component in ranked:
+        # a company belongs to the band its middle falls in
+        position = (counted + component.float_cap / 2) / total
+        bands[component.ticker] = next(name for name, end in SIZE_BANDS if position <= end)
+        counted += component.float_cap
+    return bands
+
+
+def load_sectors(path: Path = STOCK_INFO_PATH) -> dict[str, str]:
+    return {row["ticker"]: row["sector"] for row in json.loads(path.read_text(encoding="utf-8")) if row.get("sector")}
+
+
+def us_slices(us: list[Component], sectors: dict[str, str], as_of: date) -> dict[str, dict]:
+    """The size and sector indexes, each a part of the US companies reweighted to sum to 1."""
+    bands = size_bands(us)
+    sector_of = {x.ticker: next((sectors[s] for s in x.symbols if s in sectors), None) for x in us}
+    documents = {stem: index_document(name, [x for x in us if bands[x.ticker] in wanted], as_of) for stem, (name, wanted) in SIZE_INDEXES.items()}
+    documents["small_cap_ex-real_estate"] = index_document("Small Cap ex-Real Estate", [x for x in us if bands[x.ticker] == "small" and sector_of[x.ticker] != "Real Estate"], as_of)
+    for sector, (stem, name) in SECTOR_INDEXES.items():
+        documents[stem] = index_document(name, [x for x in us if sector_of[x.ticker] == sector], as_of)
+    return documents
 
 
 def index_document(name: str, components: list[Component], as_of: date) -> dict:
@@ -447,10 +515,15 @@ def build(force: bool = False, show_comparison: bool = False, float_adjust: bool
         "eu_index": index_document("EU Index", europe, as_of),
         "world_ex_us": index_document("World ex-US Index", world_ex_us, as_of),
     }
+    sectors = load_sectors()
+    unclassified = sum(x.float_cap for x in us if not any(s in sectors for s in x.symbols)) / sum(x.float_cap for x in us)
+    print(f"US: {unclassified:.2%} of the float cap has no sector and is in no sector index")
+    documents.update(us_slices(us, sectors, as_of))
     if show_comparison:
         # against what is on disk, before it is replaced
         for stem, document in documents.items():
-            compare(document, index_dir / f"{stem}.json")
+            if (index_dir / f"{stem}.json").exists():
+                compare(document, index_dir / f"{stem}.json")
     for stem, document in documents.items():
         path = index_dir / f"{stem}.json"
         if not force:

@@ -16,8 +16,11 @@ from scripts.build_cap_indexes import (
     merge,
     parse_market_caps,
     share_classes,
+    size_bands,
     us_components,
+    us_slices,
 )
+from scripts.resolve_us_listings import find_aliases, match_receipts
 
 CSV = """"Rank","Name","Symbol","marketcap","price (USD)","country"
 "1","Alphabet (Google)","GOOG","3000","264.8","United States"
@@ -122,7 +125,7 @@ def test_check_against_saved_rejects_a_collapsed_rebuild(tmp_path):
         check_against_saved(index_document("Test", companies[:1], date(2026, 12, 11)), path)
 
 
-@pytest.mark.parametrize("name", ["total_market", "eu_index", "world_ex_us", "us_europe", "world"])
+@pytest.mark.parametrize("name", ["total_market", "eu_index", "world_ex_us", "us_europe", "world", "large_cap", "small_cap", "technology", "financials"])
 def test_cap_indexes_name_each_symbol_once(name):
     holdings = INDEXES[name].holdings
     # the weekly cleaner drops the odd untradable ticker from the three it builds
@@ -145,3 +148,74 @@ def test_natural_blends_hold_both_sides(name, low, high):
 def test_europe_is_all_reachable():
     # every European company can be bought through a US symbol
     assert all(any("." not in s for s in x.symbols) for x in INDEXES["eu_index"].holdings)
+
+
+def test_size_bands_cut_the_float_cap_where_crsp_did():
+    # float caps of 60, 9, 8, 7, 6, 5, 3, 1.5 and 0.5, largest first
+    components = [Component(t, t, cap) for t, cap in [("A", 60.0), ("B", 9.0), ("C", 8.0), ("D", 7.0), ("E", 6.0), ("F", 5.0), ("G", 3.0), ("H", 1.5), ("I", 0.5)]]
+    # a company is in the band its middle falls in: C spans 69-77% of the cap, so it is a mid cap
+    assert size_bands(components) == {"A": "mega", "B": "mega", "C": "mid", "D": "mid", "E": "small", "F": "small", "G": "small", "H": "micro", "I": "micro"}
+    # float, not whole cap, decides the order
+    components[0].float_factor = 0.01
+    assert size_bands(components)["A"] == "micro"
+
+
+def test_us_slices_reweight_each_part():
+    us = [Component("A", "A", 70.0), Component("B", "B", 15.0, listings=["B.A"]), Component("C", "C", 10.0), Component("D", "D", 5.0)]
+    documents = us_slices(us, {"A": "Information Technology", "B.A": "Real Estate", "C": "Real Estate"}, date(2026, 12, 11))
+    assert [x["ticker"] for x in documents["mega_cap"]["components"]] == ["A"]
+    assert [(x["ticker"], x["weight"]) for x in documents["total_market_ex-mega"]["components"]] == [("B", "0.500000000000"), ("C", "0.333333333333"), ("D", "0.166666666667")]
+    assert [x["ticker"] for x in documents["small_cap"]["components"]] == ["C", "D"]
+    assert [x["ticker"] for x in documents["small_cap_ex-real_estate"]["components"]] == ["D"]
+    # a company's sector is found under any of its share classes
+    assert [x["ticker"] for x in documents["real_estate_&_reits"]["components"]] == ["B", "C"]
+    assert documents["technology"]["name"] == "Technology" and documents["energy"]["components"] == []
+
+
+NOW = 1_800_000_000.0
+
+
+def receipt(name, market_cap, traded=NOW - 3600, volume=1000, price=10.0):
+    return {"longName": name, "marketCap": market_cap, "regularMarketTime": traded, "averageDailyVolume3Month": volume, "regularMarketPrice": price}
+
+
+def test_match_receipts_needs_the_name_the_cap_and_a_recent_trade():
+    unreachable = [
+        Component("CDI.PA", "Dior", 80e9),
+        Component("III.L", "3i", 40e9),
+        Component("OLD.L", "Old", 5e9),
+        Component("TWIN.DE", "Twin", 3e9),
+        Component("TWIN.MI", "Twin", 2e9),
+    ]
+    home = {
+        "CDI.PA": {"longName": "Christian Dior SE"},
+        "III.L": {"longName": "3i Group plc"},
+        "OLD.L": {"longName": "Old Company plc"},
+        "TWIN.DE": {"longName": "Twin AG"},
+        "TWIN.MI": {"longName": "Twin S.p.A."},
+    }
+    receipts = {
+        "CHDRY": receipt("Christian Dior SE", 82e9, volume=10),
+        "CHDRF": receipt("Christian Dior SE", 79e9, volume=5000),
+        # a namesake a tenth the size
+        "TGOPY": receipt("3i Group Limited", 4e9),
+        "OLDCY": receipt("Old Company plc", 5e9, traded=NOW - 30 * 86400),
+        "TWINY": receipt("Twin AG", 3e9),
+    }
+    rows, rejected = match_receipts(unreachable, home, receipts, exchange_listed={"CHDRY"}, now=NOW)
+    # the exchange-listed receipt leads, though the other trades more
+    assert rows == [{"ticker": "CDI.PA", "name": "Christian Dior SE", "listings": ["CHDRY", "CHDRF"]}]
+    assert rejected == {"shared name": 2, "not traded this week": 1, "no market cap": 0, "market cap differs": 1}
+
+
+def test_find_aliases_and_use_them():
+    known = [{"ticker": "GALP.LS", "name": "Galp Energia, SGPS, S.A.", "listings": ["GLPEY"]}]
+    unreachable = [Component("GZ5.F", "Galp Energia", 12e9)]
+    assert find_aliases(unreachable, {"GZ5.F": {"longName": "Galp Energia, SGPS, S.A."}}, known) == {"GZ5.F": "GALP.LS"}
+    # two listings claiming one company are both left alone
+    twice = unreachable + [Component("GALP.XX", "Galp", 1e9)]
+    assert find_aliases(twice, {"GZ5.F": {"longName": "Galp Energia, SGPS, S.A."}, "GALP.XX": {"longName": "Galp Energia SGPS SA"}}, known) == {}
+
+    known[0]["aliases"] = ["GZ5.F"]
+    reachable, _ = foreign_components([Company("GZ5.F", "Galp Energia", "Portugal", 12e9)], known, exchange_listed=set(), min_cap=0)
+    assert [(x.ticker, x.listings) for x in reachable] == [("GALP.LS", ["GLPEY"])]
