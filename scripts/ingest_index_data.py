@@ -348,6 +348,10 @@ def main() -> None:
         if snapshot.name == "Total Market":
             total_market = {h.ticker: h.weight for h in snapshot.components}
         validated = validate_snapshot(snapshot, provider, info_cache)
+        if snapshot.name == "Total Market":
+            # build_cap_indexes.py builds total_market.json from market caps; CRSP's
+            # list is still validated, for the ticker cache and the dropped report
+            continue
         write_snapshot(validated)
         print(
             f"Wrote {len(validated.components)} {validated.name} holdings "
