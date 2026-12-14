@@ -2,1063 +2,1063 @@
   "name": "Energy",
   "source": "company market caps from companiesmarketcap.com, floats from Yahoo",
   "weighting": "float-adjusted market cap",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "total_market_cap": 2837161224328,
   "components": [
     {
       "ticker": "XOM",
       "name": "Exxon Mobil",
-      "weight": "0.238345796125",
+      "weight": "0.238338918284",
       "market_cap": 622244593664,
       "float_factor": 0.9972
     },
     {
       "ticker": "CVX",
       "name": "Chevron",
-      "weight": "0.141655493436",
+      "weight": "0.141651405744",
       "market_cap": 387265298432,
       "float_factor": 0.9523
     },
     {
       "ticker": "COP",
       "name": "ConocoPhillips",
-      "weight": "0.058175189868",
+      "weight": "0.058173511132",
       "market_cap": 151776346112,
       "float_factor": 0.9979
     },
     {
       "ticker": "MPC",
       "name": "Marathon Petroleum",
-      "weight": "0.036243510886",
+      "weight": "0.036242465023",
       "market_cap": 94675263488,
       "float_factor": 0.9967
     },
     {
       "ticker": "VLO",
       "name": "Valero Energy",
-      "weight": "0.035399818724",
+      "weight": "0.035398797207",
       "market_cap": 92717907968,
       "float_factor": 0.994
     },
     {
       "ticker": "PSX",
       "name": "Phillips 66",
-      "weight": "0.035322707369",
+      "weight": "0.035321688077",
       "market_cap": 92220907520,
       "float_factor": 0.9972
     },
     {
       "ticker": "WMB",
       "name": "Williams Companies",
-      "weight": "0.032785284850",
+      "weight": "0.032798841475",
       "market_cap": 85813895168,
-      "float_factor": 0.9947
+      "float_factor": 0.9951
     },
     {
       "ticker": "EOG",
       "name": "EOG Resources",
-      "weight": "0.027762627524",
+      "weight": "0.027761826390",
       "market_cap": 72587788288,
       "float_factor": 0.9957
     },
     {
       "ticker": "SLB",
       "name": "SLB (Schlumberger)",
-      "weight": "0.024926464812",
+      "weight": "0.024925745520",
       "market_cap": 65107664896,
       "float_factor": 0.9967
     },
     {
       "ticker": "LNG",
       "name": "Cheniere Energy",
-      "weight": "0.024049449594",
+      "weight": "0.024048755610",
       "market_cap": 63141892096,
       "float_factor": 0.9916
     },
     {
       "ticker": "TRGP",
       "name": "Targa Resources",
-      "weight": "0.023585830336",
+      "weight": "0.023584910128",
       "market_cap": 62370541568,
       "float_factor": 0.9845
     },
     {
       "ticker": "KMI",
       "name": "Kinder Morgan",
-      "weight": "0.023124945466",
+      "weight": "0.023124809175",
       "market_cap": 69126004736,
-      "float_factor": 0.8709
+      "float_factor": 0.871
     },
     {
       "ticker": "ET",
       "name": "Energy Transfer LP",
-      "weight": "0.022218114359",
+      "weight": "0.022216977920",
       "market_cap": 64476405760,
       "float_factor": 0.8971
     },
     {
       "ticker": "OKE",
       "name": "Oneok",
-      "weight": "0.021066351072",
+      "weight": "0.021065743169",
       "market_cap": 54994194432,
       "float_factor": 0.9973
     },
     {
       "ticker": "EPD",
       "name": "Enterprise Products",
-      "weight": "0.019953065617",
+      "weight": "0.019952489840",
       "market_cap": 77680910336,
       "float_factor": 0.6687
     },
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "weight": "0.019167386251",
+      "weight": "0.019166833146",
       "market_cap": 50104725504,
       "float_factor": 0.9959
     },
     {
       "ticker": "DVN",
       "name": "Devon Energy",
-      "weight": "0.017754298705",
+      "weight": "0.017753786377",
       "market_cap": 46625710080,
       "float_factor": 0.9914
     },
     {
       "ticker": "BKR",
       "name": "Baker Hughes",
-      "weight": "0.017654997040",
+      "weight": "0.017653248948",
       "market_cap": 46068908032,
       "float_factor": 0.9977
     },
     {
       "ticker": "FANG",
       "name": "Diamondback Energy",
-      "weight": "0.013871966074",
+      "weight": "0.013871565776",
       "market_cap": 47469699072,
       "float_factor": 0.7608
     },
     {
       "ticker": "EQT",
       "name": "EQT Corporation",
-      "weight": "0.011682281838",
+      "weight": "0.011681944728",
       "market_cap": 30795798528,
       "float_factor": 0.9876
     },
     {
       "ticker": "HAL",
       "name": "Halliburton",
-      "weight": "0.008785409798",
+      "weight": "0.008785244661",
       "market_cap": 23010654208,
       "float_factor": 0.994
     },
     {
       "ticker": "MPLX",
       "name": "MPLX",
-      "weight": "0.007998731327",
+      "weight": "0.007998500511",
       "market_cap": 58016055296,
       "float_factor": 0.3589
     },
     {
       "ticker": "EXE",
       "name": "Expand Energy",
-      "weight": "0.007202436389",
+      "weight": "0.007202156174",
       "market_cap": 18848428032,
       "float_factor": 0.9948
     },
     {
       "ticker": "CQP",
       "name": "Cheniere Energy\nPartners",
-      "weight": "0.006298144191",
+      "weight": "0.006297962448",
       "market_cap": 28317374464,
       "float_factor": 0.579
     },
     {
       "ticker": "PR",
       "name": "Permian Resources",
-      "weight": "0.005925240446",
+      "weight": "0.005925069464",
       "market_cap": 16204182528,
       "float_factor": 0.952
     },
     {
       "ticker": "TPL",
       "name": "Texas Pacific Land Corporation",
-      "weight": "0.005776713064",
+      "weight": "0.005776546368",
       "market_cap": 17587853312,
       "float_factor": 0.8551
     },
     {
       "ticker": "OVV",
       "name": "Ovintiv",
-      "weight": "0.005701120913",
+      "weight": "0.005700956398",
       "market_cap": 14921358336,
       "float_factor": 0.9947
     },
     {
       "ticker": "DINO",
       "name": "HF Sinclair",
-      "weight": "0.005224954012",
+      "weight": "0.005224479398",
       "market_cap": 13880236032,
       "float_factor": 0.98
     },
     {
       "ticker": "APA",
       "name": "APA Corporation",
-      "weight": "0.005123469534",
+      "weight": "0.005123270122",
       "market_cap": 13423524864,
       "float_factor": 0.9937
     },
     {
       "ticker": "DTM",
       "name": "DT Midstream",
-      "weight": "0.004439120707",
+      "weight": "0.004438992609",
       "market_cap": 11637905408,
       "float_factor": 0.993
     },
     {
       "ticker": "RRC",
       "name": "Range Resources",
-      "weight": "0.004250152486",
+      "weight": "0.004250029841",
       "market_cap": 11273245696,
       "float_factor": 0.9815
     },
     {
       "ticker": "PAA",
       "name": "Plains All American Pipeline",
-      "weight": "0.004204040832",
+      "weight": "0.004203919518",
       "market_cap": 16643608576,
       "float_factor": 0.6576
     },
     {
       "ticker": "WES",
       "name": "Western Midstream",
-      "weight": "0.004129318372",
+      "weight": "0.004129199214",
       "market_cap": 16962726912,
       "float_factor": 0.6338
     },
     {
       "ticker": "AR",
       "name": "Antero Resources",
-      "weight": "0.003605765581",
+      "weight": "0.003605661531",
       "market_cap": 10390411264,
       "float_factor": 0.9035
     },
     {
       "ticker": "SUN",
       "name": "Sunoco",
-      "weight": "0.002690327850",
+      "weight": "0.002690250216",
       "market_cap": 12275168256,
       "float_factor": 0.5706
     },
     {
       "ticker": "VNOM",
       "name": "Viper Energy",
-      "weight": "0.002636966253",
+      "weight": "0.002636890159",
       "market_cap": 20374915072,
       "float_factor": 0.3369
     },
     {
       "ticker": "NFG",
       "name": "National Fuel Gas",
-      "weight": "0.002530744510",
+      "weight": "0.002530671481",
       "market_cap": 6688182784,
       "float_factor": 0.9851
     },
     {
       "ticker": "AM",
       "name": "Antero Midstream",
-      "weight": "0.002523615654",
+      "weight": "0.002523506423",
       "market_cap": 9479984128,
-      "float_factor": 0.6931
+      "float_factor": 0.693
     },
     {
       "ticker": "CHRD",
       "name": "Chord Energy",
-      "weight": "0.002311149029",
+      "weight": "0.002311059037",
       "market_cap": 6075647488,
       "float_factor": 0.9903
     },
     {
       "ticker": "SM",
       "name": "SM Energy",
-      "weight": "0.002281301106",
+      "weight": "0.002281235276",
       "market_cap": 6364322304,
       "float_factor": 0.9332
     },
     {
       "ticker": "PBF",
       "name": "PBF Energy",
-      "weight": "0.002276248822",
+      "weight": "0.002276183137",
       "market_cap": 6830605312,
       "float_factor": 0.8676
     },
     {
       "ticker": "NOV",
       "name": "NOV",
-      "weight": "0.002273747423",
+      "weight": "0.002273681811",
       "market_cap": 5953758720,
       "float_factor": 0.9943
     },
     {
       "ticker": "VG",
       "name": "Venture Global",
-      "weight": "0.002205637752",
+      "weight": "0.002205574105",
       "market_cap": 26812962816,
       "float_factor": 0.2142
     },
     {
       "ticker": "MGY",
       "name": "Magnolia Oil &amp; Gas",
-      "weight": "0.002142123083",
+      "weight": "0.002141996492",
       "market_cap": 5738426368,
-      "float_factor": 0.9719
+      "float_factor": 0.9718
     },
     {
       "ticker": "WFRD",
       "name": "Weatherford International",
-      "weight": "0.002029671379",
+      "weight": "0.002029612810",
       "market_cap": 5399036416,
       "float_factor": 0.9787
     },
     {
       "ticker": "MTDR",
       "name": "Matador Resources",
-      "weight": "0.001891757377",
+      "weight": "0.001891540762",
       "market_cap": 5272892928,
       "float_factor": 0.934
     },
     {
       "ticker": "PAGP",
       "name": "Plains GP",
-      "weight": "0.001860804100",
+      "weight": "0.001860750403",
       "market_cap": 5874246656,
       "float_factor": 0.8247
     },
     {
       "ticker": "CNX",
       "name": "CNX Resources",
-      "weight": "0.001776091236",
+      "weight": "0.001776039984",
       "market_cap": 4781562368,
       "float_factor": 0.967
     },
     {
       "ticker": "AROC",
       "name": "Archrock",
-      "weight": "0.001742961898",
+      "weight": "0.001742911602",
       "market_cap": 4666171392,
       "float_factor": 0.9725
     },
     {
       "ticker": "KGS",
       "name": "Kodiak Gas Services",
-      "weight": "0.001665238126",
+      "weight": "0.001664871645",
       "market_cap": 4363286528,
-      "float_factor": 0.9936
+      "float_factor": 0.9934
     },
     {
       "ticker": "SEI",
       "name": "Solaris Energy Infrastructure",
-      "weight": "0.001559308954",
+      "weight": "0.001559263958",
       "market_cap": 6100508160,
       "float_factor": 0.6654
     },
     {
       "ticker": "HESM",
       "name": "Hess Midstream",
-      "weight": "0.001441211635",
+      "weight": "0.001441170047",
       "market_cap": 6061643776,
       "float_factor": 0.619
     },
     {
       "ticker": "MUR",
       "name": "Murphy Oil",
-      "weight": "0.001429430899",
+      "weight": "0.001429389651",
       "market_cap": 3933512192,
       "float_factor": 0.9461
     },
     {
       "ticker": "KNTK",
       "name": "Kinetik",
-      "weight": "0.001406071231",
+      "weight": "0.001406030656",
       "market_cap": 9750013952,
       "float_factor": 0.3754
     },
     {
       "ticker": "CNR",
       "name": "Core Natural Resources",
-      "weight": "0.001376001249",
+      "weight": "0.001375961542",
       "market_cap": 3668296704,
       "float_factor": 0.9766
     },
     {
       "ticker": "PTEN",
       "name": "Patterson-UTI Energy",
-      "weight": "0.001326805408",
+      "weight": "0.001326767121",
       "market_cap": 3524800512,
       "float_factor": 0.98
     },
     {
       "ticker": "WHD",
       "name": "Cactus Inc",
-      "weight": "0.001303681126",
+      "weight": "0.001303643506",
       "market_cap": 4589921280,
       "float_factor": 0.7395
     },
     {
       "ticker": "CRC",
       "name": "California Resources Corporation",
-      "weight": "0.001261478210",
+      "weight": "0.001261441808",
       "market_cap": 3516907264,
       "float_factor": 0.9338
     },
     {
       "ticker": "TDW",
       "name": "Tidewater",
-      "weight": "0.001239127209",
+      "weight": "0.001239091452",
       "market_cap": 3488929536,
       "float_factor": 0.9246
     },
     {
       "ticker": "OII",
       "name": "Oceaneering International",
-      "weight": "0.001211843833",
+      "weight": "0.001211808863",
       "market_cap": 3205849856,
       "float_factor": 0.9841
     },
     {
       "ticker": "DK",
       "name": "Delek US",
-      "weight": "0.001207859125",
+      "weight": "0.001207824271",
       "market_cap": 3214974720,
       "float_factor": 0.9781
     },
     {
       "ticker": "HP",
       "name": "Helmerich &amp; Payne",
-      "weight": "0.001164616442",
+      "weight": "0.001164582836",
       "market_cap": 3159965696,
       "float_factor": 0.9595
     },
     {
       "ticker": "PARR",
       "name": "Par Pacific Holdings",
-      "weight": "0.001138277438",
+      "weight": "0.001138244592",
       "market_cap": 3047182848,
       "float_factor": 0.9725
     },
     {
       "ticker": "UEC",
       "name": "Uranium Energy",
-      "weight": "0.000966216941",
+      "weight": "0.000966130119",
       "market_cap": 2557568000,
       "float_factor": 0.9835
     },
     {
       "ticker": "USAC",
       "name": "USA Compression Partners",
-      "weight": "0.000861940835",
+      "weight": "0.000860410644",
       "market_cap": 3349681408,
-      "float_factor": 0.6699
+      "float_factor": 0.6687
     },
     {
       "ticker": "BSM",
       "name": "Black Stone Minerals",
-      "weight": "0.000827075272",
+      "weight": "0.000827179438",
       "market_cap": 2777846528,
-      "float_factor": 0.7752
+      "float_factor": 0.7753
     },
     {
       "ticker": "LB",
       "name": "LandBridge",
-      "weight": "0.000817242181",
+      "weight": "0.000817218598",
       "market_cap": 5573402624,
       "float_factor": 0.3818
     },
     {
       "ticker": "GPOR",
       "name": "Gulfport Energy",
-      "weight": "0.000803491071",
+      "weight": "0.000803467885",
       "market_cap": 2530664704,
       "float_factor": 0.8266
     },
     {
       "ticker": "NOG",
       "name": "Northern Oil and Gas",
-      "weight": "0.000767939608",
+      "weight": "0.000767917448",
       "market_cap": 2068172544,
       "float_factor": 0.9667
     },
     {
       "ticker": "TALO",
       "name": "Talos Energy",
-      "weight": "0.000757999387",
+      "weight": "0.000757977513",
       "market_cap": 2214977536,
       "float_factor": 0.8909
     },
     {
       "ticker": "WTTR",
       "name": "Select Water Solutions",
-      "weight": "0.000737985209",
+      "weight": "0.000737963913",
       "market_cap": 2232289536,
       "float_factor": 0.8607
     },
     {
       "ticker": "LBRT",
       "name": "Liberty Energy",
-      "weight": "0.000706652717",
+      "weight": "0.000706625104",
       "market_cap": 1879965312,
       "float_factor": 0.9786
     },
     {
       "ticker": "LPG",
       "name": "Dorian LPG",
-      "weight": "0.000682765780",
+      "weight": "0.000682746078",
       "market_cap": 2062237184,
       "float_factor": 0.862
     },
     {
       "ticker": "WKC",
       "name": "World Kinect",
-      "weight": "0.000666266556",
+      "weight": "0.000666247329",
       "market_cap": 1798491008,
       "float_factor": 0.9645
     },
     {
       "ticker": "CLMT",
       "name": "Calumet, Inc.",
-      "weight": "0.000652145647",
+      "weight": "0.000652145169",
       "market_cap": 2387305216,
       "float_factor": 0.7112
     },
     {
       "ticker": "BTU",
       "name": "Peabody Energy",
-      "weight": "0.000643810479",
+      "weight": "0.000643791901",
       "market_cap": 1833376000,
       "float_factor": 0.9142
     },
     {
       "ticker": "NGL",
       "name": "NGL Energy Partners",
-      "weight": "0.000639176878",
+      "weight": "0.000639158433",
       "market_cap": 1664064000,
       "float_factor": 1.0
     },
     {
       "ticker": "LEU",
       "name": "Centrus Energy",
-      "weight": "0.000540814833",
+      "weight": "0.000540799227",
       "market_cap": 1462672896,
       "float_factor": 0.9626
     },
     {
       "ticker": "UUUU",
       "name": "Energy Fuels",
-      "weight": "0.000535169146",
+      "weight": "0.000535105092",
       "market_cap": 1406236288,
-      "float_factor": 0.9908
+      "float_factor": 0.9907
     },
     {
       "ticker": "NESR",
       "name": "National Energy Services Reunited",
-      "weight": "0.000516474932",
+      "weight": "0.000516460028",
       "market_cap": 1858641920,
       "float_factor": 0.7234
     },
     {
       "ticker": "KRP",
       "name": "Kimbell Royalty Partners",
-      "weight": "0.000514547769",
+      "weight": "0.000514549205",
       "market_cap": 1976649984,
       "float_factor": 0.6777
     },
     {
       "ticker": "PBT",
       "name": "Permian Basin Royalty Trust",
-      "weight": "0.000495547171",
+      "weight": "0.000495532871",
       "market_cap": 1408422016,
       "float_factor": 0.916
     },
     {
       "ticker": "GEL",
       "name": "Genesis Energy  L.P.",
-      "weight": "0.000495086663",
+      "weight": "0.000495072377",
       "market_cap": 1454350336,
       "float_factor": 0.8863
     },
     {
       "ticker": "WBI",
       "name": "WaterBridge Infrastructure",
-      "weight": "0.000485433561",
+      "weight": "0.000485419553",
       "market_cap": 3283350784,
       "float_factor": 0.3849
     },
     {
       "ticker": "HOS",
       "name": "Hornbeck Offshore Services",
-      "weight": "0.000474900431",
+      "weight": "0.000474886727",
       "market_cap": 1236378752,
       "float_factor": 1.0
     },
     {
       "ticker": "DMLP",
       "name": "Dorchester Minerals",
-      "weight": "0.000459204046",
+      "weight": "0.000459190795",
       "market_cap": 1268100096,
       "float_factor": 0.9428
     },
     {
       "ticker": "DKL",
       "name": "Delek Logistics Partners",
-      "weight": "0.000453823044",
+      "weight": "0.000453809949",
       "market_cap": 2880173568,
       "float_factor": 0.4102
     },
     {
       "ticker": "XPRO",
       "name": "Expro Group",
-      "weight": "0.000430371602",
+      "weight": "0.000425303270",
       "market_cap": 1263261952,
-      "float_factor": 0.887
+      "float_factor": 0.8765
     },
     {
       "ticker": "GLP",
       "name": "Global Partners LP",
-      "weight": "0.000423438475",
+      "weight": "0.000423347692",
       "market_cap": 1363782912,
-      "float_factor": 0.8083
+      "float_factor": 0.8082
     },
     {
       "ticker": "INVX",
       "name": "Innovex International",
-      "weight": "0.000417152196",
+      "weight": "0.000417140159",
       "market_cap": 1482782080,
       "float_factor": 0.7324
     },
     {
       "ticker": "VTOL",
       "name": "Bristow Group",
-      "weight": "0.000399363673",
+      "weight": "0.000399487835",
       "market_cap": 1177555584,
-      "float_factor": 0.8829
+      "float_factor": 0.8832
     },
     {
       "ticker": "REX",
       "name": "REX American Resources",
-      "weight": "0.000399227334",
+      "weight": "0.000399215813",
       "market_cap": 1110720384,
       "float_factor": 0.9358
     },
     {
       "ticker": "CVI",
       "name": "CVR Energy",
-      "weight": "0.000377907553",
+      "weight": "0.000377896648",
       "market_cap": 3029330688,
       "float_factor": 0.3248
     },
     {
       "ticker": "KOS",
       "name": "Kosmos Energy",
-      "weight": "0.000317260034",
+      "weight": "0.000317250879",
       "market_cap": 845683008,
       "float_factor": 0.9767
     },
     {
       "ticker": "TH",
       "name": "Target Hospitality",
-      "weight": "0.000312533880",
+      "weight": "0.000312524861",
       "market_cap": 1091934336,
       "float_factor": 0.7452
     },
     {
       "ticker": "NEXT",
       "name": "NextDecade Corp",
-      "weight": "0.000290820162",
+      "weight": "0.000290811770",
       "market_cap": 1537548928,
       "float_factor": 0.4924
     },
     {
       "ticker": "FET",
       "name": "Forum Energy Technologies",
-      "weight": "0.000281921772",
+      "weight": "0.000281913637",
       "market_cap": 812496512,
       "float_factor": 0.9034
     },
     {
       "ticker": "TTI",
       "name": "Tetra Technologies",
-      "weight": "0.000271135585",
+      "weight": "0.000271127761",
       "market_cap": 748087104,
       "float_factor": 0.9436
     },
     {
       "ticker": "CRK",
       "name": "Comstock Resources",
-      "weight": "0.000256007196",
+      "weight": "0.000255964286",
       "market_cap": 3082943488,
       "float_factor": 0.2162
     },
     {
       "ticker": "REPX",
       "name": "Riley Exploration Permian",
-      "weight": "0.000253048758",
+      "weight": "0.000253041456",
       "market_cap": 779782656,
       "float_factor": 0.8448
     },
     {
       "ticker": "NPKI",
       "name": "NPK International",
-      "weight": "0.000251561720",
+      "weight": "0.000251554461",
       "market_cap": 689848064,
       "float_factor": 0.9494
     },
     {
       "ticker": "MNR",
       "name": "Mach Natural Resources LP",
-      "weight": "0.000228915778",
+      "weight": "0.000228909172",
       "market_cap": 1264336768,
       "float_factor": 0.4714
     },
     {
       "ticker": "PUMP",
       "name": "ProPetro",
-      "weight": "0.000224366744",
+      "weight": "0.000224357529",
       "market_cap": 713830144,
       "float_factor": 0.8183
     },
     {
       "ticker": "WHK",
       "name": "WhiteHawk Minerals Corp",
-      "weight": "0.000218657380",
+      "weight": "0.000218651070",
       "market_cap": 681393216,
       "float_factor": 0.8354
     },
     {
       "ticker": "NUAI",
       "name": "New Era Energy & Digital",
-      "weight": "0.000181604243",
+      "weight": "0.000181557893",
       "market_cap": 594608896,
-      "float_factor": 0.7951
+      "float_factor": 0.795
     },
     {
       "ticker": "TXO",
       "name": "TXO Partners, L.P.",
-      "weight": "0.000181251067",
+      "weight": "0.000180961690",
       "market_cap": 666465856,
-      "float_factor": 0.708
+      "float_factor": 0.7069
     },
     {
       "ticker": "AESI",
       "name": "Atlas Energy Solutions",
-      "weight": "0.000178320119",
+      "weight": "0.000178314973",
       "market_cap": 668876672,
       "float_factor": 0.6941
     },
     {
       "ticker": "EGY",
       "name": "Vaalco Energy",
-      "weight": "0.000173961358",
+      "weight": "0.000173956338",
       "market_cap": 468103392,
       "float_factor": 0.9675
     },
     {
       "ticker": "RES",
       "name": "RPC, Inc.",
-      "weight": "0.000166483628",
+      "weight": "0.000166478824",
       "market_cap": 1121162112,
       "float_factor": 0.3866
     },
     {
       "ticker": "VTS",
       "name": "Vitesse Energy",
-      "weight": "0.000154342836",
+      "weight": "0.000154338383",
       "market_cap": 535072800,
       "float_factor": 0.751
     },
     {
       "ticker": "SD",
       "name": "SandRidge Energy",
-      "weight": "0.000153709551",
+      "weight": "0.000153705116",
       "market_cap": 408921792,
       "float_factor": 0.9786
     },
     {
       "ticker": "GRNT",
       "name": "Granite Ridge Resources",
-      "weight": "0.000143216777",
+      "weight": "0.000143212644",
       "market_cap": 621480896,
       "float_factor": 0.6
     },
     {
       "ticker": "NGS",
       "name": "Natural Gas Services Group",
-      "weight": "0.000141070341",
+      "weight": "0.000141066270",
       "market_cap": 376454848,
       "float_factor": 0.9756
     },
     {
       "ticker": "STDN",
       "name": "Standard Nuclear",
-      "weight": "0.000140160671",
+      "weight": "0.000140156626",
       "market_cap": 1025896320,
       "float_factor": 0.3557
     },
     {
       "ticker": "OIS",
       "name": "Oil States International",
-      "weight": "0.000137078743",
+      "weight": "0.000137115043",
       "market_cap": 388154944,
-      "float_factor": 0.9194
+      "float_factor": 0.9197
     },
     {
       "ticker": "FTK",
       "name": "Flotek Industries",
-      "weight": "0.000133505917",
+      "weight": "0.000133502064",
       "market_cap": 825042944,
       "float_factor": 0.4213
     },
     {
       "ticker": "BKV",
       "name": "BKV Corporation",
-      "weight": "0.000131847506",
+      "weight": "0.000131438202",
       "market_cap": 1207468928,
-      "float_factor": 0.2843
+      "float_factor": 0.2834
     },
     {
       "ticker": "GEVO",
       "name": "Gevo",
-      "weight": "0.000129756317",
+      "weight": "0.000129752573",
       "market_cap": 366116832,
       "float_factor": 0.9227
     },
     {
       "ticker": "SGU",
       "name": "Star Group",
-      "weight": "0.000121169116",
+      "weight": "0.000121155914",
       "market_cap": 421154752,
       "float_factor": 0.749
     },
     {
       "ticker": "CAPL",
       "name": "CrossAmerica Partners",
-      "weight": "0.000117883041",
+      "weight": "0.000117879640",
       "market_cap": 640929024,
       "float_factor": 0.4788
     },
     {
       "ticker": "WTI",
       "name": "W&amp;T Offshore",
-      "weight": "0.000100329698",
+      "weight": "0.000100326803",
       "market_cap": 391885088,
       "float_factor": 0.6665
     },
     {
       "ticker": "NNE",
       "name": "NANO Nuclear Energy",
-      "weight": "0.000098980149",
+      "weight": "0.000098977293",
       "market_cap": 373549952,
       "float_factor": 0.6898
     },
     {
       "ticker": "CLNE",
       "name": "Clean Energy Fuels",
-      "weight": "0.000086366151",
+      "weight": "0.000086362567",
       "market_cap": 284440000,
       "float_factor": 0.7905
     },
     {
       "ticker": "REI",
       "name": "Ring Energy",
-      "weight": "0.000085804985",
+      "weight": "0.000085711069",
       "market_cap": 245428288,
-      "float_factor": 0.9102
+      "float_factor": 0.9092
     },
     {
       "ticker": "INR",
       "name": "Infinity Natural Resources",
-      "weight": "0.000085043640",
+      "weight": "0.000085041186",
       "market_cap": 1171356288,
       "float_factor": 0.189
     },
     {
       "ticker": "APC",
       "name": "ARKO Petroleum",
-      "weight": "0.000076116819",
+      "weight": "0.000076114623",
       "market_cap": 753512384,
       "float_factor": 0.263
     },
     {
       "ticker": "RNGR",
       "name": "Ranger Energy Services",
-      "weight": "0.000074712905",
+      "weight": "0.000074710749",
       "market_cap": 232769104,
       "float_factor": 0.8356
     },
     {
       "ticker": "ELMT",
       "name": "The Elmet Group",
-      "weight": "0.000072688290",
+      "weight": "0.000073178816",
       "market_cap": 541165632,
-      "float_factor": 0.3497
+      "float_factor": 0.3521
     },
     {
       "ticker": "BOOM",
       "name": "DMC Global",
-      "weight": "0.000056677648",
+      "weight": "0.000056676013",
       "market_cap": 164122176,
       "float_factor": 0.8991
     },
     {
       "ticker": "URG",
       "name": "Ur-Energy",
-      "weight": "0.000054465996",
+      "weight": "0.000054464424",
       "market_cap": 152000128,
       "float_factor": 0.9329
     },
     {
       "ticker": "PNRG",
       "name": "PrimeEnergy Resources",
-      "weight": "0.000054203454",
+      "weight": "0.000054201890",
       "market_cap": 365945280,
       "float_factor": 0.3856
     },
     {
       "ticker": "HPK",
       "name": "HighPeak Energy",
-      "weight": "0.000052602316",
+      "weight": "0.000052600798",
       "market_cap": 790872128,
       "float_factor": 0.1732
     },
     {
       "ticker": "HMH",
       "name": "HMH Holding",
-      "weight": "0.000052584430",
+      "weight": "0.000052582912",
       "market_cap": 136900848,
       "float_factor": 1.0
     },
     {
       "ticker": "FTW",
       "name": "Presidio Production Company",
-      "weight": "0.000045558310",
+      "weight": "0.000045556995",
       "market_cap": 319748448,
       "float_factor": 0.3709
     },
     {
       "ticker": "SND",
       "name": "Smart Sand",
-      "weight": "0.000042916580",
+      "weight": "0.000042915342",
       "market_cap": 179255680,
       "float_factor": 0.6233
     },
     {
       "ticker": "LTBR",
       "name": "Lightbridge Corporation",
-      "weight": "0.000042607542",
+      "weight": "0.000042606313",
       "market_cap": 127147064,
       "float_factor": 0.8724
     },
     {
       "ticker": "TUSK",
       "name": "Mammoth Energy Services",
-      "weight": "0.000042464342",
+      "weight": "0.000042463116",
       "market_cap": 147751680,
       "float_factor": 0.7482
     },
     {
       "ticker": "SMC",
       "name": "Summit Midstream",
-      "weight": "0.000039661107",
+      "weight": "0.000039659963",
       "market_cap": 685023104,
       "float_factor": 0.1507
     },
     {
       "ticker": "EROK",
       "name": "EagleRock Land",
-      "weight": "0.000039307329",
+      "weight": "0.000039306194",
       "market_cap": 611881344,
       "float_factor": 0.1672
     },
     {
       "ticker": "EPSN",
       "name": "Epsilon Energy",
-      "weight": "0.000037261827",
+      "weight": "0.000037243041",
       "market_cap": 158989840,
-      "float_factor": 0.6102
+      "float_factor": 0.6099
     },
     {
       "ticker": "AMPY",
       "name": "Amplify Energy",
-      "weight": "0.000035869349",
+      "weight": "0.000035854233",
       "market_cap": 126404704,
-      "float_factor": 0.7388
+      "float_factor": 0.7385
     },
     {
       "ticker": "ACDC",
       "name": "ProFrac",
-      "weight": "0.000035264507",
+      "weight": "0.000035263489",
       "market_cap": 543636416,
       "float_factor": 0.1689
     },
     {
       "ticker": "KGEI",
       "name": "Kolibri Global Energy",
-      "weight": "0.000030081084",
+      "weight": "0.000030080216",
       "market_cap": 150636768,
       "float_factor": 0.5199
     },
     {
+      "ticker": "OPAL",
+      "name": "OPAL Fuels",
+      "weight": "0.000029312823",
+      "market_cap": 139827824,
+      "float_factor": 0.5458
+    },
+    {
       "ticker": "GLND",
       "name": "Greenland Energy Company",
-      "weight": "0.000025076337",
+      "weight": "0.000025075613",
       "market_cap": 65284948,
       "float_factor": 1.0
     },
     {
       "ticker": "SOC",
       "name": "Sable Offshore",
-      "weight": "0.000020433784",
+      "weight": "0.000020432513",
       "market_cap": 88745192,
       "float_factor": 0.5994
     },
     {
       "ticker": "MMLP",
       "name": "Martin Midstream Partners",
-      "weight": "0.000016963681",
+      "weight": "0.000016963191",
       "market_cap": 65338228,
       "float_factor": 0.6759
     },
     {
       "ticker": "KLXE",
       "name": "KLX Energy Services",
-      "weight": "0.000013898895",
+      "weight": "0.000013277906",
       "market_cap": 87100560,
-      "float_factor": 0.4154
+      "float_factor": 0.3969
     },
     {
       "ticker": "DTI",
       "name": "Drilling Tools International",
-      "weight": "0.000011229638",
+      "weight": "0.000011229313",
       "market_cap": 57862848,
       "float_factor": 0.5053
     },
     {
       "ticker": "PED",
       "name": "PEDEVCO",
-      "weight": "0.000006204785",
+      "weight": "0.000006204606",
       "market_cap": 165239696,
       "float_factor": 0.0978
     },
     {
-      "ticker": "OPAL",
-      "name": "OPAL Fuels",
-      "weight": "0.000005104576",
-      "market_cap": 139827824,
-      "float_factor": 0.095
-    },
-    {
       "ticker": "SLNG",
       "name": "Stabilis Solutions",
-      "weight": "0.000004462663",
+      "weight": "0.000004462534",
       "market_cap": 65458976,
       "float_factor": 0.1775
     }
