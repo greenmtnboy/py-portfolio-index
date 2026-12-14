@@ -2,545 +2,531 @@
   "name": "Utilities",
   "source": "company market caps from companiesmarketcap.com, floats from Yahoo",
   "weighting": "float-adjusted market cap",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "total_market_cap": 1480116211272,
   "components": [
     {
       "ticker": "NEE",
       "name": "Nextera Energy",
-      "weight": "0.114885253425",
+      "weight": "0.114882247771",
       "market_cap": 167868383232,
       "float_factor": 0.9978
     },
     {
       "ticker": "SO",
       "name": "Southern Company",
-      "weight": "0.073683921215",
+      "weight": "0.073682731897",
       "market_cap": 107659214848,
       "float_factor": 0.9979
     },
     {
       "ticker": "DUK",
       "name": "Duke Energy",
-      "weight": "0.067646929246",
+      "weight": "0.067645159452",
       "market_cap": 98905997312,
       "float_factor": 0.9972
     },
     {
       "ticker": "CEG",
       "name": "Constellation Energy",
-      "weight": "0.054302413283",
+      "weight": "0.054300992611",
       "market_cap": 79438905344,
       "float_factor": 0.9966
     },
     {
       "ticker": "AEP",
       "name": "American Electric Power",
-      "weight": "0.045181615994",
+      "weight": "0.045183149091",
       "market_cap": 65980256256,
       "float_factor": 0.9984
     },
     {
       "ticker": "D",
       "name": "Dominion Energy",
-      "weight": "0.038362709229",
+      "weight": "0.038361321163",
       "market_cap": 56045953024,
       "float_factor": 0.998
     },
     {
       "ticker": "SRE",
       "name": "Sempra",
-      "weight": "0.034323799318",
+      "weight": "0.034322901331",
       "market_cap": 50144813056,
       "float_factor": 0.998
     },
     {
       "ticker": "XEL",
       "name": "Xcel Energy",
-      "weight": "0.033167018136",
+      "weight": "0.033166150413",
       "market_cap": 48467939328,
       "float_factor": 0.9977
     },
     {
       "ticker": "ETR",
       "name": "Entergy",
-      "weight": "0.032776477340",
+      "weight": "0.032775619834",
       "market_cap": 47992958976,
       "float_factor": 0.9957
     },
     {
       "ticker": "EXC",
       "name": "Exelon Corporation",
-      "weight": "0.030891873322",
+      "weight": "0.030891065122",
       "market_cap": 45121495040,
       "float_factor": 0.9982
     },
     {
       "ticker": "ED",
       "name": "Consolidated Edison",
-      "weight": "0.029631517781",
+      "weight": "0.029630742554",
       "market_cap": 43265204224,
       "float_factor": 0.9985
     },
     {
       "ticker": "VST",
       "name": "Vistra",
-      "weight": "0.027341042865",
+      "weight": "0.027340327563",
       "market_cap": 42577063936,
       "float_factor": 0.9362
     },
     {
       "ticker": "WEC",
       "name": "WEC Energy Group",
-      "weight": "0.025882769336",
+      "weight": "0.025882092185",
       "market_cap": 37850566656,
       "float_factor": 0.997
     },
     {
       "ticker": "PEG",
       "name": "PSEG",
-      "weight": "0.024524583259",
+      "weight": "0.024523941642",
       "market_cap": 35853230080,
       "float_factor": 0.9973
     },
     {
       "ticker": "AWK",
       "name": "American Water",
-      "weight": "0.021511706432",
+      "weight": "0.021511143638",
       "market_cap": 31436634112,
       "float_factor": 0.9977
     },
     {
       "ticker": "PCG",
       "name": "PG&amp;E Corporation",
-      "weight": "0.020462956106",
+      "weight": "0.020462420750",
       "market_cap": 29931020288,
       "float_factor": 0.9968
     },
     {
       "ticker": "AEE",
       "name": "Ameren",
-      "weight": "0.019865163027",
+      "weight": "0.019869240016",
       "market_cap": 29139363840,
-      "float_factor": 0.9939
+      "float_factor": 0.9942
     },
     {
       "ticker": "ATO",
       "name": "Atmos Energy",
-      "weight": "0.019111850466",
+      "weight": "0.019111542531",
       "market_cap": 28006465536,
       "float_factor": 0.9949
     },
     {
       "ticker": "DTE",
       "name": "DTE Energy",
-      "weight": "0.018769673640",
+      "weight": "0.018769182583",
       "market_cap": 27514994688,
       "float_factor": 0.9946
     },
     {
       "ticker": "CNP",
       "name": "CenterPoint Energy",
-      "weight": "0.017915766485",
+      "weight": "0.017915297768",
       "market_cap": 26210260992,
       "float_factor": 0.9966
     },
     {
       "ticker": "ES",
       "name": "Eversource Energy",
-      "weight": "0.017820212553",
+      "weight": "0.017819746336",
       "market_cap": 26005624832,
       "float_factor": 0.9991
     },
     {
       "ticker": "PPL",
       "name": "PPL",
-      "weight": "0.016870636194",
+      "weight": "0.016870194820",
       "market_cap": 24675074048,
       "float_factor": 0.9968
     },
     {
       "ticker": "FE",
       "name": "FirstEnergy",
-      "weight": "0.016794706271",
+      "weight": "0.016794266884",
       "market_cap": 26124568576,
       "float_factor": 0.9373
     },
     {
       "ticker": "EIX",
       "name": "Edison International",
-      "weight": "0.015954682361",
+      "weight": "0.015954264951",
       "market_cap": 23325802496,
       "float_factor": 0.9972
     },
     {
       "ticker": "CMS",
       "name": "CMS Energy",
-      "weight": "0.014787559481",
+      "weight": "0.014787321423",
       "market_cap": 21699758080,
       "float_factor": 0.9936
     },
     {
       "ticker": "NRG",
       "name": "NRG Energy",
-      "weight": "0.013876354939",
+      "weight": "0.013875991903",
       "market_cap": 20323758080,
       "float_factor": 0.9955
     },
     {
       "ticker": "NI",
       "name": "NiSource",
-      "weight": "0.013772100320",
+      "weight": "0.013771740011",
       "market_cap": 20155676672,
       "float_factor": 0.9962
     },
     {
       "ticker": "EVRG",
       "name": "Evergy",
-      "weight": "0.013035096210",
+      "weight": "0.013034755182",
       "market_cap": 19106787328,
       "float_factor": 0.9947
     },
     {
       "ticker": "LNT",
       "name": "Alliant Energy",
-      "weight": "0.012350974866",
+      "weight": "0.012362919363",
       "market_cap": 18067132416,
-      "float_factor": 0.9967
+      "float_factor": 0.9977
     },
     {
       "ticker": "WTRG",
       "name": "Essential Utilities",
-      "weight": "0.009318062034",
+      "weight": "0.009317818253",
       "market_cap": 13625772032,
       "float_factor": 0.997
     },
     {
       "ticker": "TLN",
       "name": "Talen Energy",
-      "weight": "0.008305698890",
+      "weight": "0.008305481595",
       "market_cap": 15697152000,
       "float_factor": 0.7714
     },
     {
       "ticker": "PNW",
       "name": "Pinnacle West Capital",
-      "weight": "0.008018047764",
+      "weight": "0.008017837994",
       "market_cap": 11750456320,
       "float_factor": 0.9949
     },
     {
-      "ticker": "AES",
-      "name": "AES",
-      "weight": "0.007313311458",
-      "market_cap": 10732012544,
-      "float_factor": 0.9935
-    },
-    {
       "ticker": "OGE",
       "name": "OGE Energy",
-      "weight": "0.006991867728",
+      "weight": "0.006991684805",
       "market_cap": 10249474048,
       "float_factor": 0.9946
     },
     {
       "ticker": "IDA",
       "name": "Idacorp",
-      "weight": "0.005402121664",
+      "weight": "0.005401980332",
       "market_cap": 7910930432,
       "float_factor": 0.9956
     },
     {
       "ticker": "UGI",
       "name": "UGI Corporation",
-      "weight": "0.004706236989",
+      "weight": "0.004706113863",
       "market_cap": 6876535296,
       "float_factor": 0.9978
     },
     {
-      "ticker": "BKH",
-      "name": "Black Hills",
-      "weight": "0.004528440713",
-      "market_cap": 6634699776,
-      "float_factor": 0.9951
-    },
-    {
       "ticker": "SWX",
       "name": "Southwest Gas",
-      "weight": "0.004102278858",
+      "weight": "0.004102171534",
       "market_cap": 6019803648,
       "float_factor": 0.9936
     },
     {
       "ticker": "TXNM",
       "name": "TXNM Energy",
-      "weight": "0.003826962439",
+      "weight": "0.003826862317",
       "market_cap": 6511736320,
       "float_factor": 0.8569
     },
     {
       "ticker": "NJR",
       "name": "New Jersey Resources",
-      "weight": "0.003725621503",
+      "weight": "0.003725524032",
       "market_cap": 5465935872,
       "float_factor": 0.9938
     },
     {
       "ticker": "POR",
       "name": "Portland General Electric",
-      "weight": "0.003572496987",
+      "weight": "0.003572403522",
       "market_cap": 5236919296,
       "float_factor": 0.9946
     },
     {
       "ticker": "OGS",
       "name": "ONE Gas",
-      "weight": "0.003560341719",
+      "weight": "0.003560248573",
       "market_cap": 5250457600,
       "float_factor": 0.9887
     },
     {
       "ticker": "ORA",
       "name": "Ormat Technologies",
-      "weight": "0.003427102316",
+      "weight": "0.003426119234",
       "market_cap": 5629393408,
-      "float_factor": 0.8876
+      "float_factor": 0.8874
     },
     {
       "ticker": "SR",
       "name": "Spire Inc.",
-      "weight": "0.003241378393",
+      "weight": "0.003241293591",
       "market_cap": 4744806400,
       "float_factor": 0.996
     },
     {
       "ticker": "BEPC",
       "name": "Brookfield Renewable",
-      "weight": "0.003166511500",
+      "weight": "0.003166428657",
       "market_cap": 6239458816,
       "float_factor": 0.7399
     },
     {
       "ticker": "MDU",
       "name": "MDU Resources",
-      "weight": "0.002550864644",
+      "weight": "0.002550797907",
       "market_cap": 3741039872,
       "float_factor": 0.9941
     },
     {
       "ticker": "CWEN",
       "name": "Clearway Energy",
-      "weight": "0.002542519057",
+      "weight": "0.002542452539",
       "market_cap": 3730977024,
       "float_factor": 0.9936
     },
     {
       "ticker": "AWR",
       "name": "American States Water",
-      "weight": "0.002474202346",
+      "weight": "0.002474137615",
       "market_cap": 3654820864,
       "float_factor": 0.987
     },
     {
       "ticker": "CPK",
       "name": "Chesapeake Utilities",
-      "weight": "0.002249880223",
+      "weight": "0.002249821361",
       "market_cap": 3313320960,
       "float_factor": 0.99
     },
     {
       "ticker": "CWT",
       "name": "California Water Service Group",
-      "weight": "0.002150453953",
+      "weight": "0.002150397693",
       "market_cap": 3166483456,
       "float_factor": 0.9902
     },
     {
       "ticker": "OKLO",
       "name": "Oklo",
-      "weight": "0.002149689168",
+      "weight": "0.002148782994",
       "market_cap": 3540600320,
-      "float_factor": 0.8852
+      "float_factor": 0.8849
     },
     {
       "ticker": "AVA",
       "name": "Avista",
-      "weight": "0.002115185364",
+      "weight": "0.002118722061",
       "market_cap": 3117416704,
-      "float_factor": 0.9892
+      "float_factor": 0.9909
     },
     {
       "ticker": "OTTR",
       "name": "Otter Tail",
-      "weight": "0.002053340194",
+      "weight": "0.002053286474",
       "market_cap": 3057389824,
       "float_factor": 0.9792
     },
     {
       "ticker": "MGEE",
       "name": "MGE Energy",
-      "weight": "0.001982156912",
+      "weight": "0.001982105055",
       "market_cap": 2902198528,
       "float_factor": 0.9958
     },
     {
       "ticker": "HTO",
       "name": "H2O America",
-      "weight": "0.001723705496",
+      "weight": "0.001723660400",
       "market_cap": 2827144192,
       "float_factor": 0.8889
     },
     {
       "ticker": "FRVO",
       "name": "Fervo Energy Company",
-      "weight": "0.001523072573",
+      "weight": "0.001523032726",
       "market_cap": 3560901632,
       "float_factor": 0.6236
     },
     {
       "ticker": "NWN",
       "name": "NW Natural Holdings",
-      "weight": "0.001433784663",
+      "weight": "0.001433747152",
       "market_cap": 2106379008,
       "float_factor": 0.9924
     },
     {
       "ticker": "HE",
       "name": "Hawaiian Electric Industries",
-      "weight": "0.000904026677",
+      "weight": "0.000903957655",
       "market_cap": 1323096448,
-      "float_factor": 0.9962
+      "float_factor": 0.9961
     },
     {
       "ticker": "EE",
       "name": "Excelerate Energy",
-      "weight": "0.000784200939",
+      "weight": "0.000784180422",
       "market_cap": 4247703040,
       "float_factor": 0.2692
     },
     {
       "ticker": "SPH",
       "name": "Suburban Propane Partners",
-      "weight": "0.000755695478",
+      "weight": "0.000755675708",
       "market_cap": 1141184768,
       "float_factor": 0.9655
     },
     {
       "ticker": "MSEX",
       "name": "Middlesex Water Company",
-      "weight": "0.000753746530",
+      "weight": "0.000753726810",
       "market_cap": 1127694592,
       "float_factor": 0.9745
     },
     {
       "ticker": "UTL",
       "name": "Unitil Corporation",
-      "weight": "0.000670783559",
+      "weight": "0.000670766010",
       "market_cap": 1000563776,
       "float_factor": 0.9774
     },
     {
       "ticker": "YORW",
       "name": "York Water",
-      "weight": "0.000327362070",
+      "weight": "0.000327353506",
       "market_cap": 513224288,
       "float_factor": 0.93
     },
     {
       "ticker": "FLNC",
       "name": "Fluence Energy",
-      "weight": "0.000305789512",
+      "weight": "0.000305771684",
       "market_cap": 973974464,
       "float_factor": 0.4577
     },
     {
       "ticker": "XIFR",
       "name": "XPLR Infrastructure",
-      "weight": "0.000301972767",
+      "weight": "0.000301964867",
       "market_cap": 510015776,
       "float_factor": 0.8633
     },
     {
       "ticker": "NRGV",
       "name": "Energy Vault",
-      "weight": "0.000293486850",
+      "weight": "0.000294252440",
       "market_cap": 529315680,
-      "float_factor": 0.8084
+      "float_factor": 0.8105
     },
     {
       "ticker": "GNE",
       "name": "Genie Energy",
-      "weight": "0.000261619380",
+      "weight": "0.000261612536",
       "market_cap": 490007584,
       "float_factor": 0.7784
     },
     {
       "ticker": "ARTNA",
       "name": "Artesian Resources",
-      "weight": "0.000205141555",
+      "weight": "0.000205181553",
       "market_cap": 330704992,
-      "float_factor": 0.9044
+      "float_factor": 0.9046
     },
     {
       "ticker": "RGCO",
       "name": "RGC Resources",
-      "weight": "0.000144656120",
+      "weight": "0.000147920562",
       "market_cap": 264877616,
-      "float_factor": 0.7962
+      "float_factor": 0.8142
     },
     {
       "ticker": "CDZI",
       "name": "Cadiz Inc.",
-      "weight": "0.000129804282",
+      "weight": "0.000129808394",
       "market_cap": 273699744,
       "float_factor": 0.6915
     },
     {
       "ticker": "PCYO",
       "name": "Pure Cycle (water)",
-      "weight": "0.000128790973",
+      "weight": "0.000128787603",
       "market_cap": 220787136,
       "float_factor": 0.8505
     },
     {
       "ticker": "DGXX",
       "name": "DigiPowerX",
-      "weight": "0.000123852958",
+      "weight": "0.000123849718",
       "market_cap": 195702048,
       "float_factor": 0.9227
     },
     {
       "ticker": "FISN",
       "name": "Deep Fission, Inc.",
-      "weight": "0.000111619095",
+      "weight": "0.000111616175",
       "market_cap": 300438880,
       "float_factor": 0.5417
     },
     {
       "ticker": "GWRS",
       "name": "Global Water Resources",
-      "weight": "0.000061065211",
+      "weight": "0.000061063613",
       "market_cap": 191586224,
       "float_factor": 0.4647
     },
     {
       "ticker": "NFE",
       "name": "New Fortress Energy",
-      "weight": "0.000039333356",
+      "weight": "0.000039332327",
       "market_cap": 74099856,
       "float_factor": 0.7739
     },
     {
       "ticker": "MNTK",
       "name": "Montauk Renewables",
-      "weight": "0.000035837277",
+      "weight": "0.000035836340",
       "market_cap": 113146968,
       "float_factor": 0.4618
     },
     {
       "ticker": "VGAS",
       "name": "Verde Clean Fuels",
-      "weight": "0.000004516763",
+      "weight": "0.000004516645",
       "market_cap": 105267904,
       "float_factor": 0.0626
     }

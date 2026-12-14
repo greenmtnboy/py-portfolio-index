@@ -2,636 +2,629 @@
   "name": "Healthcare",
   "source": "company market caps from companiesmarketcap.com, floats from Yahoo",
   "weighting": "float-adjusted market cap",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "total_market_cap": 7869436938276,
   "components": [
     {
       "ticker": "LLY",
       "name": "Eli Lilly",
-      "weight": "0.162521830859",
+      "weight": "0.162537783789",
       "market_cap": 1224649736192,
-      "float_factor": 0.9975
+      "float_factor": 0.9974
     },
     {
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
-      "weight": "0.082658080654",
+      "weight": "0.082667023090",
       "market_cap": 622241579008,
       "float_factor": 0.9984
     },
     {
       "ticker": "ABBV",
       "name": "AbbVie",
-      "weight": "0.068264699416",
+      "weight": "0.068272084691",
       "market_cap": 513987444736,
       "float_factor": 0.9983
     },
     {
       "ticker": "MRK",
       "name": "Merck",
-      "weight": "0.045572377865",
+      "weight": "0.045577308152",
       "market_cap": 343088234496,
       "float_factor": 0.9984
     },
     {
       "ticker": "UNH",
       "name": "UnitedHealth",
-      "weight": "0.040615732127",
+      "weight": "0.040620126175",
       "market_cap": 306161975296,
       "float_factor": 0.9971
     },
     {
       "ticker": "AMGN",
       "name": "Amgen",
-      "weight": "0.033899113349",
+      "weight": "0.033902780753",
       "market_cap": 255483314176,
       "float_factor": 0.9973
     },
     {
       "ticker": "TMO",
       "name": "Thermo Fisher Scientific",
-      "weight": "0.033015240271",
+      "weight": "0.033019473983",
       "market_cap": 248742133760,
       "float_factor": 0.9976
     },
     {
       "ticker": "GILD",
       "name": "Gilead Sciences",
-      "weight": "0.027375545620",
+      "weight": "0.027379330306",
       "market_cap": 206181466112,
       "float_factor": 0.998
     },
     {
       "ticker": "ABT",
       "name": "Abbott Laboratories",
-      "weight": "0.023847115432",
+      "weight": "0.023849695353",
       "market_cap": 180295122944,
       "float_factor": 0.9941
     },
     {
       "ticker": "PFE",
       "name": "Pfizer",
-      "weight": "0.021070212512",
+      "weight": "0.021072492011",
       "market_cap": 158569938944,
       "float_factor": 0.9987
     },
     {
       "ticker": "DHR",
       "name": "Danaher",
-      "weight": "0.018531674368",
+      "weight": "0.018533679234",
       "market_cap": 156444147712,
       "float_factor": 0.8903
     },
     {
       "ticker": "ISRG",
       "name": "Intuitive Surgical",
-      "weight": "0.018462615562",
+      "weight": "0.018464612956",
       "market_cap": 139583029248,
       "float_factor": 0.9942
     },
     {
       "ticker": "VRTX",
       "name": "Vertex Pharmaceuticals",
-      "weight": "0.017535499432",
+      "weight": "0.017537396525",
       "market_cap": 132189478912,
       "float_factor": 0.997
     },
     {
       "ticker": "MCK",
       "name": "McKesson",
-      "weight": "0.016425289432",
+      "weight": "0.016427066416",
       "market_cap": 123654086656,
       "float_factor": 0.9984
     },
     {
       "ticker": "BMY",
       "name": "Bristol-Myers Squibb",
-      "weight": "0.016264769169",
+      "weight": "0.016266528787",
       "market_cap": 122440744960,
       "float_factor": 0.9984
     },
     {
       "ticker": "SYK",
       "name": "Stryker Corporation",
-      "weight": "0.014634133825",
+      "weight": "0.014635717031",
       "market_cap": 114439520256,
       "float_factor": 0.9611
     },
     {
       "ticker": "CVS",
       "name": "CVS Health",
-      "weight": "0.013618338062",
+      "weight": "0.013619811374",
       "market_cap": 102562652160,
       "float_factor": 0.998
     },
     {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "weight": "0.013337023686",
+      "weight": "0.013336798386",
       "market_cap": 107699560448,
-      "float_factor": 0.9308
+      "float_factor": 0.9306
     },
     {
       "ticker": "MRNA",
       "name": "Moderna",
-      "weight": "0.011803982333",
+      "weight": "0.011805259357",
       "market_cap": 95130435584,
       "float_factor": 0.9326
     },
     {
       "ticker": "ELV",
       "name": "Elevance Health",
-      "weight": "0.010603059404",
+      "weight": "0.010604206505",
       "market_cap": 79871541248,
       "float_factor": 0.9978
     },
     {
       "ticker": "CI",
       "name": "The Cigna Group",
-      "weight": "0.009033827915",
+      "weight": "0.009034805248",
       "market_cap": 68233990144,
       "float_factor": 0.9951
     },
     {
       "ticker": "HCA",
       "name": "HCA Healthcare",
-      "weight": "0.008768841834",
+      "weight": "0.008769790498",
       "market_cap": 100539957248,
       "float_factor": 0.6555
     },
     {
       "ticker": "COR",
       "name": "Cencora",
-      "weight": "0.008650907395",
+      "weight": "0.008651843301",
       "market_cap": 68864172032,
       "float_factor": 0.9442
     },
     {
       "ticker": "BSX",
       "name": "Boston Scientific",
-      "weight": "0.008452662058",
+      "weight": "0.008453491730",
       "market_cap": 63718842368,
       "float_factor": 0.9971
     },
     {
       "ticker": "CAH",
       "name": "Cardinal Health",
-      "weight": "0.008202354555",
+      "weight": "0.008203241933",
       "market_cap": 61780516864,
       "float_factor": 0.9979
     },
     {
       "ticker": "EW",
       "name": "Edwards Lifesciences",
-      "weight": "0.008072392431",
+      "weight": "0.008073670603",
       "market_cap": 60852252672,
       "float_factor": 0.9971
     },
     {
       "ticker": "BDX",
       "name": "Becton Dickinson",
-      "weight": "0.007542888375",
+      "weight": "0.007543704409",
       "market_cap": 56858398720,
       "float_factor": 0.9971
     },
     {
       "ticker": "IDXX",
       "name": "IDEXX Laboratories",
-      "weight": "0.007423009077",
+      "weight": "0.007423812142",
       "market_cap": 55983943680,
       "float_factor": 0.9966
     },
     {
       "ticker": "HUM",
       "name": "Humana",
-      "weight": "0.006614896903",
+      "weight": "0.006615612541",
       "market_cap": 49815224320,
       "float_factor": 0.9981
     },
     {
       "ticker": "A",
       "name": "Agilent Technologies",
-      "weight": "0.006583921098",
+      "weight": "0.006584633385",
       "market_cap": 49642139648,
       "float_factor": 0.9968
     },
     {
       "ticker": "WAT",
       "name": "Waters Corporation",
-      "weight": "0.006014342497",
+      "weight": "0.006014993164",
       "market_cap": 45288054784,
       "float_factor": 0.9982
     },
     {
       "ticker": "BIIB",
       "name": "Biogen",
-      "weight": "0.005914858201",
+      "weight": "0.005915498105",
       "market_cap": 44618055680,
       "float_factor": 0.9964
     },
     {
       "ticker": "NTRA",
       "name": "Natera",
-      "weight": "0.005331780543",
+      "weight": "0.005332357366",
       "market_cap": 41203036160,
       "float_factor": 0.9726
     },
     {
       "ticker": "IQV",
       "name": "IQVIA",
-      "weight": "0.005323088433",
+      "weight": "0.005323664315",
       "market_cap": 42145951744,
       "float_factor": 0.9493
     },
     {
       "ticker": "VEEV",
       "name": "Veeva Systems",
-      "weight": "0.005285383055",
+      "weight": "0.005285954859",
       "market_cap": 43336552448,
       "float_factor": 0.9167
     },
     {
       "ticker": "INSM",
       "name": "Insmed",
-      "weight": "0.004934325755",
+      "weight": "0.004934859580",
       "market_cap": 37377404928,
       "float_factor": 0.9922
     },
     {
       "ticker": "ONC",
       "name": "BeOne Medicines",
-      "weight": "0.004825701092",
+      "weight": "0.004826223165",
       "market_cap": 50921984000,
       "float_factor": 0.7123
     },
     {
       "ticker": "RVMD",
       "name": "Revolution Medicines",
-      "weight": "0.004715633555",
+      "weight": "0.004716143720",
       "market_cap": 38688206848,
       "float_factor": 0.9161
     },
     {
       "ticker": "GEHC",
       "name": "GE HealthCare Technologies",
-      "weight": "0.004701602924",
+      "weight": "0.004702111571",
       "market_cap": 35452129280,
       "float_factor": 0.9968
     },
     {
       "ticker": "RMD",
       "name": "ResMed",
-      "weight": "0.004410049756",
+      "weight": "0.004410526861",
       "market_cap": 33355417600,
       "float_factor": 0.9937
     },
     {
       "ticker": "MTD",
       "name": "Mettler Toledo",
-      "weight": "0.004393629842",
+      "weight": "0.004394105170",
       "market_cap": 33206831104,
       "float_factor": 0.9945
     },
     {
       "ticker": "ZTS",
       "name": "Zoetis",
-      "weight": "0.004391341878",
+      "weight": "0.004391816959",
       "market_cap": 33074135040,
       "float_factor": 0.9979
     },
     {
       "ticker": "LH",
       "name": "LabCorp",
-      "weight": "0.004063927494",
+      "weight": "0.004064367154",
       "market_cap": 30688729088,
       "float_factor": 0.9953
     },
     {
       "ticker": "ILMN",
       "name": "Illumina",
-      "weight": "0.003984028409",
+      "weight": "0.003984459424",
       "market_cap": 30035879936,
       "float_factor": 0.997
     },
     {
       "ticker": "DGX",
       "name": "Quest Diagnostics",
-      "weight": "0.003851086365",
+      "weight": "0.003851502998",
       "market_cap": 29093443584,
       "float_factor": 0.9949
     },
     {
       "ticker": "DXCM",
       "name": "DexCom",
-      "weight": "0.003838659770",
+      "weight": "0.003839075059",
       "market_cap": 28955908096,
       "float_factor": 0.9964
     },
     {
       "ticker": "CNC",
       "name": "Centene",
-      "weight": "0.003743704566",
+      "weight": "0.003744109582",
       "market_cap": 30144690176,
       "float_factor": 0.9334
     },
     {
       "ticker": "WST",
       "name": "West Pharmaceutical Services",
-      "weight": "0.003372241842",
+      "weight": "0.003372606671",
       "market_cap": 25532164096,
       "float_factor": 0.9927
     },
     {
       "ticker": "ALNY",
       "name": "Alnylam Pharmaceuticals",
-      "weight": "0.003039646020",
+      "weight": "0.003039974867",
       "market_cap": 22897969152,
       "float_factor": 0.9977
     },
     {
       "ticker": "THC",
       "name": "Tenet Healthcare",
-      "weight": "0.002969633212",
+      "weight": "0.002969954485",
       "market_cap": 22552053760,
       "float_factor": 0.9897
     },
     {
       "ticker": "VTRS",
       "name": "Viatris",
-      "weight": "0.002910751711",
+      "weight": "0.002911066613",
       "market_cap": 22011932672,
       "float_factor": 0.9939
     },
     {
       "ticker": "GH",
       "name": "Guardant Health",
-      "weight": "0.002816140340",
+      "weight": "0.002816445006",
       "market_cap": 21920385024,
       "float_factor": 0.9656
     },
     {
       "ticker": "UTHR",
       "name": "United Therapeutics",
-      "weight": "0.002797478985",
+      "weight": "0.002797781633",
       "market_cap": 22996633600,
       "float_factor": 0.9143
     },
     {
       "ticker": "ZBH",
       "name": "Zimmer Biomet",
-      "weight": "0.002678381103",
+      "weight": "0.002678670866",
       "market_cap": 20191498240,
       "float_factor": 0.997
     },
     {
       "ticker": "INCY",
       "name": "Incyte",
-      "weight": "0.002663142334",
+      "weight": "0.002663430448",
       "market_cap": 23762792448,
       "float_factor": 0.8423
     },
     {
       "ticker": "MDLN",
       "name": "Medline",
-      "weight": "0.002602383926",
+      "weight": "0.002602665467",
       "market_cap": 52646580224,
       "float_factor": 0.3715
     },
     {
       "ticker": "NBIX",
       "name": "Neurocrine Biosciences",
-      "weight": "0.002215160781",
+      "weight": "0.002215400430",
       "market_cap": 16867074048,
       "float_factor": 0.9871
     },
     {
       "ticker": "RVTY",
       "name": "Revvity",
-      "weight": "0.002180726489",
+      "weight": "0.002180962412",
       "market_cap": 16474532864,
       "float_factor": 0.9949
     },
     {
       "ticker": "CRL",
       "name": "Charles River Laboratories",
-      "weight": "0.002061200768",
+      "weight": "0.002061423761",
       "market_cap": 15655115776,
       "float_factor": 0.9896
     },
     {
       "ticker": "BBIO",
       "name": "BridgeBio Pharma",
-      "weight": "0.001949453337",
+      "weight": "0.001949664240",
       "market_cap": 17504798720,
       "float_factor": 0.837
     },
     {
       "ticker": "GKOS",
       "name": "Glaukos",
-      "weight": "0.001940413012",
+      "weight": "0.001942697696",
       "market_cap": 15145520128,
-      "float_factor": 0.963
+      "float_factor": 0.964
     },
     {
       "ticker": "EXEL",
       "name": "Exelixis",
-      "weight": "0.001891808605",
+      "weight": "0.001892013272",
       "market_cap": 16539058176,
       "float_factor": 0.8597
     },
     {
       "ticker": "ELAN",
       "name": "Elanco",
-      "weight": "0.001853903643",
+      "weight": "0.001854104209",
       "market_cap": 14050139136,
       "float_factor": 0.9917
     },
     {
       "ticker": "MEDP",
       "name": "Medpace",
-      "weight": "0.001814639425",
+      "weight": "0.001814835744",
       "market_cap": 16783291392,
       "float_factor": 0.8127
     },
     {
       "ticker": "BAX",
       "name": "Baxter",
-      "weight": "0.001755145245",
+      "weight": "0.001755335127",
       "market_cap": 13238940672,
       "float_factor": 0.9964
     },
     {
       "ticker": "BMRN",
       "name": "BioMarin Pharmaceutical",
-      "weight": "0.001744989423",
+      "weight": "0.001745178206",
       "market_cap": 13188673536,
       "float_factor": 0.9945
     },
     {
       "ticker": "EHC",
       "name": "Encompass Health",
-      "weight": "0.001707151535",
+      "weight": "0.001707336224",
       "market_cap": 12954279936,
       "float_factor": 0.9905
     },
     {
       "ticker": "PEN",
       "name": "Penumbra",
-      "weight": "0.001647714739",
+      "weight": "0.001647892998",
       "market_cap": 12744641536,
       "float_factor": 0.9717
     },
     {
       "ticker": "SOLV",
       "name": "Solventum",
-      "weight": "0.001597471637",
+      "weight": "0.001597644461",
       "market_cap": 14216894464,
       "float_factor": 0.8445
     },
     {
       "ticker": "BTSG",
       "name": "BrightSpring Health Services",
-      "weight": "0.001566527026",
+      "weight": "0.001566696502",
       "market_cap": 13168801792,
       "float_factor": 0.8941
     },
     {
-      "ticker": "TECH",
-      "name": "Bio-Techne",
-      "weight": "0.001523644798",
-      "market_cap": 11466051584,
-      "float_factor": 0.9988
-    },
-    {
       "ticker": "COO",
       "name": "Cooper Companies",
-      "weight": "0.001521067892",
+      "weight": "0.001525687845",
       "market_cap": 11550032896,
-      "float_factor": 0.9898
+      "float_factor": 0.9927
     },
     {
       "ticker": "HALO",
       "name": "Halozyme Therapeutics",
-      "weight": "0.001503218526",
+      "weight": "0.001503518015",
       "market_cap": 11428362240,
-      "float_factor": 0.9886
+      "float_factor": 0.9887
     },
     {
       "ticker": "ENSG",
       "name": "The Ensign Group",
-      "weight": "0.001454217622",
+      "weight": "0.001454374948",
       "market_cap": 11445855232,
       "float_factor": 0.9549
     },
     {
       "ticker": "RGEN",
       "name": "Repligen",
-      "weight": "0.001390761828",
+      "weight": "0.001390912289",
       "market_cap": 10961003520,
       "float_factor": 0.9537
     },
     {
       "ticker": "KYMR",
       "name": "Kymera Therapeutics",
-      "weight": "0.001363758482",
+      "weight": "0.001363906021",
       "market_cap": 15114467328,
       "float_factor": 0.6782
     },
     {
       "ticker": "MOH",
       "name": "Molina Healthcare",
-      "weight": "0.001338990767",
+      "weight": "0.001339135627",
       "market_cap": 10953125888,
       "float_factor": 0.9188
     },
     {
       "ticker": "ALGN",
       "name": "Align Technology",
-      "weight": "0.001304171176",
+      "weight": "0.001304312269",
       "market_cap": 10406004736,
       "float_factor": 0.942
     },
     {
       "ticker": "PRAX",
       "name": "Praxis Precision Medicines",
-      "weight": "0.001235802012",
+      "weight": "0.001235935708",
       "market_cap": 10766379008,
       "float_factor": 0.8627
     },
     {
       "ticker": "SYRE",
       "name": "Spyre Therapeutics",
-      "weight": "0.001232665257",
+      "weight": "0.001232798614",
       "market_cap": 9508315136,
       "float_factor": 0.9744
     },
     {
       "ticker": "AVTR",
       "name": "Avantor",
-      "weight": "0.001176512108",
+      "weight": "0.001176252477",
       "market_cap": 9086827520,
-      "float_factor": 0.9731
+      "float_factor": 0.9728
     },
     {
       "ticker": "TGTX",
       "name": "TG Therapeutics",
-      "weight": "0.001149535630",
+      "weight": "0.001149659993",
       "market_cap": 9779263488,
       "float_factor": 0.8835
     },
     {
       "ticker": "GMED",
       "name": "Globus Medical",
-      "weight": "0.001134616175",
+      "weight": "0.001134738925",
       "market_cap": 10351338496,
       "float_factor": 0.8238
     },
     {
       "ticker": "UHS",
       "name": "Universal Health Services",
-      "weight": "0.001123442897",
+      "weight": "0.001123564438",
       "market_cap": 10263229440,
       "float_factor": 0.8227
     },
     {
       "ticker": "KRYS",
       "name": "Krystal Biotech",
-      "weight": "0.001111240664",
+      "weight": "0.001111360885",
       "market_cap": 10461504512,
       "float_factor": 0.7984
     },
     {
       "ticker": "PODD",
       "name": "Insulet",
-      "weight": "0.001070167330",
+      "weight": "0.001070283107",
       "market_cap": 9351216128,
       "float_factor": 0.8602
     },
     {
       "ticker": "HSIC",
       "name": "Henry Schein",
-      "weight": "0.001046929982",
+      "weight": "0.001047055990",
       "market_cap": 9581480960,
       "float_factor": 0.8213
     },
     {
       "ticker": "PTGX",
       "name": "Protagonist Therapeutics",
-      "weight": "0.001036656186",
+      "weight": "0.001036768337",
       "market_cap": 9530741760,
       "float_factor": 0.8175
     },
     {
       "ticker": "HQY",
       "name": "HealthEquity",
-      "weight": "0.001032416234",
+      "weight": "0.001032527927",
       "market_cap": 7928923136,
       "float_factor": 0.9787
     },
     {
       "ticker": "BIO",
       "name": "Bio-Rad Laboratories",
-      "weight": "0.000998351419",
+      "weight": "0.000998459427",
       "market_cap": 9385100288,
       "float_factor": 0.7995,
       "listings": [
@@ -641,3262 +634,3220 @@
     {
       "ticker": "MDGL",
       "name": "Madrigal Pharmaceuticals",
-      "weight": "0.000991991724",
+      "weight": "0.000992099043",
       "market_cap": 10959008768,
       "float_factor": 0.6804
     },
     {
       "ticker": "CORT",
       "name": "Corcept Therapeutics",
-      "weight": "0.000970080690",
+      "weight": "0.000970185639",
       "market_cap": 8158984192,
       "float_factor": 0.8936
     },
     {
       "ticker": "TXG",
       "name": "10x Genomics",
-      "weight": "0.000952838188",
+      "weight": "0.000952941271",
       "market_cap": 7886790144,
       "float_factor": 0.9081
     },
     {
       "ticker": "RYTM",
       "name": "Rhythm Pharmaceuticals",
-      "weight": "0.000945047482",
+      "weight": "0.000945149723",
       "market_cap": 8712814592,
       "float_factor": 0.8153
     },
     {
       "ticker": "TEM",
       "name": "Tempus AI",
-      "weight": "0.000922153235",
+      "weight": "0.000922252999",
       "market_cap": 11007854592,
       "float_factor": 0.6296
     },
     {
       "ticker": "PCVX",
       "name": "Vaxcyte",
-      "weight": "0.000921825416",
+      "weight": "0.000921925145",
       "market_cap": 7517666304,
       "float_factor": 0.9216
     },
     {
       "ticker": "CYTK",
       "name": "Cytokinetics",
-      "weight": "0.000915963554",
+      "weight": "0.000916062649",
       "market_cap": 6915017728,
       "float_factor": 0.9956
     },
     {
       "ticker": "TWST",
       "name": "Twist Bioscience",
-      "weight": "0.000882238365",
+      "weight": "0.000882280237",
       "market_cap": 6711510016,
       "float_factor": 0.988
     },
     {
       "ticker": "TFX",
       "name": "Teleflex",
-      "weight": "0.000877551967",
+      "weight": "0.000877646906",
       "market_cap": 6622637056,
       "float_factor": 0.996
     },
     {
       "ticker": "AXSM",
       "name": "Axsome Therapeutics",
-      "weight": "0.000874600481",
+      "weight": "0.000874695101",
       "market_cap": 7738509312,
       "float_factor": 0.8495
     },
     {
       "ticker": "OSCR",
       "name": "Oscar Health",
-      "weight": "0.000847713302",
+      "weight": "0.000847805012",
       "market_cap": 7450250752,
       "float_factor": 0.8552
     },
     {
       "ticker": "CHE",
       "name": "Chemed",
-      "weight": "0.000822308019",
+      "weight": "0.000822396981",
       "market_cap": 6733992960,
       "float_factor": 0.9178
     },
     {
       "ticker": "LNTH",
       "name": "Lantheus Holdings",
-      "weight": "0.000820782461",
+      "weight": "0.000820871258",
       "market_cap": 6677484032,
       "float_factor": 0.9239
     },
     {
       "ticker": "MIRM",
       "name": "Mirum Pharmaceuticals",
-      "weight": "0.000820120304",
+      "weight": "0.000820209029",
       "market_cap": 7091588096,
       "float_factor": 0.8692
     },
     {
       "ticker": "ARWR",
       "name": "Arrowhead Pharmaceuticals",
-      "weight": "0.000766133881",
+      "weight": "0.000764427776",
       "market_cap": 6623090688,
-      "float_factor": 0.8694
+      "float_factor": 0.8674
     },
     {
       "ticker": "HAE",
       "name": "Haemonetics",
-      "weight": "0.000750200369",
+      "weight": "0.000750281530",
       "market_cap": 5714046976,
       "float_factor": 0.9868
     },
     {
       "ticker": "BRKR",
       "name": "Bruker",
-      "weight": "0.000744604527",
+      "weight": "0.000744685082",
       "market_cap": 8211882496,
       "float_factor": 0.6815
     },
     {
       "ticker": "LGND",
       "name": "Ligand Pharmaceuticals",
-      "weight": "0.000742728989",
+      "weight": "0.000742809342",
       "market_cap": 5709852672,
       "float_factor": 0.9777
     },
     {
       "ticker": "MMED",
       "name": "MiniMed Group",
-      "weight": "0.000730049914",
+      "weight": "0.000730128895",
       "market_cap": 5489034240,
       "float_factor": 0.9997
     },
     {
       "ticker": "CGON",
       "name": "CG Oncology",
-      "weight": "0.000724275583",
+      "weight": "0.000724353940",
       "market_cap": 7057087488,
       "float_factor": 0.7714
     },
     {
       "ticker": "DVA",
       "name": "DaVita",
-      "weight": "0.000714085499",
+      "weight": "0.000714162753",
       "market_cap": 10096078848,
       "float_factor": 0.5316
     },
     {
       "ticker": "LFST",
       "name": "LifeStance Health Group",
-      "weight": "0.000711875269",
+      "weight": "0.000711996113",
       "market_cap": 5474779136,
-      "float_factor": 0.9773
+      "float_factor": 0.9774
     },
     {
       "ticker": "TVTX",
       "name": "Travere Therapeutics",
-      "weight": "0.000700880230",
+      "weight": "0.000700956055",
       "market_cap": 5324684800,
       "float_factor": 0.9893
     },
     {
       "ticker": "MMSI",
       "name": "Merit Medical",
-      "weight": "0.000694136346",
+      "weight": "0.000694211442",
       "market_cap": 5342025728,
       "float_factor": 0.9766
     },
     {
       "ticker": "CON",
       "name": "Concentra Group",
-      "weight": "0.000675924168",
+      "weight": "0.000676048099",
       "market_cap": 5419691520,
-      "float_factor": 0.9374
+      "float_factor": 0.9375
     },
     {
       "ticker": "PTCT",
       "name": "PTC Therapeutics",
-      "weight": "0.000671982079",
+      "weight": "0.000672054778",
       "market_cap": 5176403968,
       "float_factor": 0.9757
     },
     {
       "ticker": "SRRK",
       "name": "Scholar Rock Holding",
-      "weight": "0.000662773014",
+      "weight": "0.000662844717",
       "market_cap": 5826933760,
       "float_factor": 0.8549
     },
     {
       "ticker": "VKTX",
       "name": "Viking Therapeutics",
-      "weight": "0.000632439815",
+      "weight": "0.000632508236",
       "market_cap": 4864971776,
       "float_factor": 0.9771
     },
     {
       "ticker": "IONS",
       "name": "Ionis Pharmaceuticals",
-      "weight": "0.000629648335",
+      "weight": "0.000629716454",
       "market_cap": 4771516928,
       "float_factor": 0.9918
     },
     {
       "ticker": "OPCH",
       "name": "Option Care Health",
-      "weight": "0.000620309557",
+      "weight": "0.000620376666",
       "market_cap": 4727678976,
       "float_factor": 0.9862
     },
     {
       "ticker": "KOD",
       "name": "Kodiak Sciences",
-      "weight": "0.000617720843",
+      "weight": "0.000617787672",
       "market_cap": 7759182336,
       "float_factor": 0.5984
     },
     {
       "ticker": "RDNT",
       "name": "RadNet",
-      "weight": "0.000613782893",
+      "weight": "0.000613849296",
       "market_cap": 5507153408,
       "float_factor": 0.8377
     },
     {
-      "ticker": "AMRX",
-      "name": "Amneal Pharmaceuticals",
-      "weight": "0.000598746590",
-      "market_cap": 7278341632,
-      "float_factor": 0.6183
-    },
-    {
       "ticker": "ERAS",
       "name": "Erasca",
-      "weight": "0.000590149394",
+      "weight": "0.000590213240",
       "market_cap": 6348801536,
       "float_factor": 0.6987
     },
     {
       "ticker": "COGT",
       "name": "Cogent Biosciences",
-      "weight": "0.000573227271",
+      "weight": "0.000573289287",
       "market_cap": 4332461568,
       "float_factor": 0.9945
     },
     {
       "ticker": "MANE",
       "name": "Veradermics",
-      "weight": "0.000563029439",
+      "weight": "0.000563090351",
       "market_cap": 5371483648,
       "float_factor": 0.7878
     },
     {
       "ticker": "ICUI",
       "name": "ICU Medical",
-      "weight": "0.000554791850",
+      "weight": "0.000554851871",
       "market_cap": 4246464768,
       "float_factor": 0.982
     },
     {
       "ticker": "CDNA",
       "name": "CareDx",
-      "weight": "0.000548943992",
+      "weight": "0.000549003380",
       "market_cap": 4264897792,
       "float_factor": 0.9674
     },
     {
       "ticker": "DFTX",
       "name": "Definium Therapeutics",
-      "weight": "0.000525709078",
+      "weight": "0.000525765952",
       "market_cap": 4230208000,
       "float_factor": 0.9341
     },
     {
+      "ticker": "AMRX",
+      "name": "Amneal Pharmaceuticals",
+      "weight": "0.000516743671",
+      "market_cap": 7278341632,
+      "float_factor": 0.5336
+    },
+    {
       "ticker": "ADPT",
       "name": "Adaptive Biotechnologies",
-      "weight": "0.000514074010",
+      "weight": "0.000514129626",
       "market_cap": 4880582144,
       "float_factor": 0.7917
     },
     {
       "ticker": "TNGX",
       "name": "Tango Therapeutics",
-      "weight": "0.000503342571",
+      "weight": "0.000503397026",
       "market_cap": 4480394752,
       "float_factor": 0.8444
     },
     {
       "ticker": "VRDN",
       "name": "Viridian Therapeutics",
-      "weight": "0.000500157076",
+      "weight": "0.000500211186",
       "market_cap": 4309543424,
       "float_factor": 0.8723
     },
     {
       "ticker": "WAY",
       "name": "Waystar",
-      "weight": "0.000495364112",
+      "weight": "0.000495417703",
       "market_cap": 5125314048,
       "float_factor": 0.7264
     },
     {
       "ticker": "LQDA",
       "name": "Liquidia Corporation",
-      "weight": "0.000490995693",
+      "weight": "0.000491048812",
       "market_cap": 5494690816,
       "float_factor": 0.6716
     },
     {
       "ticker": "DNLI",
       "name": "Denali Therapeutics",
-      "weight": "0.000470583603",
+      "weight": "0.000470634513",
       "market_cap": 3648212736,
       "float_factor": 0.9695
     },
     {
       "ticker": "NVST",
       "name": "Envista",
-      "weight": "0.000466902499",
+      "weight": "0.000466953011",
       "market_cap": 3723209472,
       "float_factor": 0.9425
     },
     {
       "ticker": "DYN",
       "name": "Dyne Therapeutics",
-      "weight": "0.000466874104",
+      "weight": "0.000466924613",
       "market_cap": 3519127296,
       "float_factor": 0.9971
     },
     {
       "ticker": "GRAL",
       "name": "GRAIL",
-      "weight": "0.000464333180",
+      "weight": "0.000464383414",
       "market_cap": 4517799424,
       "float_factor": 0.7725
     },
     {
       "ticker": "IRTC",
       "name": "iRhythm",
-      "weight": "0.000451805109",
+      "weight": "0.000451853988",
       "market_cap": 3804901632,
       "float_factor": 0.8925
     },
     {
       "ticker": "AXGN",
       "name": "Axogen",
-      "weight": "0.000449913417",
+      "weight": "0.000449962091",
       "market_cap": 3699720448,
       "float_factor": 0.914
     },
     {
       "ticker": "AMLX",
       "name": "Amylyx Pharmaceuticals",
-      "weight": "0.000448332306",
+      "weight": "0.000448380809",
       "market_cap": 3921168640,
       "float_factor": 0.8594
     },
     {
-      "ticker": "OGN",
-      "name": "Organon",
-      "weight": "0.000446854079",
-      "market_cap": 3660944896,
-      "float_factor": 0.9174
-    },
-    {
       "ticker": "SLS",
       "name": "SELLAS Life Sciences",
-      "weight": "0.000446606890",
+      "weight": "0.000446655207",
       "market_cap": 3595645952,
       "float_factor": 0.9336
     },
     {
       "ticker": "IRON",
       "name": "Disc Medicine",
-      "weight": "0.000441834541",
+      "weight": "0.000441882341",
       "market_cap": 3765316608,
       "float_factor": 0.882
     },
     {
       "ticker": "SHC",
       "name": "Sotera Health",
-      "weight": "0.000440502100",
+      "weight": "0.000440549756",
       "market_cap": 4678632960,
       "float_factor": 0.7077
     },
     {
       "ticker": "FIGS",
       "name": "FIGS",
-      "weight": "0.000440165804",
+      "weight": "0.000440213423",
       "market_cap": 3646975488,
       "float_factor": 0.9072
     },
     {
       "ticker": "SUPN",
       "name": "Supernus",
-      "weight": "0.000433704156",
+      "weight": "0.000433751077",
       "market_cap": 5893132800,
       "float_factor": 0.5532
     },
     {
       "ticker": "XERS",
       "name": "Xeris Pharmaceuticals",
-      "weight": "0.000427539036",
+      "weight": "0.000427585290",
       "market_cap": 3325140736,
       "float_factor": 0.9664
     },
     {
       "ticker": "ELVN",
       "name": "Enliven Therapeutics",
-      "weight": "0.000423819584",
+      "weight": "0.000423865436",
       "market_cap": 3615729152,
       "float_factor": 0.881
     },
     {
       "ticker": "IMVT",
       "name": "Immunovant",
-      "weight": "0.000421800709",
+      "weight": "0.000421846342",
       "market_cap": 7106586112,
       "float_factor": 0.4461
     },
     {
       "ticker": "VCEL",
       "name": "Vericel",
-      "weight": "0.000412727559",
+      "weight": "0.000412772210",
       "market_cap": 3140882176,
       "float_factor": 0.9877
     },
     {
       "ticker": "TARS",
       "name": "Tarsus Pharmaceuticals",
-      "weight": "0.000406235933",
+      "weight": "0.000406279882",
       "market_cap": 3701860864,
       "float_factor": 0.8248
     },
     {
       "ticker": "ARQT",
       "name": "Arcutis Biotherapeutics",
-      "weight": "0.000406171379",
+      "weight": "0.000406258596",
       "market_cap": 4065529344,
-      "float_factor": 0.7509
+      "float_factor": 0.751
     },
     {
       "ticker": "ACHC",
       "name": "Acadia Healthcare",
-      "weight": "0.000404454144",
+      "weight": "0.000404497900",
       "market_cap": 3092071936,
       "float_factor": 0.9831
     },
     {
       "ticker": "TMDX",
       "name": "TransMedics Group",
-      "weight": "0.000403719977",
+      "weight": "0.000403763654",
       "market_cap": 3134733056,
       "float_factor": 0.968
     },
     {
       "ticker": "RLAY",
       "name": "Relay Therapeutics",
-      "weight": "0.000397563385",
+      "weight": "0.000397606395",
       "market_cap": 4264517632,
       "float_factor": 0.7007
     },
     {
       "ticker": "HTFL",
       "name": "HeartFlow",
-      "weight": "0.000394471074",
+      "weight": "0.000394513750",
       "market_cap": 3603389952,
       "float_factor": 0.8228
     },
     {
       "ticker": "PRVA",
       "name": "Privia Health Group",
-      "weight": "0.000390378515",
+      "weight": "0.000390420749",
       "market_cap": 3449743872,
       "float_factor": 0.8505
     },
     {
       "ticker": "ATRC",
       "name": "AtriCure",
-      "weight": "0.000385461603",
+      "weight": "0.000385503304",
       "market_cap": 3013071360,
       "float_factor": 0.9615
     },
     {
       "ticker": "BLLN",
       "name": "BillionToOne",
-      "weight": "0.000378849383",
+      "weight": "0.000378684441",
       "market_cap": 4182688000,
-      "float_factor": 0.6808
+      "float_factor": 0.6804
     },
     {
       "ticker": "PBLS",
       "name": "Parabilis Medicines",
-      "weight": "0.000373719553",
+      "weight": "0.000373759984",
       "market_cap": 4198642432,
       "float_factor": 0.669
     },
     {
       "ticker": "HIMS",
       "name": "Hims &amp; Hers Health",
-      "weight": "0.000369751520",
+      "weight": "0.000369755281",
       "market_cap": 3026264320,
-      "float_factor": 0.9183
+      "float_factor": 0.9182
     },
     {
       "ticker": "IOVA",
       "name": "Iovance Biotherapeutics",
-      "weight": "0.000349308563",
+      "weight": "0.000349346354",
       "market_cap": 3007258368,
       "float_factor": 0.873
     },
     {
       "ticker": "ADMA",
       "name": "ADMA Biologics",
-      "weight": "0.000344353334",
+      "weight": "0.000344390588",
       "market_cap": 2797583616,
       "float_factor": 0.9252
     },
     {
       "ticker": "BLTE",
       "name": "Belite Bio",
-      "weight": "0.000339363055",
+      "weight": "0.000339399769",
       "market_cap": 5218513408,
       "float_factor": 0.4888
     },
     {
       "ticker": "MBX",
       "name": "MBX Biosciences",
-      "weight": "0.000327831431",
+      "weight": "0.000327866897",
       "market_cap": 3918375936,
       "float_factor": 0.6288
     },
     {
       "ticker": "BEAM",
       "name": "Beam Therapeutics",
-      "weight": "0.000327248728",
+      "weight": "0.000327284132",
       "market_cap": 2891668480,
       "float_factor": 0.8506
     },
     {
       "ticker": "IDYA",
       "name": "IDEAYA Biosciences",
-      "weight": "0.000327162672",
+      "weight": "0.000327198067",
       "market_cap": 2617522176,
       "float_factor": 0.9394
     },
     {
       "ticker": "PGNY",
       "name": "Progyny",
-      "weight": "0.000325644238",
+      "weight": "0.000325679468",
       "market_cap": 2681499392,
       "float_factor": 0.9128
     },
     {
       "ticker": "PACS",
       "name": "PACS Group",
-      "weight": "0.000318560378",
+      "weight": "0.000319106795",
       "market_cap": 7544129536,
-      "float_factor": 0.3174
+      "float_factor": 0.3179
     },
     {
       "ticker": "UFPT",
       "name": "UFP Technologies",
-      "weight": "0.000318384458",
+      "weight": "0.000318418902",
       "market_cap": 2477176320,
       "float_factor": 0.966
     },
     {
       "ticker": "VCYT",
       "name": "Veracyte",
-      "weight": "0.000317941300",
+      "weight": "0.000317975697",
       "market_cap": 2404725248,
       "float_factor": 0.9938
     },
     {
       "ticker": "BKD",
       "name": "Brookdale Senior Living",
-      "weight": "0.000313025032",
+      "weight": "0.000313058897",
       "market_cap": 2385981184,
       "float_factor": 0.9861
     },
     {
       "ticker": "NHC",
       "name": "National Healthcare",
-      "weight": "0.000312475845",
+      "weight": "0.000312509650",
       "market_cap": 2892883456,
       "float_factor": 0.8119
     },
     {
       "ticker": "ACAD",
       "name": "ACADIA Pharmaceuticals",
-      "weight": "0.000308331019",
+      "weight": "0.000308364376",
       "market_cap": 3097095168,
       "float_factor": 0.7483
     },
     {
       "ticker": "PBH",
       "name": "Prestige Consumer Healthcare",
-      "weight": "0.000297493863",
+      "weight": "0.000297526047",
       "market_cap": 2268425472,
       "float_factor": 0.9857
     },
     {
       "ticker": "NEOG",
       "name": "Neogen",
-      "weight": "0.000294240218",
+      "weight": "0.000294272051",
       "market_cap": 2222355456,
       "float_factor": 0.9951
     },
     {
       "ticker": "MD",
       "name": "Pediatrix Medical Group",
-      "weight": "0.000291829249",
+      "weight": "0.000291860821",
       "market_cap": 2289054208,
       "float_factor": 0.9582
     },
     {
       "ticker": "CELC",
       "name": "Celcuity Inc.",
-      "weight": "0.000285065661",
+      "weight": "0.000285096501",
       "market_cap": 3158821888,
       "float_factor": 0.6783
     },
     {
       "ticker": "ADUS",
       "name": "Addus HomeCare",
-      "weight": "0.000283536759",
+      "weight": "0.000283567434",
       "market_cap": 2238699776,
       "float_factor": 0.9519
     },
     {
       "ticker": "XNCR",
       "name": "Xencor",
-      "weight": "0.000282104099",
+      "weight": "0.000282134618",
       "market_cap": 2844754688,
       "float_factor": 0.7453
     },
     {
-      "ticker": "CLDX",
-      "name": "Celldex Therapeutics",
-      "weight": "0.000276472080",
-      "market_cap": 2225966592,
-      "float_factor": 0.9335
-    },
-    {
       "ticker": "NEO",
       "name": "NeoGenomics",
-      "weight": "0.000269344882",
+      "weight": "0.000269374022",
       "market_cap": 2217735424,
       "float_factor": 0.9128
     },
     {
       "ticker": "GRDN",
       "name": "Guardian Pharmacy Services",
-      "weight": "0.000251994565",
+      "weight": "0.000252718918",
       "market_cap": 3336850944,
-      "float_factor": 0.5676
+      "float_factor": 0.5692
     },
     {
       "ticker": "RCUS",
       "name": "Arcus Biosciences",
-      "weight": "0.000249933697",
+      "weight": "0.000249960736",
       "market_cap": 2522715392,
       "float_factor": 0.7447
     },
     {
+      "ticker": "CLDX",
+      "name": "Celldex Therapeutics",
+      "weight": "0.000248170400",
+      "market_cap": 2225966592,
+      "float_factor": 0.8379
+    },
+    {
       "ticker": "IMNM",
       "name": "Immunome",
-      "weight": "0.000247043740",
+      "weight": "0.000247070467",
       "market_cap": 1937576960,
       "float_factor": 0.9583
     },
     {
+      "ticker": "IBRX",
+      "name": "ImmunityBio",
+      "weight": "0.000244366538",
+      "market_cap": 4755302400,
+      "float_factor": 0.3862
+    },
+    {
       "ticker": "FTRE",
       "name": "Fortrea",
-      "weight": "0.000244276638",
+      "weight": "0.000244303065",
       "market_cap": 1857624960,
       "float_factor": 0.9884
     },
     {
-      "ticker": "IBRX",
-      "name": "ImmunityBio",
-      "weight": "0.000244251530",
-      "market_cap": 4755302400,
-      "float_factor": 0.3861
-    },
-    {
       "ticker": "HRMY",
       "name": "Harmony Biosciences",
-      "weight": "0.000240740829",
+      "weight": "0.000240766874",
       "market_cap": 2020665344,
       "float_factor": 0.8955
     },
     {
       "ticker": "PVLA",
       "name": "Palvella Therapeutics",
-      "weight": "0.000239181555",
+      "weight": "0.000239207431",
       "market_cap": 2387924992,
       "float_factor": 0.7528
     },
     {
       "ticker": "ABSI",
       "name": "Absci",
-      "weight": "0.000230801351",
+      "weight": "0.000230826321",
       "market_cap": 1819013376,
       "float_factor": 0.9537
     },
     {
       "ticker": "BCRX",
       "name": "BioCryst Pharmaceuticals",
-      "weight": "0.000229908092",
+      "weight": "0.000229932965",
       "market_cap": 1856414208,
       "float_factor": 0.9308
     },
     {
       "ticker": "STOK",
       "name": "Stoke Therapeutics",
-      "weight": "0.000229114567",
+      "weight": "0.000229139354",
       "market_cap": 2256516352,
       "float_factor": 0.7631
     },
     {
       "ticker": "HCSG",
       "name": "Healthcare Services Group",
-      "weight": "0.000227262224",
+      "weight": "0.000227286811",
       "market_cap": 1727608064,
       "float_factor": 0.9887
     },
     {
       "ticker": "AZTA",
       "name": "Azenta",
-      "weight": "0.000225557408",
+      "weight": "0.000225581810",
       "market_cap": 1922179968,
       "float_factor": 0.882
     },
     {
       "ticker": "TRVI",
       "name": "Trevi Therapeutics",
-      "weight": "0.000225506890",
+      "weight": "0.000225531287",
       "market_cap": 2034322560,
       "float_factor": 0.8332
     },
     {
       "ticker": "RXRX",
       "name": "Recursion Pharmaceuticals",
-      "weight": "0.000225230100",
+      "weight": "0.000225254467",
       "market_cap": 1739196288,
       "float_factor": 0.9734
     },
     {
       "ticker": "AGIO",
       "name": "Agios Pharmaceuticals",
-      "weight": "0.000222314401",
+      "weight": "0.000222338452",
       "market_cap": 2026351104,
       "float_factor": 0.8246
     },
     {
       "ticker": "CLOV",
       "name": "Clover Health Investments",
-      "weight": "0.000217305766",
+      "weight": "0.000217323689",
       "market_cap": 2098849408,
       "float_factor": 0.7782
     },
     {
       "ticker": "AVAH",
       "name": "Aveanna Healthcare",
-      "weight": "0.000211976192",
+      "weight": "0.000212480520",
       "market_cap": 2679885824,
-      "float_factor": 0.5945
+      "float_factor": 0.5959
     },
     {
       "ticker": "LMAT",
       "name": "LeMaitre Vascular",
-      "weight": "0.000211602423",
+      "weight": "0.000211636645",
       "market_cap": 1703023360,
       "float_factor": 0.9339
     },
     {
       "ticker": "RARE",
       "name": "Ultragenyx Pharmaceutical",
-      "weight": "0.000210568759",
+      "weight": "0.000210591539",
       "market_cap": 1932480128,
       "float_factor": 0.819
     },
     {
       "ticker": "REPL",
       "name": "Replimune",
-      "weight": "0.000209290304",
+      "weight": "0.000209312946",
       "market_cap": 2279001600,
       "float_factor": 0.6902
     },
     {
       "ticker": "INSP",
       "name": "Inspire Medical Systems",
-      "weight": "0.000208775060",
+      "weight": "0.000208797646",
       "market_cap": 1589950336,
       "float_factor": 0.9869
     },
     {
       "ticker": "BHVN",
       "name": "Biohaven",
-      "weight": "0.000208632996",
+      "weight": "0.000208655567",
       "market_cap": 2031740672,
       "float_factor": 0.7718
     },
     {
       "ticker": "PRCT",
       "name": "PROCEPT BioRobotics",
-      "weight": "0.000207073640",
+      "weight": "0.000207300435",
       "market_cap": 1600079488,
-      "float_factor": 0.9727
+      "float_factor": 0.9737
     },
     {
       "ticker": "TRLV",
       "name": "Trulieve Cannabis",
-      "weight": "0.000205276881",
+      "weight": "0.000205299089",
       "market_cap": 1569810816,
       "float_factor": 0.9829
     },
     {
       "ticker": "SGRY",
       "name": "Surgery Partners",
-      "weight": "0.000203658312",
+      "weight": "0.000203680345",
       "market_cap": 3371500288,
       "float_factor": 0.454
     },
     {
       "ticker": "LEGN",
       "name": "Legend Biotech",
-      "weight": "0.000203282088",
+      "weight": "0.000203304080",
       "market_cap": 3256740096,
       "float_factor": 0.4691
     },
     {
       "ticker": "XRAY",
       "name": "Dentsply Sirona",
-      "weight": "0.000195976406",
+      "weight": "0.000195997608",
       "market_cap": 1575321728,
       "float_factor": 0.935
     },
     {
       "ticker": "SDGR",
-      "name": "Schrödinger",
-      "weight": "0.000192919093",
+      "name": "Schr\u00f6dinger",
+      "weight": "0.000192939964",
       "market_cap": 1700512000,
       "float_factor": 0.8527
     },
     {
       "ticker": "OMCL",
       "name": "Omnicell",
-      "weight": "0.000192025027",
+      "weight": "0.000192045801",
       "market_cap": 1483339776,
       "float_factor": 0.973
     },
     {
       "ticker": "NUVB",
       "name": "Nuvation Bio",
-      "weight": "0.000191133628",
+      "weight": "0.000191154306",
       "market_cap": 1909825280,
       "float_factor": 0.7522
     },
     {
       "ticker": "VERA",
       "name": "Vera Therapeutics",
-      "weight": "0.000191081256",
+      "weight": "0.000191101928",
       "market_cap": 2106786048,
       "float_factor": 0.6817
     },
     {
       "ticker": "SRPT",
       "name": "Sarepta Therapeutics",
-      "weight": "0.000190549350",
+      "weight": "0.000190569965",
       "market_cap": 1503446656,
       "float_factor": 0.9526
     },
     {
       "ticker": "VIR",
       "name": "Vir Biotechnology",
-      "weight": "0.000187698986",
+      "weight": "0.000187719293",
       "market_cap": 1862707712,
       "float_factor": 0.7574
     },
     {
       "ticker": "USPH",
       "name": "U.S. Physical Therapy, Inc.",
-      "weight": "0.000186450163",
+      "weight": "0.000186502865",
       "market_cap": 1438058624,
-      "float_factor": 0.9745
+      "float_factor": 0.9747
     },
     {
       "ticker": "ETON",
       "name": "Eton Pharmaceuticals",
-      "weight": "0.000185299191",
+      "weight": "0.000185319238",
       "market_cap": 1783891072,
       "float_factor": 0.7807
     },
     {
       "ticker": "TDOC",
       "name": "Teladoc Health",
-      "weight": "0.000183542653",
+      "weight": "0.000183562509",
       "market_cap": 1389077760,
       "float_factor": 0.9931
     },
     {
       "ticker": "ANIP",
       "name": "ANI Pharmaceuticals",
-      "weight": "0.000182824677",
+      "weight": "0.000182844456",
       "market_cap": 1606996480,
       "float_factor": 0.8551
     },
     {
       "ticker": "ASTH",
       "name": "Astrana Health",
-      "weight": "0.000182501026",
+      "weight": "0.000182520770",
       "market_cap": 1490514432,
       "float_factor": 0.9203
     },
     {
       "ticker": "NRIX",
       "name": "Nurix Therapeutics",
-      "weight": "0.000181452364",
+      "weight": "0.000181471995",
       "market_cap": 1708667136,
       "float_factor": 0.7982
     },
     {
       "ticker": "NTLA",
       "name": "Intellia Therapeutics",
-      "weight": "0.000177993637",
+      "weight": "0.000178012893",
       "market_cap": 1396567168,
       "float_factor": 0.9579
     },
     {
       "ticker": "SEPN",
       "name": "Septerna",
-      "weight": "0.000176367848",
+      "weight": "0.000176386929",
       "market_cap": 2298529536,
       "float_factor": 0.5767
     },
     {
       "ticker": "CNMD",
       "name": "CONMED",
-      "weight": "0.000171965103",
+      "weight": "0.000171983708",
       "market_cap": 1304491520,
       "float_factor": 0.9908
     },
     {
       "ticker": "INVA",
       "name": "Innoviva",
-      "weight": "0.000166167941",
+      "weight": "0.000166185918",
       "market_cap": 1327802112,
       "float_factor": 0.9406
     },
     {
       "ticker": "BFLY",
       "name": "Butterfly Network",
-      "weight": "0.000165796270",
+      "weight": "0.000165814207",
       "market_cap": 1487088384,
       "float_factor": 0.838
     },
     {
       "ticker": "ALHC",
       "name": "Alignment Healthcare",
-      "weight": "0.000164857372",
+      "weight": "0.000164875208",
       "market_cap": 1364429952,
       "float_factor": 0.9081
     },
     {
       "ticker": "URGN",
       "name": "UroGen Pharma",
-      "weight": "0.000163331720",
+      "weight": "0.000163349391",
       "market_cap": 1381186688,
       "float_factor": 0.8888
     },
     {
       "ticker": "AMN",
       "name": "AMN Healthcare Services",
-      "weight": "0.000159461255",
+      "weight": "0.000159478507",
       "market_cap": 1210103936,
       "float_factor": 0.9904
     },
     {
       "ticker": "MAZE",
       "name": "Maze Therapeutics",
-      "weight": "0.000158347448",
+      "weight": "0.000158364579",
       "market_cap": 1795254272,
       "float_factor": 0.6629
     },
     {
       "ticker": "PNTG",
       "name": "The Pennant Group",
-      "weight": "0.000155750309",
+      "weight": "0.000155767159",
       "market_cap": 1231038080,
       "float_factor": 0.9509
     },
     {
       "ticker": "MNKD",
       "name": "MannKind Corp",
-      "weight": "0.000153861966",
+      "weight": "0.000153878612",
       "market_cap": 1299426048,
       "float_factor": 0.89
     },
     {
       "ticker": "AGL",
       "name": "Agilon Health",
-      "weight": "0.000151963507",
+      "weight": "0.000151979948",
       "market_cap": 1770274560,
       "float_factor": 0.6452
     },
     {
       "ticker": "PLSE",
       "name": "Pulse Biosciences",
-      "weight": "0.000151808263",
+      "weight": "0.000151824686",
       "market_cap": 3668620544,
       "float_factor": 0.311
     },
     {
       "ticker": "CERT",
       "name": "Certara",
-      "weight": "0.000151341468",
+      "weight": "0.000151357841",
       "market_cap": 1549841024,
       "float_factor": 0.7339
     },
     {
-      "ticker": "PSNL",
-      "name": "Personalis",
-      "weight": "0.000150143559",
-      "market_cap": 1655326336,
-      "float_factor": 0.6817
-    },
-    {
       "ticker": "GPCR",
       "name": "Structure Therapeutics",
-      "weight": "0.000147415863",
+      "weight": "0.000147431811",
       "market_cap": 1429659264,
       "float_factor": 0.775
     },
     {
       "ticker": "NVAX",
       "name": "Novavax",
-      "weight": "0.000144988081",
+      "weight": "0.000145003767",
       "market_cap": 1229317120,
       "float_factor": 0.8865
     },
     {
       "ticker": "TNDM",
       "name": "Tandem Diabetes Care",
-      "weight": "0.000144411578",
+      "weight": "0.000144427202",
       "market_cap": 1097159296,
       "float_factor": 0.9893
     },
     {
       "ticker": "DMRA",
       "name": "Damora Therapeutics",
-      "weight": "0.000143970309",
+      "weight": "0.000143985884",
       "market_cap": 1611999616,
       "float_factor": 0.6713
     },
     {
       "ticker": "SNDA",
       "name": "Sonida Senior Living",
-      "weight": "0.000142306541",
+      "weight": "0.000142324353",
       "market_cap": 1843773440,
       "float_factor": 0.5801
     },
     {
       "ticker": "ZBIO",
       "name": "Zenas BioPharma",
-      "weight": "0.000141791528",
+      "weight": "0.000141806868",
       "market_cap": 1542854784,
       "float_factor": 0.6908
     },
     {
       "ticker": "OMER",
       "name": "Omeros Corporation",
-      "weight": "0.000138855898",
+      "weight": "0.000138870920",
       "market_cap": 1101316224,
       "float_factor": 0.9476
     },
     {
       "ticker": "VOR",
       "name": "Vor Biopharma",
-      "weight": "0.000137808999",
+      "weight": "0.000137823908",
       "market_cap": 1471966848,
       "float_factor": 0.7037
     },
     {
       "ticker": "JBIO",
       "name": "Jade Biosciences",
-      "weight": "0.000136058050",
+      "weight": "0.000136072770",
       "market_cap": 1211507200,
       "float_factor": 0.8441
     },
     {
       "ticker": "RAPP",
       "name": "Rapport Therapeutics",
-      "weight": "0.000136049950",
+      "weight": "0.000136064669",
       "market_cap": 1350982912,
       "float_factor": 0.7569
     },
     {
       "ticker": "ANAB",
       "name": "AnaptysBio",
-      "weight": "0.000135731277",
+      "weight": "0.000135745962",
       "market_cap": 1523357440,
       "float_factor": 0.6697
     },
     {
       "ticker": "HROW",
       "name": "Harrow, Inc.",
-      "weight": "0.000133960193",
+      "weight": "0.000133974686",
       "market_cap": 1336180480,
       "float_factor": 0.7535
     },
     {
       "ticker": "SIBN",
       "name": "SI-BONE",
-      "weight": "0.000132947726",
+      "weight": "0.000132962109",
       "market_cap": 1126924928,
       "float_factor": 0.8867
     },
     {
       "ticker": "OCUL",
       "name": "Ocular Therapeutix",
-      "weight": "0.000130438296",
+      "weight": "0.000130452407",
       "market_cap": 1179322496,
       "float_factor": 0.8313
     },
     {
       "ticker": "TYRA",
       "name": "Tyra Biosciences",
-      "weight": "0.000128446696",
+      "weight": "0.000128460592",
       "market_cap": 1655222528,
       "float_factor": 0.5833
     },
     {
       "ticker": "BBNX",
       "name": "Beta Bionics",
-      "weight": "0.000125619459",
+      "weight": "0.000125633049",
       "market_cap": 1126485632,
       "float_factor": 0.8382
     },
     {
-      "ticker": "VSTM",
-      "name": "Verastem Oncology",
-      "weight": "0.000125007049",
-      "market_cap": 998037248,
-      "float_factor": 0.9414
+      "ticker": "ALMR",
+      "name": "Alamar Biosciences",
+      "weight": "0.000125254162",
+      "market_cap": 1708553728,
+      "float_factor": 0.551
     },
     {
       "ticker": "AVLN",
       "name": "Avalyn Pharma",
-      "weight": "0.000124112858",
+      "weight": "0.000124126285",
       "market_cap": 1369926400,
       "float_factor": 0.6809
     },
     {
       "ticker": "WGS",
       "name": "GeneDx Holdings",
-      "weight": "0.000123969579",
+      "weight": "0.000123981011",
       "market_cap": 1486036224,
       "float_factor": 0.627
     },
     {
       "ticker": "CSTL",
       "name": "Castle Biosciences",
-      "weight": "0.000123109292",
+      "weight": "0.000123122610",
       "market_cap": 1098980352,
       "float_factor": 0.842
     },
     {
-      "ticker": "ALMR",
-      "name": "Alamar Biosciences",
-      "weight": "0.000122633278",
-      "market_cap": 1708553728,
-      "float_factor": 0.5395
-    },
-    {
       "ticker": "KMTS",
       "name": "Kestra Medical Technologies",
-      "weight": "0.000122061839",
+      "weight": "0.000122075044",
       "market_cap": 1620080896,
       "float_factor": 0.5663
     },
     {
       "ticker": "AORT",
       "name": "Artivion",
-      "weight": "0.000121274963",
+      "weight": "0.000121288083",
       "market_cap": 958718976,
       "float_factor": 0.9508
     },
     {
       "ticker": "AMPH",
       "name": "Amphastar Pharmaceuticals",
-      "weight": "0.000121105359",
+      "weight": "0.000121118461",
       "market_cap": 1236059392,
       "float_factor": 0.7364
     },
     {
       "ticker": "COAG",
       "name": "Hemab Therapeutics Holdings",
-      "weight": "0.000120111885",
+      "weight": "0.000120124879",
       "market_cap": 1982779648,
       "float_factor": 0.4553
     },
     {
       "ticker": "ANRO",
       "name": "Alto Neuroscience",
-      "weight": "0.000119991725",
+      "weight": "0.000120004707",
       "market_cap": 1188477696,
       "float_factor": 0.7588
     },
     {
+      "ticker": "VSTM",
+      "name": "Verastem Oncology",
+      "weight": "0.000118318157",
+      "market_cap": 998037248,
+      "float_factor": 0.891
+    },
+    {
       "ticker": "MLYS",
       "name": "Mineralys Therapeutics",
-      "weight": "0.000117665152",
+      "weight": "0.000117677882",
       "market_cap": 1173381504,
       "float_factor": 0.7537
     },
     {
       "ticker": "TSHA",
       "name": "Taysha Gene Therapies",
-      "weight": "0.000117651046",
+      "weight": "0.000117663774",
       "market_cap": 1268317184,
       "float_factor": 0.6972
     },
     {
       "ticker": "PGEN",
       "name": "Precigen",
-      "weight": "0.000115504992",
+      "weight": "0.000115517488",
       "market_cap": 1595547392,
       "float_factor": 0.5441
     },
     {
       "ticker": "CBLL",
       "name": "CeriBell",
-      "weight": "0.000111437117",
+      "weight": "0.000111449173",
       "market_cap": 1128933632,
       "float_factor": 0.7419
     },
     {
       "ticker": "ORIC",
       "name": "ORIC Pharmaceuticals",
-      "weight": "0.000107711984",
+      "weight": "0.000107723636",
       "market_cap": 879261312,
       "float_factor": 0.9207
     },
     {
       "ticker": "CRVS",
       "name": "Corvus Pharmaceuticals",
-      "weight": "0.000105986982",
+      "weight": "0.000105998449",
       "market_cap": 920292608,
       "float_factor": 0.8656
     },
     {
       "ticker": "IRWD",
       "name": "Ironwood Pharmaceuticals",
-      "weight": "0.000105879029",
+      "weight": "0.000105890483",
       "market_cap": 968471872,
       "float_factor": 0.8217
     },
     {
       "ticker": "IART",
       "name": "Integra LifeSciences",
-      "weight": "0.000103473934",
+      "weight": "0.000103583180",
       "market_cap": 1023471808,
-      "float_factor": 0.7599
+      "float_factor": 0.7606
     },
     {
       "ticker": "NKTR",
       "name": "Nektar Therapeutics",
-      "weight": "0.000103421650",
+      "weight": "0.000103432839",
       "market_cap": 929612992,
       "float_factor": 0.8362
     },
     {
       "ticker": "KLRA",
       "name": "Kailera Therapeutics",
-      "weight": "0.000102282178",
+      "weight": "0.000102293244",
       "market_cap": 1701041280,
       "float_factor": 0.4519
     },
     {
       "ticker": "VREX",
       "name": "Varex Imaging",
-      "weight": "0.000101058206",
+      "weight": "0.000101069139",
       "market_cap": 771985472,
       "float_factor": 0.9839
     },
     {
       "ticker": "MRVI",
       "name": "Maravai LifeSciences",
-      "weight": "0.000099552278",
+      "weight": "0.000099541171",
       "market_cap": 1684401792,
-      "float_factor": 0.4442
+      "float_factor": 0.4441
     },
     {
       "ticker": "SNDX",
       "name": "Syndax Pharmaceuticals",
-      "weight": "0.000097961178",
+      "weight": "0.000097971776",
       "market_cap": 817456576,
       "float_factor": 0.9007
     },
     {
       "ticker": "OBX",
       "name": "Obsidian Therapeutics",
-      "weight": "0.000093652847",
+      "weight": "0.000093662979",
       "market_cap": 1021742784,
       "float_factor": 0.6889
     },
     {
       "ticker": "PAHC",
       "name": "Phibro Animal Health",
-      "weight": "0.000092753174",
+      "weight": "0.000092763208",
       "market_cap": 1353657472,
       "float_factor": 0.515
     },
     {
-      "ticker": "IRMD",
-      "name": "IRadimed",
-      "weight": "0.000091881161",
-      "market_cap": 1035200960,
-      "float_factor": 0.6671
-    },
-    {
       "ticker": "COLL",
       "name": "Collegium Pharmaceutical",
-      "weight": "0.000091789994",
+      "weight": "0.000091799925",
       "market_cap": 758240320,
       "float_factor": 0.9099
     },
     {
+      "ticker": "IRMD",
+      "name": "IRadimed",
+      "weight": "0.000091775396",
+      "market_cap": 1035200960,
+      "float_factor": 0.6663
+    },
+    {
       "ticker": "CTKB",
       "name": "Cytek Biosciences",
-      "weight": "0.000088990092",
+      "weight": "0.000088999720",
       "market_cap": 827862528,
       "float_factor": 0.8079
     },
     {
       "ticker": "ARDX",
       "name": "Ardelyx",
-      "weight": "0.000088378170",
+      "weight": "0.000088387732",
       "market_cap": 774227456,
       "float_factor": 0.858
     },
     {
       "ticker": "GENB",
       "name": "Generate Biomedicines",
-      "weight": "0.000084932444",
+      "weight": "0.000084941632",
       "market_cap": 1346478208,
       "float_factor": 0.4741
     },
     {
       "ticker": "NUTX",
       "name": "Nutex Health",
-      "weight": "0.000084225160",
+      "weight": "0.000084234272",
       "market_cap": 1061913664,
       "float_factor": 0.5961
     },
     {
       "ticker": "AHCO",
       "name": "AdaptHealth",
-      "weight": "0.000083953230",
+      "weight": "0.000083962312",
       "market_cap": 1002096064,
       "float_factor": 0.6297
     },
     {
       "ticker": "OMDA",
       "name": "Omada Health",
-      "weight": "0.000083844457",
+      "weight": "0.000083854454",
       "market_cap": 696063296,
       "float_factor": 0.9054
     },
     {
       "ticker": "CTY",
       "name": "City Therapeutics",
-      "weight": "0.000083515520",
+      "weight": "0.000083524555",
       "market_cap": 1294204544,
       "float_factor": 0.485
     },
     {
       "ticker": "STAA",
       "name": "STAAR Surgical",
-      "weight": "0.000082464384",
+      "weight": "0.000082473306",
       "market_cap": 1221912320,
       "float_factor": 0.5072
     },
     {
       "ticker": "RIGL",
       "name": "Rigel Pharmaceuticals",
-      "weight": "0.000082104807",
+      "weight": "0.000082113690",
       "market_cap": 768451200,
       "float_factor": 0.8031
     },
     {
       "ticker": "INBX",
       "name": "Inhibrx Biosciences",
-      "weight": "0.000082009212",
+      "weight": "0.000082018085",
       "market_cap": 1126142080,
       "float_factor": 0.5474
     },
     {
       "ticker": "KARD",
       "name": "Kardigan, Inc.",
-      "weight": "0.000081888093",
+      "weight": "0.000081896952",
       "market_cap": 1111001088,
       "float_factor": 0.554
     },
     {
       "ticker": "ADRX",
       "name": "ADARx Pharmaceuticals",
-      "weight": "0.000081529617",
+      "weight": "0.000081538437",
       "market_cap": 1535581568,
       "float_factor": 0.3991
     },
     {
       "ticker": "GLUE",
       "name": "Monte Rosa Therapeutics",
-      "weight": "0.000080155008",
+      "weight": "0.000080163679",
       "market_cap": 904916800,
       "float_factor": 0.6658
     },
     {
       "ticker": "SGMT",
       "name": "Sagimet Biosciences",
-      "weight": "0.000080007772",
+      "weight": "0.000080016427",
       "market_cap": 716533504,
       "float_factor": 0.8392
     },
     {
       "ticker": "KIDS",
       "name": "OrthoPediatrics",
-      "weight": "0.000079458567",
+      "weight": "0.000079467163",
       "market_cap": 853029184,
       "float_factor": 0.7001
     },
     {
       "ticker": "CBIO",
       "name": "Crescent Biopharma",
-      "weight": "0.000077080163",
+      "weight": "0.000077088502",
       "market_cap": 1238046336,
       "float_factor": 0.468
     },
     {
       "ticker": "OPK",
       "name": "OPKO Health",
-      "weight": "0.000074912350",
+      "weight": "0.000074920455",
       "market_cap": 1306811392,
       "float_factor": 0.4309
     },
     {
       "ticker": "HSTM",
       "name": "HealthStream",
-      "weight": "0.000073679945",
+      "weight": "0.000073687916",
       "market_cap": 771950848,
       "float_factor": 0.7174
     },
     {
       "ticker": "TCMD",
       "name": "Tactile Medical",
-      "weight": "0.000073523762",
+      "weight": "0.000073531716",
       "market_cap": 629030528,
       "float_factor": 0.8785
     },
     {
       "ticker": "SVRA",
       "name": "Savara",
-      "weight": "0.000073433293",
+      "weight": "0.000073441237",
       "market_cap": 869256640,
       "float_factor": 0.635
     },
     {
       "ticker": "PHR",
       "name": "Phreesia",
-      "weight": "0.000073274795",
+      "weight": "0.000073181317",
       "market_cap": 692812864,
-      "float_factor": 0.7949
+      "float_factor": 0.7938
     },
     {
       "ticker": "KURA",
       "name": "Kura Oncology",
-      "weight": "0.000072984996",
+      "weight": "0.000072992892",
       "market_cap": 674758976,
       "float_factor": 0.813
     },
     {
       "ticker": "DCTH",
       "name": "Delcath Systems",
-      "weight": "0.000072602881",
+      "weight": "0.000072610736",
       "market_cap": 720113024,
       "float_factor": 0.7578
     },
     {
       "ticker": "OABI",
       "name": "OmniAb",
-      "weight": "0.000071603807",
+      "weight": "0.000071611553",
       "market_cap": 660747264,
       "float_factor": 0.8145
     },
     {
       "ticker": "GERN",
       "name": "Geron",
-      "weight": "0.000071455193",
+      "weight": "0.000071462924",
       "market_cap": 624396288,
       "float_factor": 0.8601
     },
     {
       "ticker": "ANNX",
       "name": "Annexon",
-      "weight": "0.000070659441",
+      "weight": "0.000070667085",
       "market_cap": 579922496,
       "float_factor": 0.9158
     },
     {
       "ticker": "RCEL",
       "name": "AVITA Medical",
-      "weight": "0.000070306181",
+      "weight": "0.000070313787",
       "market_cap": 540909888,
       "float_factor": 0.9769
     },
     {
       "ticker": "ARDT",
       "name": "Ardent Health",
-      "weight": "0.000067604519",
+      "weight": "0.000067611833",
       "market_cap": 2364841216,
       "float_factor": 0.2149
     },
     {
       "ticker": "SI",
       "name": "Shoulder Innovations",
-      "weight": "0.000067003243",
+      "weight": "0.000067010491",
       "market_cap": 503606688,
       "float_factor": 1.0
     },
     {
       "ticker": "MGTX",
       "name": "MeiraGTx",
-      "weight": "0.000066937030",
+      "weight": "0.000066944271",
       "market_cap": 873711040,
       "float_factor": 0.5758
     },
     {
       "ticker": "AURA",
       "name": "Aura Biosciences",
-      "weight": "0.000066843269",
+      "weight": "0.000066850500",
       "market_cap": 700420096,
       "float_factor": 0.7173
     },
     {
       "ticker": "QDEL",
       "name": "QuidelOrtho",
-      "weight": "0.000066676705",
+      "weight": "0.000066683918",
       "market_cap": 550959104,
       "float_factor": 0.9096
     },
     {
       "ticker": "CGEM",
       "name": "Cullinan Therapeutics",
-      "weight": "0.000066530556",
+      "weight": "0.000066537753",
       "market_cap": 663491840,
       "float_factor": 0.7537
     },
     {
       "ticker": "ZVRA",
       "name": "Zevra Therapeutics",
-      "weight": "0.000066147420",
+      "weight": "0.000066154576",
       "market_cap": 548037568,
       "float_factor": 0.9072
     },
     {
       "ticker": "PRME",
       "name": "Prime Medicine",
-      "weight": "0.000066088983",
+      "weight": "0.000066096133",
       "market_cap": 934339968,
       "float_factor": 0.5316
     },
     {
       "ticker": "SENS",
       "name": "Senseonics Holdings",
-      "weight": "0.000065433125",
+      "weight": "0.000065440204",
       "market_cap": 593272896,
       "float_factor": 0.829
     },
     {
       "ticker": "IMMX",
       "name": "Immix Biopharma",
-      "weight": "0.000064461787",
+      "weight": "0.000064468761",
       "market_cap": 593392192,
       "float_factor": 0.8165
     },
     {
       "ticker": "OLMA",
       "name": "Olema Pharmaceuticals",
-      "weight": "0.000063827246",
+      "weight": "0.000063834151",
       "market_cap": 708734720,
       "float_factor": 0.6769
     },
     {
-      "ticker": "SGHT",
-      "name": "Sight Sciences",
-      "weight": "0.000062679834",
-      "market_cap": 727528832,
-      "float_factor": 0.6475
-    },
-    {
       "ticker": "ABUS",
       "name": "Arbutus Biopharma",
-      "weight": "0.000062646280",
+      "weight": "0.000062653058",
       "market_cap": 634632320,
       "float_factor": 0.7419
     },
     {
+      "ticker": "SGHT",
+      "name": "Sight Sciences",
+      "weight": "0.000062643052",
+      "market_cap": 727528832,
+      "float_factor": 0.6471
+    },
+    {
       "ticker": "SANA",
       "name": "Sana Biotechnology",
-      "weight": "0.000062566084",
+      "weight": "0.000062572853",
       "market_cap": 737101952,
       "float_factor": 0.638
     },
     {
       "ticker": "CERS",
       "name": "Cerus Corporation",
-      "weight": "0.000062262962",
+      "weight": "0.000062269698",
       "market_cap": 482670496,
       "float_factor": 0.9696
     },
     {
+      "ticker": "AQST",
+      "name": "Aquestive Therapeutics",
+      "weight": "0.000061938399",
+      "market_cap": 515319584,
+      "float_factor": 0.9033
+    },
+    {
       "ticker": "JANX",
       "name": "Janux Therapeutics",
-      "weight": "0.000061878557",
+      "weight": "0.000061885251",
       "market_cap": 624682688,
       "float_factor": 0.7445
     },
     {
-      "ticker": "AQST",
-      "name": "Aquestive Therapeutics",
-      "weight": "0.000061744526",
-      "market_cap": 515319584,
-      "float_factor": 0.9006
-    },
-    {
       "ticker": "NVCT",
       "name": "Nuvectis Pharma",
-      "weight": "0.000060740014",
+      "weight": "0.000060746585",
       "market_cap": 682275968,
       "float_factor": 0.6691
     },
     {
       "ticker": "GMRS",
       "name": "GMR Solutions Inc.",
-      "weight": "0.000060481348",
+      "weight": "0.000060487891",
       "market_cap": 721010496,
       "float_factor": 0.6305
     },
     {
       "ticker": "ARVN",
       "name": "Arvinas",
-      "weight": "0.000059714232",
+      "weight": "0.000059720693",
       "market_cap": 486553600,
       "float_factor": 0.9224
     },
     {
       "ticker": "MYGN",
       "name": "Myriad Genetics",
-      "weight": "0.000059435728",
+      "weight": "0.000059442158",
       "market_cap": 505989568,
       "float_factor": 0.8829
     },
     {
       "ticker": "FDMT",
       "name": "4D Molecular Therapeutics",
-      "weight": "0.000059218259",
+      "weight": "0.000059224665",
       "market_cap": 571123328,
       "float_factor": 0.7793
     },
     {
       "ticker": "AKTS",
       "name": "Aktis Oncology",
-      "weight": "0.000059020291",
+      "weight": "0.000059026676",
       "market_cap": 870446400,
       "float_factor": 0.5096
     },
     {
       "ticker": "EVH",
       "name": "Evolent Health",
-      "weight": "0.000058432311",
+      "weight": "0.000058438632",
       "market_cap": 447897856,
       "float_factor": 0.9806
     },
     {
       "ticker": "CLYM",
       "name": "Climb Bio",
-      "weight": "0.000057836578",
+      "weight": "0.000057842835",
       "market_cap": 691935680,
       "float_factor": 0.6283
     },
     {
       "ticker": "PACB",
       "name": "Pacific Biosciences",
-      "weight": "0.000057458678",
+      "weight": "0.000057496011",
       "market_cap": 441226656,
-      "float_factor": 0.9788
+      "float_factor": 0.9793
     },
     {
       "ticker": "ANGO",
       "name": "AngioDynamics",
-      "weight": "0.000057057539",
+      "weight": "0.000057063712",
       "market_cap": 474374176,
       "float_factor": 0.904
     },
     {
       "ticker": "OVID",
       "name": "Ovid Therapeutics",
-      "weight": "0.000056099417",
+      "weight": "0.000056105487",
       "market_cap": 475604448,
       "float_factor": 0.8866
     },
     {
       "ticker": "RGNX",
       "name": "REGENXBIO",
-      "weight": "0.000055230052",
+      "weight": "0.000055236027",
       "market_cap": 484678656,
       "float_factor": 0.8565
     },
     {
       "ticker": "SLDB",
       "name": "Solid Biosciences",
-      "weight": "0.000054780802",
+      "weight": "0.000054786728",
       "market_cap": 726584576,
       "float_factor": 0.5667
     },
     {
       "ticker": "EMBC",
       "name": "Embecta",
-      "weight": "0.000054495297",
+      "weight": "0.000054501193",
       "market_cap": 433117664,
       "float_factor": 0.9457
     },
     {
       "ticker": "OBIO",
       "name": "Orchestra BioMed",
-      "weight": "0.000054225882",
+      "weight": "0.000054231749",
       "market_cap": 668992128,
       "float_factor": 0.6092
     },
     {
       "ticker": "ATTO",
       "name": "Attovia Therapeutics",
-      "weight": "0.000054158826",
+      "weight": "0.000054164685",
       "market_cap": 709001472,
       "float_factor": 0.5741
     },
     {
       "ticker": "LXRX",
       "name": "Lexicon Pharmaceuticals",
-      "weight": "0.000053669689",
+      "weight": "0.000053675495",
       "market_cap": 819231616,
       "float_factor": 0.4924
     },
     {
       "ticker": "FLGT",
       "name": "Fulgent Genetics",
-      "weight": "0.000052977511",
+      "weight": "0.000052983242",
       "market_cap": 649581760,
       "float_factor": 0.613
     },
     {
       "ticker": "APMD",
       "name": "Apnimed, Inc.",
-      "weight": "0.000052685686",
+      "weight": "0.000052691386",
       "market_cap": 690654656,
       "float_factor": 0.5734
     },
     {
       "ticker": "ODTX",
       "name": "Odyssey Therapeutics",
-      "weight": "0.000052188917",
+      "weight": "0.000052194563",
       "market_cap": 796004032,
       "float_factor": 0.4928
     },
     {
       "ticker": "CTMX",
       "name": "CytomX Therapeutics",
-      "weight": "0.000050864147",
+      "weight": "0.000050869650",
       "market_cap": 462170432,
       "float_factor": 0.8272
     },
     {
       "ticker": "CCCC",
       "name": "C4 Therapeutics",
-      "weight": "0.000049914133",
+      "weight": "0.000049919533",
       "market_cap": 453045344,
       "float_factor": 0.8281
     },
     {
       "ticker": "FENC",
       "name": "Fennec Pharmaceuticals",
-      "weight": "0.000049619117",
+      "weight": "0.000049624485",
       "market_cap": 534519456,
       "float_factor": 0.6977
     },
     {
       "ticker": "SPTX",
       "name": "Seaport Therapeutics",
-      "weight": "0.000049084191",
+      "weight": "0.000049089501",
       "market_cap": 1065793280,
       "float_factor": 0.3461
     },
     {
       "ticker": "BCAX",
       "name": "Bicara Therapeutics",
-      "weight": "0.000047868559",
+      "weight": "0.000047873737",
       "market_cap": 646611264,
       "float_factor": 0.5564
     },
     {
       "ticker": "CRMD",
       "name": "CorMedix",
-      "weight": "0.000047588674",
+      "weight": "0.000047593823",
       "market_cap": 422344768,
       "float_factor": 0.8469
     },
     {
       "ticker": "AVBP",
       "name": "ArriVent BioPharma",
-      "weight": "0.000047572816",
+      "weight": "0.000047577963",
       "market_cap": 587056896,
       "float_factor": 0.6091
     },
     {
       "ticker": "MNPR",
       "name": "Monopar Therapeutics",
-      "weight": "0.000047542620",
+      "weight": "0.000047547763",
       "market_cap": 534280768,
       "float_factor": 0.6688
     },
     {
       "ticker": "PHAT",
       "name": "Phathom Pharmaceuticals",
-      "weight": "0.000047191449",
+      "weight": "0.000047196555",
       "market_cap": 437348384,
       "float_factor": 0.811
     },
     {
       "ticker": "DNA",
       "name": "Ginkgo Bioworks",
-      "weight": "0.000046989749",
+      "weight": "0.000046994832",
       "market_cap": 438811968,
       "float_factor": 0.8049
     },
     {
       "ticker": "ALMS",
       "name": "Alumis",
-      "weight": "0.000046974421",
+      "weight": "0.000046979502",
       "market_cap": 543949888,
       "float_factor": 0.6491
     },
     {
       "ticker": "EOLS",
       "name": "Evolus",
-      "weight": "0.000045971925",
+      "weight": "0.000045976898",
       "market_cap": 479865664,
       "float_factor": 0.7201
     },
     {
       "ticker": "ACRS",
       "name": "Aclaris Therapeutics",
-      "weight": "0.000045411948",
+      "weight": "0.000045416861",
       "market_cap": 571003712,
       "float_factor": 0.5978
     },
     {
       "ticker": "BVS",
       "name": "Bioventus",
-      "weight": "0.000044316691",
+      "weight": "0.000044321486",
       "market_cap": 669677824,
       "float_factor": 0.4974
     },
     {
       "ticker": "LMRI",
       "name": "Lumexa Imaging",
-      "weight": "0.000044252695",
+      "weight": "0.000044257483",
       "market_cap": 1442806016,
       "float_factor": 0.2305
     },
     {
       "ticker": "OCGN",
       "name": "Ocugen",
-      "weight": "0.000043582730",
+      "weight": "0.000043587445",
       "market_cap": 332282944,
       "float_factor": 0.9858
     },
     {
       "ticker": "ALEC",
       "name": "Alector",
-      "weight": "0.000043280567",
+      "weight": "0.000043285249",
       "market_cap": 477895392,
       "float_factor": 0.6807
     },
     {
       "ticker": "IRD",
       "name": "Opus Genetics",
-      "weight": "0.000042740486",
+      "weight": "0.000042745110",
       "market_cap": 490037504,
       "float_factor": 0.6555
     },
     {
       "ticker": "RZLT",
       "name": "Rezolute",
-      "weight": "0.000042517664",
+      "weight": "0.000042522263",
       "market_cap": 498833504,
       "float_factor": 0.6406
     },
     {
       "ticker": "STTK",
       "name": "Shattuck Labs",
-      "weight": "0.000042199039",
+      "weight": "0.000042203604",
       "market_cap": 437923008,
       "float_factor": 0.7243
     },
     {
       "ticker": "INNV",
       "name": "InnovAge",
-      "weight": "0.000041937709",
+      "weight": "0.000041942246",
       "market_cap": 1249941632,
       "float_factor": 0.2522
     },
     {
       "ticker": "STLN",
       "name": "Starling Oncology",
-      "weight": "0.000041416576",
+      "weight": "0.000041421057",
       "market_cap": 327391200,
       "float_factor": 0.9508
     },
     {
       "ticker": "MDXG",
       "name": "MiMedx Group",
-      "weight": "0.000040928172",
+      "weight": "0.000040932600",
       "market_cap": 417347168,
       "float_factor": 0.7371
     },
     {
       "ticker": "BIOA",
       "name": "BioAge Labs",
-      "weight": "0.000040388669",
+      "weight": "0.000040393038",
       "market_cap": 335037536,
       "float_factor": 0.9061
     },
     {
       "ticker": "TRXB",
       "name": "TRex Bio",
-      "weight": "0.000040229756",
+      "weight": "0.000040234109",
       "market_cap": 527120224,
       "float_factor": 0.5736
     },
     {
       "ticker": "PBYI",
       "name": "Puma Biotechnology",
-      "weight": "0.000039543500",
+      "weight": "0.000039547778",
       "market_cap": 379982912,
       "float_factor": 0.7822
     },
     {
+      "ticker": "FULC",
+      "name": "Fulcrum Therapeutics",
+      "weight": "0.000039535903",
+      "market_cap": 297125792,
+      "float_factor": 1.0
+    },
+    {
       "ticker": "VMD",
       "name": "Viemed Healthcare",
-      "weight": "0.000039496720",
+      "weight": "0.000039500992",
       "market_cap": 345206080,
       "float_factor": 0.86
     },
     {
       "ticker": "VNDA",
       "name": "Vanda Pharmaceuticals",
-      "weight": "0.000038990970",
+      "weight": "0.000038995188",
       "market_cap": 351945248,
       "float_factor": 0.8327
     },
     {
       "ticker": "RXST",
       "name": "RxSight",
-      "weight": "0.000038779798",
+      "weight": "0.000038783993",
       "market_cap": 327047968,
       "float_factor": 0.8912
     },
     {
       "ticker": "CTNM",
       "name": "Contineum Therapeutics",
-      "weight": "0.000038476783",
+      "weight": "0.000038480946",
       "market_cap": 376951808,
       "float_factor": 0.7672
     },
     {
       "ticker": "NGNE",
       "name": "Neurogene",
-      "weight": "0.000037986186",
+      "weight": "0.000037990295",
       "market_cap": 442171328,
       "float_factor": 0.6457
     },
     {
+      "ticker": "SRTA",
+      "name": "Strata Critical Medical",
+      "weight": "0.000037750386",
+      "market_cap": 428735328,
+      "float_factor": 0.6617
+    },
+    {
       "ticker": "AVTX",
       "name": "Avalo Therapeutics",
-      "weight": "0.000037724987",
+      "weight": "0.000037729069",
       "market_cap": 411122144,
       "float_factor": 0.6897
     },
     {
-      "ticker": "SRTA",
-      "name": "Strata Critical Medical",
-      "weight": "0.000037692683",
-      "market_cap": 428735328,
-      "float_factor": 0.6608
-    },
-    {
       "ticker": "NRC",
       "name": "NRC Health",
-      "weight": "0.000037679225",
+      "weight": "0.000037683302",
       "market_cap": 548364544,
       "float_factor": 0.5164
     },
     {
       "ticker": "RLMD",
       "name": "Relmada Therapeutics",
-      "weight": "0.000037609546",
+      "weight": "0.000037613615",
       "market_cap": 339289632,
       "float_factor": 0.8331
     },
     {
       "ticker": "INFU",
       "name": "InfuSystem",
-      "weight": "0.000036919256",
+      "weight": "0.000036923250",
       "market_cap": 294291936,
       "float_factor": 0.9429
     },
     {
       "ticker": "ASMB",
       "name": "Assembly Biosciences",
-      "weight": "0.000036547982",
+      "weight": "0.000036551936",
       "market_cap": 481010464,
       "float_factor": 0.5711
     },
     {
       "ticker": "DSGN",
       "name": "Design Therapeutics",
-      "weight": "0.000036017410",
+      "weight": "0.000036021307",
       "market_cap": 578247616,
       "float_factor": 0.4682
     },
     {
       "ticker": "DMAC",
       "name": "DiaMedica Therapeutics",
-      "weight": "0.000035195467",
+      "weight": "0.000035199274",
       "market_cap": 593367552,
       "float_factor": 0.4458
     },
     {
       "ticker": "MASS",
       "name": "908 Devices",
-      "weight": "0.000034670690",
+      "weight": "0.000034674441",
       "market_cap": 387132128,
       "float_factor": 0.6731
     },
     {
       "ticker": "AGEN",
       "name": "Agenus",
-      "weight": "0.000034507990",
+      "weight": "0.000034511723",
       "market_cap": 308128736,
       "float_factor": 0.8417
     },
     {
       "ticker": "BRVE",
       "name": "Braveheart Bio",
-      "weight": "0.000034164367",
+      "weight": "0.000034168063",
       "market_cap": 2259433728,
       "float_factor": 0.1137
     },
     {
       "ticker": "LTGO",
       "name": "Latigo Biotherapeutics",
-      "weight": "0.000033713153",
+      "weight": "0.000033716800",
       "market_cap": 778354304,
       "float_factor": 0.3256
     },
     {
       "ticker": "ETRA",
       "name": "Electra Therapeutics",
-      "weight": "0.000033423838",
+      "weight": "0.000033404969",
       "market_cap": 528081024,
-      "float_factor": 0.4757
+      "float_factor": 0.4754
     },
     {
       "ticker": "EBS",
       "name": "Emergent BioSolutions",
-      "weight": "0.000032845255",
+      "weight": "0.000032848809",
       "market_cap": 257075920,
       "float_factor": 0.9603
     },
     {
       "ticker": "AVIR",
       "name": "Atea Pharmaceuticals",
-      "weight": "0.000032795308",
+      "weight": "0.000032798856",
       "market_cap": 326837888,
       "float_factor": 0.7542
     },
     {
       "ticker": "DRUG",
       "name": "Bright Minds Biosciences",
-      "weight": "0.000032627392",
+      "weight": "0.000032630922",
       "market_cap": 325514016,
       "float_factor": 0.7534
     },
     {
       "ticker": "OFIX",
       "name": "Orthofix Medical",
-      "weight": "0.000032546764",
+      "weight": "0.000032550285",
       "market_cap": 246596800,
       "float_factor": 0.992
     },
     {
       "ticker": "ALT",
       "name": "Altimmune",
-      "weight": "0.000032446065",
+      "weight": "0.000032449575",
       "market_cap": 272425248,
       "float_factor": 0.8952
     },
     {
       "ticker": "TECX",
       "name": "Tectonic Therapeutic",
-      "weight": "0.000032069460",
+      "weight": "0.000032072929",
       "market_cap": 396367488,
       "float_factor": 0.6081
     },
     {
       "ticker": "MOBI",
       "name": "Mobia Medical, Inc.",
-      "weight": "0.000031652743",
+      "weight": "0.000031646973",
       "market_cap": 575906368,
-      "float_factor": 0.4131
+      "float_factor": 0.413
     },
     {
       "ticker": "NPCE",
       "name": "NeuroPace",
-      "weight": "0.000029971984",
+      "weight": "0.000029975227",
       "market_cap": 306274464,
       "float_factor": 0.7355
     },
     {
       "ticker": "INO",
       "name": "Inovio Pharmaceuticals",
-      "weight": "0.000029817207",
+      "weight": "0.000029820433",
       "market_cap": 256610432,
       "float_factor": 0.8733
     },
     {
-      "ticker": "PROK",
-      "name": "ProKidney",
-      "weight": "0.000029191206",
-      "market_cap": 473101312,
-      "float_factor": 0.4638
-    },
-    {
       "ticker": "ENTA",
       "name": "Enanta Pharmaceuticals",
-      "weight": "0.000028875639",
+      "weight": "0.000028878763",
       "market_cap": 272634944,
       "float_factor": 0.7961
     },
     {
-      "ticker": "FULC",
-      "name": "Fulcrum Therapeutics",
-      "weight": "0.000028730004",
-      "market_cap": 297125792,
-      "float_factor": 0.7268
-    },
-    {
       "ticker": "ARCT",
       "name": "Arcturus Therapeutics",
-      "weight": "0.000028648937",
+      "weight": "0.000028652037",
       "market_cap": 279722816,
       "float_factor": 0.7698
     },
     {
       "ticker": "KROS",
       "name": "Keros Therapeutics",
-      "weight": "0.000028569044",
+      "weight": "0.000028572135",
       "market_cap": 240987312,
       "float_factor": 0.891
     },
     {
       "ticker": "SGP",
       "name": "SpyGlass Pharma",
-      "weight": "0.000028406041",
+      "weight": "0.000028409114",
       "market_cap": 1045001088,
       "float_factor": 0.2043
     },
     {
       "ticker": "GDRX",
       "name": "GoodRx",
-      "weight": "0.000028338969",
+      "weight": "0.000028342035",
       "market_cap": 681796480,
       "float_factor": 0.3124
     },
     {
       "ticker": "PEPG",
       "name": "PepGen",
-      "weight": "0.000028080101",
+      "weight": "0.000028083139",
       "market_cap": 447741088,
       "float_factor": 0.4714
     },
     {
       "ticker": "TMCI",
       "name": "Treace Medical Concepts",
-      "weight": "0.000027348459",
+      "weight": "0.000027351418",
       "market_cap": 278628288,
       "float_factor": 0.7377
     },
     {
       "ticker": "RCKT",
       "name": "Rocket Pharmaceuticals",
-      "weight": "0.000027052759",
+      "weight": "0.000027055686",
       "market_cap": 253468832,
       "float_factor": 0.8022
     },
     {
       "ticker": "CV",
       "name": "CapsoVision",
-      "weight": "0.000026314967",
+      "weight": "0.000026317814",
       "market_cap": 336132928,
       "float_factor": 0.5884
     },
     {
       "ticker": "EVMN",
       "name": "Evommune",
-      "weight": "0.000026052571",
+      "weight": "0.000026055389",
       "market_cap": 331625888,
       "float_factor": 0.5905
     },
     {
       "ticker": "DTIL",
       "name": "Precision BioSciences",
-      "weight": "0.000025709457",
+      "weight": "0.000025712239",
       "market_cap": 279791936,
       "float_factor": 0.6906
     },
     {
       "ticker": "EDIT",
       "name": "Editas Medicine",
-      "weight": "0.000025398857",
+      "weight": "0.000025401605",
       "market_cap": 271637952,
       "float_factor": 0.7028
     },
     {
       "ticker": "CAMP",
       "name": "CAMP4 Therapeutics",
-      "weight": "0.000024954360",
+      "weight": "0.000024957060",
       "market_cap": 306868032,
       "float_factor": 0.6112
     },
     {
-      "ticker": "ASPE",
-      "name": "Aspen Neuroscience",
-      "weight": "0.000024689513",
-      "market_cap": 410589824,
-      "float_factor": 0.452
-    },
-    {
       "ticker": "BLSM",
       "name": "BlossomHill Therapeutics",
-      "weight": "0.000024616727",
+      "weight": "0.000024619390",
       "market_cap": 320391872,
       "float_factor": 0.5775
     },
     {
       "ticker": "SABS",
       "name": "SAB Biotherapeutics",
-      "weight": "0.000024542902",
+      "weight": "0.000024545558",
       "market_cap": 283779840,
       "float_factor": 0.65
     },
     {
       "ticker": "CLPT",
       "name": "ClearPoint Neuro",
-      "weight": "0.000024527576",
+      "weight": "0.000024530229",
       "market_cap": 227905856,
       "float_factor": 0.8089
     },
     {
       "ticker": "OSUR",
       "name": "OraSure Technologies",
-      "weight": "0.000024423798",
+      "weight": "0.000024427328",
       "market_cap": 222332192,
       "float_factor": 0.8257
     },
     {
+      "ticker": "ASPE",
+      "name": "Aspen Neuroscience",
+      "weight": "0.000024269269",
+      "market_cap": 410589824,
+      "float_factor": 0.4442
+    },
+    {
       "ticker": "IPSC",
       "name": "Century Therapeutics",
-      "weight": "0.000024245694",
+      "weight": "0.000024230584",
       "market_cap": 325058624,
-      "float_factor": 0.5606
+      "float_factor": 0.5602
+    },
+    {
+      "ticker": "PROK",
+      "name": "ProKidney",
+      "weight": "0.000023906701",
+      "market_cap": 473101312,
+      "float_factor": 0.3798
     },
     {
       "ticker": "QSI",
       "name": "Quantum-Si",
-      "weight": "0.000023901905",
+      "weight": "0.000023904490",
       "market_cap": 218006448,
       "float_factor": 0.8241
     },
     {
       "ticker": "CABA",
       "name": "Cabaletta Bio",
-      "weight": "0.000023568747",
+      "weight": "0.000023571297",
       "market_cap": 198139168,
       "float_factor": 0.8941
     },
     {
       "ticker": "UTMD",
       "name": "Utah Medical Products",
-      "weight": "0.000023127775",
+      "weight": "0.000023130277",
       "market_cap": 201946976,
       "float_factor": 0.8608
     },
     {
       "ticker": "SPRY",
       "name": "ARS Pharmaceuticals",
-      "weight": "0.000023067185",
+      "weight": "0.000023069681",
       "market_cap": 354865248,
       "float_factor": 0.4886
     },
     {
       "ticker": "GYRE",
       "name": "Gyre Therapeutics",
-      "weight": "0.000022989134",
+      "weight": "0.000022991621",
       "market_cap": 480492384,
       "float_factor": 0.3596
     },
     {
       "ticker": "KYTX",
       "name": "Kyverna Therapeutics",
-      "weight": "0.000022647826",
+      "weight": "0.000022650276",
       "market_cap": 289556608,
       "float_factor": 0.5879
     },
     {
       "ticker": "ALLO",
       "name": "Allogene Therapeutics",
-      "weight": "0.000022459349",
+      "weight": "0.000022461778",
       "market_cap": 226451024,
       "float_factor": 0.7455
     },
     {
       "ticker": "IMRX",
       "name": "Immuneering",
-      "weight": "0.000022208095",
+      "weight": "0.000022210498",
       "market_cap": 219547104,
       "float_factor": 0.7603
     },
     {
       "ticker": "NAUT",
       "name": "Nautilus Biotechnology",
-      "weight": "0.000022027618",
+      "weight": "0.000022030001",
       "market_cap": 266208352,
       "float_factor": 0.6219
     },
     {
       "ticker": "EIKN",
       "name": "Eikon Therapeutics",
-      "weight": "0.000021961973",
+      "weight": "0.000021964349",
       "market_cap": 267137440,
       "float_factor": 0.6179
     },
     {
       "ticker": "BNTC",
       "name": "Benitec Biopharma",
-      "weight": "0.000021672519",
+      "weight": "0.000021674864",
       "market_cap": 286785216,
       "float_factor": 0.568
     },
     {
       "ticker": "IKT",
       "name": "Inhibikase Therapeutics",
-      "weight": "0.000021600617",
+      "weight": "0.000021602953",
       "market_cap": 211807136,
       "float_factor": 0.7665
     },
     {
       "ticker": "ANIK",
       "name": "Anika Therapeutics",
-      "weight": "0.000021584661",
+      "weight": "0.000021586996",
       "market_cap": 192356688,
       "float_factor": 0.8434
     },
     {
-      "ticker": "ACH",
-      "name": "Accendra Health",
-      "weight": "0.000021034249",
-      "market_cap": 216570448,
-      "float_factor": 0.73
-    },
-    {
       "ticker": "LYEL",
       "name": "Lyell Immunopharma",
-      "weight": "0.000020479008",
+      "weight": "0.000020481224",
       "market_cap": 498164544,
       "float_factor": 0.309
     },
     {
       "ticker": "TKNO",
       "name": "Alpha Teknova",
-      "weight": "0.000020269849",
+      "weight": "0.000020272041",
       "market_cap": 474289568,
       "float_factor": 0.3212
     },
     {
-      "ticker": "CYPH",
-      "name": "Cypherpunk Technologies",
-      "weight": "0.000019888989",
-      "market_cap": 149488704,
-      "float_factor": 1.0
-    },
-    {
       "ticker": "TARA",
       "name": "Protara Therapeutics",
-      "weight": "0.000019806966",
+      "weight": "0.000019809109",
       "market_cap": 159467200,
       "float_factor": 0.9336
     },
     {
+      "ticker": "CYPH",
+      "name": "Cypherpunk Technologies",
+      "weight": "0.000019785123",
+      "market_cap": 149488704,
+      "float_factor": 0.9947
+    },
+    {
       "ticker": "LCTX",
       "name": "Lineage Cell Therapeutics",
-      "weight": "0.000019632650",
+      "weight": "0.000019634774",
       "market_cap": 197582608,
       "float_factor": 0.7468
     },
     {
       "ticker": "ANTX",
       "name": "AN2 Therapeutics",
-      "weight": "0.000019601663",
+      "weight": "0.000019603783",
       "market_cap": 264798944,
       "float_factor": 0.5564
     },
     {
       "ticker": "LRMR",
       "name": "Larimar Therapeutics",
-      "weight": "0.000019344270",
+      "weight": "0.000019346363",
       "market_cap": 294023264,
       "float_factor": 0.4945
     },
     {
       "ticker": "LXEO",
       "name": "Lexeo Therapeutics",
-      "weight": "0.000019171320",
+      "weight": "0.000019173394",
       "market_cap": 259128320,
       "float_factor": 0.5561
     },
     {
       "ticker": "GLAS",
       "name": "Glass House Brands",
-      "weight": "0.000018710237",
+      "weight": "0.000018712262",
       "market_cap": 178169296,
       "float_factor": 0.7893
     },
     {
       "ticker": "QTTB",
       "name": "Q32 Bio",
-      "weight": "0.000018550962",
+      "weight": "0.000018552969",
       "market_cap": 310310656,
       "float_factor": 0.4493
     },
     {
       "ticker": "PALI",
       "name": "Palisade Bio",
-      "weight": "0.000018412570",
+      "weight": "0.000018414562",
       "market_cap": 179280400,
       "float_factor": 0.7719
     },
     {
       "ticker": "GLSI",
       "name": "Greenwich LifeSciences",
-      "weight": "0.000018412043",
+      "weight": "0.000018414035",
       "market_cap": 265675568,
       "float_factor": 0.5209
     },
     {
       "ticker": "XFOR",
       "name": "X4 Pharmaceuticals",
-      "weight": "0.000017807826",
+      "weight": "0.000017809753",
       "market_cap": 269579776,
       "float_factor": 0.4965
     },
     {
       "ticker": "AMWL",
       "name": "American Well",
-      "weight": "0.000017527424",
+      "weight": "0.000017529320",
       "market_cap": 182363472,
       "float_factor": 0.7224
     },
     {
       "ticker": "INGN",
       "name": "Inogen",
-      "weight": "0.000017522490",
+      "weight": "0.000017524386",
       "market_cap": 151592144,
       "float_factor": 0.8688
     },
     {
       "ticker": "LFCR",
       "name": "Lifecore Biomedical",
-      "weight": "0.000017057921",
+      "weight": "0.000017059766",
       "market_cap": 244871776,
       "float_factor": 0.5236
     },
     {
       "ticker": "TRDA",
       "name": "Entrada Therapeutics",
-      "weight": "0.000016921691",
+      "weight": "0.000016923522",
       "market_cap": 184398080,
       "float_factor": 0.6897
     },
     {
       "ticker": "ELDN",
       "name": "Eledon Pharmaceuticals",
-      "weight": "0.000016870925",
+      "weight": "0.000016872750",
       "market_cap": 137669328,
       "float_factor": 0.9211
     },
     {
       "ticker": "GALT",
       "name": "Galectin Therapeutics",
-      "weight": "0.000016625857",
+      "weight": "0.000016619948",
       "market_cap": 263284016,
-      "float_factor": 0.4746
+      "float_factor": 0.4744
     },
     {
       "ticker": "SMTI",
       "name": "Sanara MedTech",
-      "weight": "0.000016543052",
+      "weight": "0.000016544842",
       "market_cap": 303676000,
       "float_factor": 0.4094
     },
     {
       "ticker": "RNA",
       "name": "Atrium Therapeutics",
-      "weight": "0.000016504645",
+      "weight": "0.000016506430",
       "market_cap": 137410496,
       "float_factor": 0.9028
     },
     {
       "ticker": "YARW",
       "name": "Yarrow Bioscience",
-      "weight": "0.000016081736",
+      "weight": "0.000016083476",
       "market_cap": 210851632,
       "float_factor": 0.5733
     },
     {
       "ticker": "MXCT",
       "name": "MaxCyte",
-      "weight": "0.000015574285",
+      "weight": "0.000015575970",
       "market_cap": 129062864,
       "float_factor": 0.907
     },
     {
       "ticker": "PDEX",
       "name": "Pro-Dex",
-      "weight": "0.000015509710",
+      "weight": "0.000015538970",
       "market_cap": 213696064,
-      "float_factor": 0.5455
+      "float_factor": 0.5465
     },
     {
       "ticker": "SIGA",
       "name": "SIGA Technologies",
-      "weight": "0.000015318112",
+      "weight": "0.000015319769",
       "market_cap": 201194048,
       "float_factor": 0.5722
     },
     {
       "ticker": "MGNX",
       "name": "MacroGenics",
-      "weight": "0.000015244990",
+      "weight": "0.000015246639",
       "market_cap": 131652424,
       "float_factor": 0.8704
     },
     {
       "ticker": "PYXS",
       "name": "Pyxis Oncology",
-      "weight": "0.000015117214",
+      "weight": "0.000015118850",
       "market_cap": 230843152,
       "float_factor": 0.4922
     },
     {
       "ticker": "NAGE",
       "name": "Niagen Bioscience",
-      "weight": "0.000014951236",
+      "weight": "0.000014952854",
       "market_cap": 150474112,
       "float_factor": 0.7468
     },
     {
-      "ticker": "LAB",
-      "name": "Standard BioTools",
-      "weight": "0.000014767357",
-      "market_cap": 244984000,
-      "float_factor": 0.4531
-    },
-    {
       "ticker": "TLSI",
       "name": "TriSalus Life Sciences",
-      "weight": "0.000014686651",
+      "weight": "0.000014688240",
       "market_cap": 137280336,
       "float_factor": 0.8041
     },
     {
       "ticker": "KRRO",
       "name": "Korro Bio",
-      "weight": "0.000014654320",
+      "weight": "0.000014655906",
       "market_cap": 155099808,
       "float_factor": 0.7101
     },
     {
       "ticker": "MPLT",
       "name": "MapLight Therapeutics",
-      "weight": "0.000014651857",
+      "weight": "0.000014653442",
       "market_cap": 367911264,
       "float_factor": 0.2993
     },
     {
       "ticker": "ORMP",
       "name": "Oramed Pharmaceuticals",
-      "weight": "0.000014564895",
+      "weight": "0.000014566470",
       "market_cap": 169595184,
       "float_factor": 0.6455
     },
     {
       "ticker": "HUMA",
       "name": "Humacyte",
-      "weight": "0.000014407817",
+      "weight": "0.000014409376",
       "market_cap": 119953224,
       "float_factor": 0.9028
     },
     {
       "ticker": "LUNG",
       "name": "Pulmonx",
-      "weight": "0.000014195247",
+      "weight": "0.000014207442",
       "market_cap": 123248376,
-      "float_factor": 0.8657
+      "float_factor": 0.8663
     },
     {
       "ticker": "OPRX",
       "name": "OptimizeRx",
-      "weight": "0.000013877678",
+      "weight": "0.000013879179",
       "market_cap": 135561936,
       "float_factor": 0.7694
     },
     {
       "ticker": "ZNTL",
       "name": "Zentalis Pharmaceuticals",
-      "weight": "0.000013619298",
+      "weight": "0.000013620771",
       "market_cap": 140520176,
       "float_factor": 0.7285
     },
     {
       "ticker": "FATE",
       "name": "Fate Therapeutics",
-      "weight": "0.000013580709",
+      "weight": "0.000013582178",
       "market_cap": 115542496,
       "float_factor": 0.8834
     },
     {
       "ticker": "CYH",
       "name": "Community Health Systems",
-      "weight": "0.000013425525",
+      "weight": "0.000013426977",
       "market_cap": 177693584,
       "float_factor": 0.5679
     },
     {
       "ticker": "IVVD",
       "name": "Invivyd",
-      "weight": "0.000013103756",
+      "weight": "0.000013105174",
       "market_cap": 131319808,
       "float_factor": 0.75
     },
     {
       "ticker": "KRMD",
       "name": "KORU Medical Systems",
-      "weight": "0.000013026574",
+      "weight": "0.000013027984",
       "market_cap": 138366816,
       "float_factor": 0.7076
     },
     {
       "ticker": "CMPX",
       "name": "Compass Therapeutics",
-      "weight": "0.000012662787",
+      "weight": "0.000012664157",
       "market_cap": 129663304,
       "float_factor": 0.734
     },
     {
       "ticker": "CAPR",
       "name": "Capricor Therapeutics",
-      "weight": "0.000012614925",
+      "weight": "0.000012616290",
       "market_cap": 111051432,
       "float_factor": 0.8538
     },
     {
-      "ticker": "ARTV",
-      "name": "Artiva Biotherapeutics",
-      "weight": "0.000012388525",
-      "market_cap": 228377456,
-      "float_factor": 0.4077
-    },
-    {
       "ticker": "ANVS",
       "name": "Annovis Bio",
-      "weight": "0.000012383622",
+      "weight": "0.000012384961",
       "market_cap": 110400080,
       "float_factor": 0.8431
     },
     {
+      "ticker": "ARTV",
+      "name": "Artiva Biotherapeutics",
+      "weight": "0.000012233528",
+      "market_cap": 228377456,
+      "float_factor": 0.4026
+    },
+    {
       "ticker": "CDXS",
       "name": "Codexis",
-      "weight": "0.000012139678",
+      "weight": "0.000012140992",
       "market_cap": 111789480,
       "float_factor": 0.8162
     },
     {
       "ticker": "STRO",
       "name": "Sutro Biopharma",
-      "weight": "0.000011765163",
+      "weight": "0.000011766436",
       "market_cap": 142772144,
       "float_factor": 0.6194
     },
     {
-      "ticker": "VXRT",
-      "name": "Vaxart",
-      "weight": "0.000011666622",
-      "market_cap": 89000160,
-      "float_factor": 0.9853
-    },
-    {
       "ticker": "BBTX",
       "name": "Bambusa Therapeutics",
-      "weight": "0.000011352941",
+      "weight": "0.000011354169",
       "market_cap": 929827776,
       "float_factor": 0.0918
     },
     {
       "ticker": "QTRX",
       "name": "Quanterix",
-      "weight": "0.000011341905",
+      "weight": "0.000011320674",
       "market_cap": 106826456,
-      "float_factor": 0.798
+      "float_factor": 0.7964
     },
     {
       "ticker": "AKBA",
       "name": "Akebia Therapeutics",
-      "weight": "0.000011302740",
+      "weight": "0.000011303962",
       "market_cap": 86464528,
       "float_factor": 0.9825
     },
     {
       "ticker": "SPRB",
       "name": "Spruce Biosciences",
-      "weight": "0.000011202933",
+      "weight": "0.000011204145",
       "market_cap": 113609728,
       "float_factor": 0.7412
     },
     {
       "ticker": "CNTN",
       "name": "Canton Strategic Holdings",
-      "weight": "0.000011182445",
+      "weight": "0.000011183655",
       "market_cap": 94700944,
       "float_factor": 0.8875
     },
     {
       "ticker": "PRLD",
       "name": "Prelude Therapeutics",
-      "weight": "0.000011022889",
+      "weight": "0.000011024081",
       "market_cap": 297062176,
       "float_factor": 0.2789
     },
     {
       "ticker": "LYCA",
       "name": "Lycia Therapeutics",
-      "weight": "0.000010952860",
+      "weight": "0.000010954045",
       "market_cap": 2492224000,
       "float_factor": 0.033
     },
     {
       "ticker": "HCAT",
       "name": "Health Catalyst",
-      "weight": "0.000010500720",
+      "weight": "0.000010501856",
       "market_cap": 99763656,
       "float_factor": 0.7911
     },
     {
       "ticker": "VOGX",
       "name": "Vogenx",
-      "weight": "0.000010494584",
+      "weight": "0.000010495720",
       "market_cap": 164742912,
       "float_factor": 0.4788
     },
     {
       "ticker": "NRXP",
       "name": "NRx Pharmaceuticals",
-      "weight": "0.000010477786",
+      "weight": "0.000010471140",
       "market_cap": 92202200,
-      "float_factor": 0.8541
+      "float_factor": 0.8535
     },
     {
       "ticker": "EQ",
       "name": "Equillium",
-      "weight": "0.000010467078",
+      "weight": "0.000010468210",
       "market_cap": 96319904,
       "float_factor": 0.8168
     },
     {
       "ticker": "SEER",
       "name": "Seer Inc",
-      "weight": "0.000010315362",
+      "weight": "0.000010316478",
       "market_cap": 112568584,
       "float_factor": 0.6888
     },
     {
       "ticker": "STIM",
       "name": "Neuronetics",
-      "weight": "0.000010281131",
+      "weight": "0.000010282243",
       "market_cap": 148576592,
       "float_factor": 0.5201
     },
     {
       "ticker": "ANIX",
       "name": "Anixa Biosciences",
-      "weight": "0.000010251657",
+      "weight": "0.000010252766",
       "market_cap": 81694928,
       "float_factor": 0.9432
     },
     {
       "ticker": "SCTX",
       "name": "Scribe Therapeutics",
-      "weight": "0.000010240788",
+      "weight": "0.000010241896",
       "market_cap": 211721472,
       "float_factor": 0.3635
     },
     {
       "ticker": "ALXO",
       "name": "ALX Oncology",
-      "weight": "0.000010173466",
+      "weight": "0.000010174567",
       "market_cap": 165296448,
       "float_factor": 0.4626
     },
     {
       "ticker": "PARK",
       "name": "Park Dental Partners",
-      "weight": "0.000010011480",
+      "weight": "0.000010012563",
       "market_cap": 89113968,
       "float_factor": 0.8444
     },
     {
       "ticker": "PMVP",
       "name": "PMV Pharmaceuticals",
-      "weight": "0.000009761023",
+      "weight": "0.000009762079",
       "market_cap": 93663080,
       "float_factor": 0.7833
     },
     {
       "ticker": "WHWK",
       "name": "Whitehawk Therapeutics",
-      "weight": "0.000009755306",
+      "weight": "0.000009756361",
       "market_cap": 171126064,
       "float_factor": 0.4285
     },
     {
       "ticker": "APYX",
       "name": "Apyx Medical",
-      "weight": "0.000009714376",
+      "weight": "0.000009715427",
       "market_cap": 101097664,
       "float_factor": 0.7222
     },
     {
       "ticker": "NERV",
       "name": "Minerva Neurosciences",
-      "weight": "0.000009682532",
+      "weight": "0.000009683579",
       "market_cap": 99670480,
       "float_factor": 0.7302
     },
     {
       "ticker": "TTRX",
       "name": "Turn Therapeutics",
-      "weight": "0.000009639397",
+      "weight": "0.000009640440",
       "market_cap": 200556944,
       "float_factor": 0.3612
     },
     {
       "ticker": "GNLX",
       "name": "Genelux",
-      "weight": "0.000009523737",
+      "weight": "0.000009524767",
       "market_cap": 86688152,
       "float_factor": 0.8257
     },
     {
       "ticker": "UPB",
       "name": "Upstream Bio",
-      "weight": "0.000009292697",
+      "weight": "0.000009293702",
       "market_cap": 89342568,
       "float_factor": 0.7818
     },
     {
       "ticker": "MNOV",
       "name": "MediciNova",
-      "weight": "0.000009270865",
+      "weight": "0.000009271867",
       "market_cap": 79410632,
       "float_factor": 0.8775
     },
     {
       "ticker": "OTLK",
       "name": "Outlook Therapeutics",
-      "weight": "0.000008915121",
+      "weight": "0.000008916085",
       "market_cap": 92388344,
       "float_factor": 0.7253
     },
     {
       "ticker": "CING",
       "name": "Cingulate",
-      "weight": "0.000008736542",
+      "weight": "0.000008737487",
       "market_cap": 67184224,
       "float_factor": 0.9774
     },
     {
       "ticker": "RNAC",
       "name": "Cartesian Therapeutics",
-      "weight": "0.000008661043",
+      "weight": "0.000008661980",
       "market_cap": 175519200,
       "float_factor": 0.3709
     },
     {
       "ticker": "ABEO",
       "name": "Abeona Therapeutics",
-      "weight": "0.000008395395",
+      "weight": "0.000008396304",
       "market_cap": 165988176,
       "float_factor": 0.3802
     },
     {
       "ticker": "NKTX",
       "name": "Nkarta",
-      "weight": "0.000008392617",
+      "weight": "0.000008393525",
       "market_cap": 74572576,
       "float_factor": 0.8459
     },
     {
       "ticker": "MAIA",
       "name": "MAIA Biotechnology",
-      "weight": "0.000008347840",
+      "weight": "0.000008348743",
       "market_cap": 69160344,
       "float_factor": 0.9072
     },
     {
       "ticker": "CATX",
       "name": "Perspective Therapeutics",
-      "weight": "0.000008319466",
+      "weight": "0.000008320366",
       "market_cap": 85895744,
       "float_factor": 0.728
     },
     {
       "ticker": "RTSN",
       "name": "Retension Pharmaceuticals",
-      "weight": "0.000008276579",
+      "weight": "0.000008277474",
       "market_cap": 90813328,
       "float_factor": 0.685
     },
     {
       "ticker": "TNYA",
       "name": "Tenaya Therapeutics",
-      "weight": "0.000007682686",
+      "weight": "0.000007683517",
       "market_cap": 74076672,
       "float_factor": 0.7795
     },
     {
       "ticker": "SION",
       "name": "Sionna Therapeutics",
-      "weight": "0.000007663428",
+      "weight": "0.000007664257",
       "market_cap": 127111944,
       "float_factor": 0.4531
     },
     {
       "ticker": "BBOT",
       "name": "BridgeBio Oncology Therapeutics",
-      "weight": "0.000007649501",
+      "weight": "0.000007650328",
       "market_cap": 113154280,
       "float_factor": 0.5081
     },
     {
       "ticker": "CHRS",
       "name": "Coherus BioSciences",
-      "weight": "0.000007280588",
+      "weight": "0.000007281375",
       "market_cap": 57642776,
       "float_factor": 0.9493
     },
     {
       "ticker": "LENZ",
       "name": "LENZ Therapeutics",
-      "weight": "0.000007233147",
+      "weight": "0.000007233930",
       "market_cap": 81379312,
       "float_factor": 0.668
     },
     {
       "ticker": "LFMD",
       "name": "LifeMD",
-      "weight": "0.000007146609",
+      "weight": "0.000007143822",
       "market_cap": 65250680,
-      "float_factor": 0.8232
+      "float_factor": 0.8228
     },
     {
       "ticker": "COYA",
       "name": "Coya Therapeutics",
-      "weight": "0.000007118992",
+      "weight": "0.000007119762",
       "market_cap": 71546432,
       "float_factor": 0.7479
     },
     {
       "ticker": "DERM",
       "name": "Journey Medical",
-      "weight": "0.000007014897",
+      "weight": "0.000007015655",
       "market_cap": 95419576,
       "float_factor": 0.5526
     },
     {
       "ticker": "LUCD",
       "name": "Lucid Diagnostics",
-      "weight": "0.000006958571",
+      "weight": "0.000006959324",
       "market_cap": 70464664,
       "float_factor": 0.7422
     },
     {
       "ticker": "AVXL",
       "name": "Anavex Life Sciences",
-      "weight": "0.000006931452",
+      "weight": "0.000006932201",
       "market_cap": 53773436,
       "float_factor": 0.9688
     },
     {
       "ticker": "FHTX",
       "name": "Foghorn Therapeutics",
-      "weight": "0.000006889792",
+      "weight": "0.000006890538",
       "market_cap": 118726048,
       "float_factor": 0.4362
     },
     {
       "ticker": "PDSB",
       "name": "PDS Biotechnology",
-      "weight": "0.000006866848",
+      "weight": "0.000006867591",
       "market_cap": 70372600,
       "float_factor": 0.7334
     },
     {
-      "ticker": "RANI",
-      "name": "Rani Therapeutics",
-      "weight": "0.000006835044",
-      "market_cap": 72019912,
-      "float_factor": 0.7133
-    },
-    {
       "ticker": "STXS",
       "name": "Stereotaxis",
-      "weight": "0.000006817230",
+      "weight": "0.000006817968",
       "market_cap": 77658912,
       "float_factor": 0.6598
     },
     {
       "ticker": "ALDX",
       "name": "Aldeyra Therapeutics",
-      "weight": "0.000006652589",
+      "weight": "0.000006653308",
       "market_cap": 57887956,
       "float_factor": 0.8638
     },
     {
       "ticker": "VTVT",
       "name": "vTv Therapeutics",
-      "weight": "0.000006595011",
+      "weight": "0.000006595724",
       "market_cap": 89503208,
       "float_factor": 0.5538
     },
     {
-      "ticker": "VANI",
-      "name": "Vivani Medical",
-      "weight": "0.000006341924",
-      "market_cap": 138257120,
-      "float_factor": 0.3448
-    },
-    {
       "ticker": "OWLT",
       "name": "Owlet, Inc.",
-      "weight": "0.000006254742",
+      "weight": "0.000006232101",
       "market_cap": 85483416,
-      "float_factor": 0.55
+      "float_factor": 0.5479
+    },
+    {
+      "ticker": "VANI",
+      "name": "Vivani Medical",
+      "weight": "0.000006220262",
+      "market_cap": 138257120,
+      "float_factor": 0.3381
     },
     {
       "ticker": "VYGR",
       "name": "Voyager Therapeutics",
-      "weight": "0.000006146293",
+      "weight": "0.000006146958",
       "market_cap": 65340640,
       "float_factor": 0.707
     },
     {
       "ticker": "OM",
       "name": "Outset Medical",
-      "weight": "0.000005974223",
+      "weight": "0.000005981764",
       "market_cap": 54541804,
-      "float_factor": 0.8233
+      "float_factor": 0.8242
     },
     {
       "ticker": "BDSX",
       "name": "Biodesix",
-      "weight": "0.000005942156",
+      "weight": "0.000005942799",
       "market_cap": 93032608,
       "float_factor": 0.4801
     },
     {
       "ticker": "BOLD",
       "name": "Boundless Bio",
-      "weight": "0.000005940477",
+      "weight": "0.000005941120",
       "market_cap": 63480948,
       "float_factor": 0.7034
     },
     {
       "ticker": "SPRO",
       "name": "Spero Therapeutics",
-      "weight": "0.000005916415",
+      "weight": "0.000005917055",
       "market_cap": 54127792,
       "float_factor": 0.8215
     },
     {
       "ticker": "XBIT",
       "name": "XBiotech",
-      "weight": "0.000005851448",
+      "weight": "0.000005844430",
       "market_cap": 70121784,
-      "float_factor": 0.6272
+      "float_factor": 0.6264
     },
     {
       "ticker": "FBIO",
       "name": "Fortress Biotech",
-      "weight": "0.000005787080",
+      "weight": "0.000005787707",
       "market_cap": 61073552,
       "float_factor": 0.7122
     },
     {
       "ticker": "OKUR",
       "name": "OnKure Therapeutics",
-      "weight": "0.000005639053",
+      "weight": "0.000005639663",
       "market_cap": 112035768,
       "float_factor": 0.3783
     },
     {
       "ticker": "SERA",
       "name": "Sera Prognostics",
-      "weight": "0.000005517600",
+      "weight": "0.000005488044",
       "market_cap": 58859364,
-      "float_factor": 0.7046
+      "float_factor": 0.7007
     },
     {
       "ticker": "GOSS",
       "name": "Gossamer Bio",
-      "weight": "0.000005383073",
+      "weight": "0.000005383656",
       "market_cap": 52172804,
       "float_factor": 0.7755
     },
     {
       "ticker": "ZURA",
       "name": "Zura Bio",
-      "weight": "0.000005337840",
+      "weight": "0.000005338418",
       "market_cap": 84795256,
       "float_factor": 0.4731
     },
     {
       "ticker": "CRBP",
       "name": "Corbus Pharmaceuticals",
-      "weight": "0.000005310275",
+      "weight": "0.000005310849",
       "market_cap": 59759604,
       "float_factor": 0.6679
     },
     {
       "ticker": "HRTX",
       "name": "Heron Therapeutics",
-      "weight": "0.000005260835",
+      "weight": "0.000005261404",
       "market_cap": 51126512,
       "float_factor": 0.7734
     },
     {
       "ticker": "VRCA",
       "name": "Verrica Pharmaceuticals",
-      "weight": "0.000005210752",
+      "weight": "0.000005211316",
       "market_cap": 58407880,
       "float_factor": 0.6705
     },
     {
       "ticker": "LNSR",
       "name": "LENSAR",
-      "weight": "0.000005178074",
+      "weight": "0.000005178635",
       "market_cap": 53848776,
       "float_factor": 0.7228
     },
     {
       "ticker": "ATRA",
       "name": "Atara Biotherapeutics",
-      "weight": "0.000005159739",
+      "weight": "0.000005160298",
       "market_cap": 82730112,
       "float_factor": 0.4688
     },
     {
       "ticker": "ORGO",
       "name": "Organogenesis",
-      "weight": "0.000004897591",
+      "weight": "0.000004898121",
       "market_cap": 78296400,
       "float_factor": 0.4701
     },
     {
       "ticker": "JYNT",
       "name": "The Joint Corp.",
-      "weight": "0.000004847659",
+      "weight": "0.000004848183",
       "market_cap": 86515816,
       "float_factor": 0.4211
     },
     {
       "ticker": "ARMP",
       "name": "Armata Pharmaceuticals",
-      "weight": "0.000003677221",
+      "weight": "0.000003677619",
       "market_cap": 86286904,
       "float_factor": 0.3203
     },
     {
+      "ticker": "RANI",
+      "name": "Rani Therapeutics",
+      "weight": "0.000003578773",
+      "market_cap": 72019912,
+      "float_factor": 0.3734
+    },
+    {
       "ticker": "INKT",
       "name": "MiNK Therapeutics",
-      "weight": "0.000003463483",
+      "weight": "0.000003463857",
       "market_cap": 64067888,
       "float_factor": 0.4063
     },
     {
-      "ticker": "RLYB",
-      "name": "Rallybio",
-      "weight": "0.000003371185",
-      "market_cap": 92820000,
-      "float_factor": 0.273
-    },
-    {
       "ticker": "PLYX",
       "name": "Polaryx Therapeutics",
-      "weight": "0.000001964676",
+      "weight": "0.000001964888",
       "market_cap": 102682744,
       "float_factor": 0.1438
     },
     {
       "ticker": "AIRS",
       "name": "AirSculpt Technologies",
-      "weight": "0.000001414053",
+      "weight": "0.000001414206",
       "market_cap": 58615928,
       "float_factor": 0.1813
     },
     {
       "ticker": "IMDX",
       "name": "Insight Molecular Diagnostics",
-      "weight": "0.000000702361",
+      "weight": "0.000000702437",
       "market_cap": 79644496,
       "float_factor": 0.0663
     },
     {
       "ticker": "PIII",
       "name": "P3 Health Partners",
-      "weight": "0.000000640928",
+      "weight": "0.000000640997",
       "market_cap": 416553888,
       "float_factor": 0.0116
     }

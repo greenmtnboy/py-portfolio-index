@@ -2,34 +2,34 @@
   "name": "Mega Cap",
   "source": "company market caps from companiesmarketcap.com, floats from Yahoo",
   "weighting": "float-adjusted market cap",
-  "as_of": "2026-12-12",
-  "total_market_cap": 50940884574208,
+  "as_of": "2026-12-14",
+  "total_market_cap": 50938700947456,
   "components": [
     {
       "ticker": "AAPL",
       "name": "Apple",
-      "weight": "0.104165859369",
+      "weight": "0.104169509682",
       "market_cap": 4921323159552,
       "float_factor": 0.9983
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft",
-      "weight": "0.069164365146",
+      "weight": "0.069166788893",
       "market_cap": 3266857140224,
       "float_factor": 0.9986
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "weight": "0.062423697965",
+      "weight": "0.062416151022",
       "market_cap": 3060719943680,
-      "float_factor": 0.9619
+      "float_factor": 0.9618
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet (Google)",
-      "weight": "0.061489108385",
+      "weight": "0.061491263165",
       "market_cap": 3255450992640,
       "float_factor": 0.8909,
       "listings": [
@@ -39,35 +39,35 @@
     {
       "ticker": "AMZN",
       "name": "Amazon",
-      "weight": "0.052647302339",
+      "weight": "0.052649147273",
       "market_cap": 2729127968768,
       "float_factor": 0.9099
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom",
-      "weight": "0.035114591967",
+      "weight": "0.035115822497",
       "market_cap": 1674589372416,
       "float_factor": 0.989
     },
     {
       "ticker": "META",
       "name": "Meta Platforms (Facebook)",
-      "weight": "0.032224563926",
+      "weight": "0.032225693181",
       "market_cap": 1757006921728,
       "float_factor": 0.865
     },
     {
       "ticker": "LLY",
       "name": "Eli Lilly",
-      "weight": "0.025899405530",
+      "weight": "0.025900053452",
       "market_cap": 1224649736192,
-      "float_factor": 0.9975
+      "float_factor": 0.9974
     },
     {
       "ticker": "BRK.B",
       "name": "Berkshire Hathaway",
-      "weight": "0.025165839387",
+      "weight": "0.025166721281",
       "market_cap": 1191260454912,
       "float_factor": 0.9964,
       "listings": [
@@ -77,751 +77,751 @@
     {
       "ticker": "TSLA",
       "name": "Tesla",
-      "weight": "0.020894694421",
+      "weight": "0.020895426640",
       "market_cap": 1380184621056,
       "float_factor": 0.714
     },
     {
       "ticker": "MU",
       "name": "Micron Technology",
-      "weight": "0.018093393841",
+      "weight": "0.018094027893",
       "market_cap": 858861535232,
       "float_factor": 0.9936
     },
     {
       "ticker": "JPM",
       "name": "JPMorgan Chase",
-      "weight": "0.016964210865",
+      "weight": "0.016964805346",
       "market_cap": 804384145408,
       "float_factor": 0.9947
     },
     {
       "ticker": "V",
       "name": "Visa",
-      "weight": "0.015476563254",
+      "weight": "0.015476105102",
       "market_cap": 800530038784,
       "float_factor": 0.9118
     },
     {
       "ticker": "AMD",
       "name": "AMD",
-      "weight": "0.014537181613",
+      "weight": "0.014537691043",
       "market_cap": 695590977536,
       "float_factor": 0.9857
     },
     {
       "ticker": "SPCX",
       "name": "SpaceX",
-      "weight": "0.014344146000",
+      "weight": "0.014344648666",
       "market_cap": 1965994803200,
       "float_factor": 0.3441
     },
     {
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
-      "weight": "0.013172354384",
+      "weight": "0.013172815986",
       "market_cap": 622241579008,
       "float_factor": 0.9984
     },
     {
       "ticker": "XOM",
       "name": "Exxon Mobil",
-      "weight": "0.013156455083",
+      "weight": "0.013156916129",
       "market_cap": 622244593664,
       "float_factor": 0.9972
     },
     {
       "ticker": "WMT",
       "name": "Walmart",
-      "weight": "0.012729293069",
+      "weight": "0.012729739145",
       "market_cap": 983236411392,
       "float_factor": 0.6106
     },
     {
       "ticker": "MA",
       "name": "Mastercard",
-      "weight": "0.012108607087",
+      "weight": "0.012109031412",
       "market_cap": 576134905856,
       "float_factor": 0.9913
     },
     {
       "ticker": "ABBV",
       "name": "AbbVie",
-      "weight": "0.010878631653",
+      "weight": "0.010879012876",
       "market_cap": 513987444736,
       "float_factor": 0.9983
     },
     {
       "ticker": "COST",
       "name": "Costco",
-      "weight": "0.009834687829",
-      "market_cap": 465505517568,
-      "float_factor": 0.9964
+      "weight": "0.009849939418",
+      "market_cap": 465493983232,
+      "float_factor": 0.998
     },
     {
       "ticker": "CSCO",
       "name": "Cisco",
-      "weight": "0.009812947910",
+      "weight": "0.009813291788",
       "market_cap": 463553069056,
       "float_factor": 0.9984
     },
     {
       "ticker": "PG",
       "name": "Procter & Gamble",
-      "weight": "0.008489083103",
+      "weight": "0.008489380588",
       "market_cap": 401115512832,
       "float_factor": 0.9982
     },
     {
       "ticker": "PLTR",
       "name": "Palantir",
-      "weight": "0.008064115191",
+      "weight": "0.008064397784",
       "market_cap": 433299947520,
       "float_factor": 0.8778
     },
     {
       "ticker": "CVX",
       "name": "Chevron",
-      "weight": "0.007819244841",
+      "weight": "0.007819518853",
       "market_cap": 387265298432,
       "float_factor": 0.9523
     },
     {
       "ticker": "KO",
       "name": "Coca-Cola",
-      "weight": "0.007734415407",
+      "weight": "0.007734600542",
       "market_cap": 405153153024,
       "float_factor": 0.9004
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "weight": "0.007605982297",
+      "weight": "0.007606248836",
       "market_cap": 361092218880,
       "float_factor": 0.9935
     },
     {
       "ticker": "GE",
       "name": "General Electric",
-      "weight": "0.007557058044",
+      "weight": "0.007557398715",
       "market_cap": 357736120320,
       "float_factor": 0.9963
     },
     {
       "ticker": "HD",
       "name": "Home Depot",
-      "weight": "0.007308574622",
+      "weight": "0.007308830738",
       "market_cap": 345276809216,
       "float_factor": 0.9984
     },
     {
       "ticker": "MRK",
       "name": "Merck",
-      "weight": "0.007262393545",
+      "weight": "0.007262648043",
       "market_cap": 343088234496,
       "float_factor": 0.9984
     },
     {
       "ticker": "BAC",
       "name": "Bank of America",
-      "weight": "0.006605853935",
+      "weight": "0.006606085426",
       "market_cap": 312786485248,
       "float_factor": 0.9961
     },
     {
       "ticker": "UNH",
       "name": "UnitedHealth",
-      "weight": "0.006472504719",
+      "weight": "0.006472731537",
       "market_cap": 306161975296,
       "float_factor": 0.9971
     },
     {
       "ticker": "PM",
       "name": "Philip Morris International",
-      "weight": "0.005916270073",
+      "weight": "0.005916477399",
       "market_cap": 279716331520,
       "float_factor": 0.9976
     },
     {
       "ticker": "INTC",
       "name": "Intel",
-      "weight": "0.005645693550",
+      "weight": "0.005645891393",
       "market_cap": 290464759808,
       "float_factor": 0.9167
     },
     {
       "ticker": "IBM",
       "name": "IBM",
-      "weight": "0.005505457861",
+      "weight": "0.005505650790",
       "market_cap": 260191748096,
       "float_factor": 0.998
     },
     {
       "ticker": "RTX",
       "name": "RTX",
-      "weight": "0.005471080848",
+      "weight": "0.005471272573",
       "market_cap": 278038708224,
       "float_factor": 0.9281
     },
     {
       "ticker": "AMGN",
       "name": "Amgen",
-      "weight": "0.005402147386",
+      "weight": "0.005402336695",
       "market_cap": 255483314176,
       "float_factor": 0.9973
     },
     {
       "ticker": "NFLX",
       "name": "Netflix",
-      "weight": "0.005350422442",
+      "weight": "0.005350609939",
       "market_cap": 254140514304,
       "float_factor": 0.993
     },
     {
       "ticker": "TXN",
       "name": "Texas Instruments",
-      "weight": "0.005331493649",
+      "weight": "0.005331680482",
       "market_cap": 252063547392,
       "float_factor": 0.9976
     },
     {
       "ticker": "TMO",
       "name": "Thermo Fisher Scientific",
-      "weight": "0.005261293772",
+      "weight": "0.005261583622",
       "market_cap": 248742133760,
       "float_factor": 0.9976
     },
     {
       "ticker": "AMAT",
       "name": "Applied Materials",
-      "weight": "0.005189858544",
+      "weight": "0.005151606439",
       "market_cap": 245912027136,
-      "float_factor": 0.9954
+      "float_factor": 0.988
     },
     {
       "ticker": "CAT",
       "name": "Caterpillar",
-      "weight": "0.005125830418",
+      "weight": "0.005126010044",
       "market_cap": 242524913664,
       "float_factor": 0.9968
     },
     {
       "ticker": "CRWD",
       "name": "CrowdStrike",
-      "weight": "0.004978299804",
+      "weight": "0.004978575390",
       "market_cap": 238480031744,
       "float_factor": 0.9846
     },
     {
       "ticker": "GS",
       "name": "Goldman Sachs",
-      "weight": "0.004846692760",
+      "weight": "0.004846862604",
       "market_cap": 228593074176,
       "float_factor": 1.0
     },
     {
       "ticker": "LRCX",
       "name": "Lam Research",
-      "weight": "0.004805379717",
+      "weight": "0.004805548113",
       "market_cap": 227536486400,
       "float_factor": 0.9961
     },
     {
       "ticker": "WFC",
       "name": "Wells Fargo",
-      "weight": "0.004799910277",
+      "weight": "0.004800078482",
       "market_cap": 226969911296,
       "float_factor": 0.9974
     },
     {
       "ticker": "DIS",
       "name": "Walt Disney",
-      "weight": "0.004761862806",
+      "weight": "0.004762029677",
       "market_cap": 224947503104,
       "float_factor": 0.9984
     },
     {
       "ticker": "GILD",
       "name": "Gilead Sciences",
-      "weight": "0.004362554580",
+      "weight": "0.004362838608",
       "market_cap": 206181466112,
       "float_factor": 0.998
     },
     {
       "ticker": "ANET",
       "name": "Arista Networks",
-      "weight": "0.004247025036",
+      "weight": "0.004247173866",
       "market_cap": 239490547712,
       "float_factor": 0.8364
     },
     {
       "ticker": "MCD",
       "name": "McDonald",
-      "weight": "0.004240522154",
+      "weight": "0.004240628288",
       "market_cap": 200287600640,
       "float_factor": 0.9986
     },
     {
       "ticker": "VZ",
       "name": "Verizon",
-      "weight": "0.004205989748",
+      "weight": "0.004206137140",
       "market_cap": 198650593280,
       "float_factor": 0.9986
     },
     {
       "ticker": "MS",
       "name": "Morgan Stanley",
-      "weight": "0.004073435084",
+      "weight": "0.004073577831",
       "market_cap": 253463199744,
       "float_factor": 0.758
     },
     {
       "ticker": "KLAC",
       "name": "KLA",
-      "weight": "0.003916827847",
+      "weight": "0.003916965106",
       "market_cap": 185150963712,
       "float_factor": 0.9978
     },
     {
       "ticker": "WELL",
       "name": "Welltower",
-      "weight": "0.003903607970",
+      "weight": "0.003903744765",
       "market_cap": 184370839552,
       "float_factor": 0.9986
     },
     {
       "ticker": "ORCL",
       "name": "Oracle",
-      "weight": "0.003902794956",
+      "weight": "0.003902931723",
       "market_cap": 302978859008,
       "float_factor": 0.6075
     },
     {
       "ticker": "APH",
       "name": "Amphenol",
-      "weight": "0.003878151069",
+      "weight": "0.003878286972",
       "market_cap": 184058740736,
       "float_factor": 0.9938
     },
     {
       "ticker": "PEP",
       "name": "Pepsico",
-      "weight": "0.003862191224",
+      "weight": "0.003862326568",
       "market_cap": 182566436864,
       "float_factor": 0.9978
     },
     {
       "ticker": "GEV",
       "name": "GE Vernova",
-      "weight": "0.003835242012",
+      "weight": "0.003835376411",
       "market_cap": 181285257216,
       "float_factor": 0.9978
     },
     {
       "ticker": "ABT",
       "name": "Abbott Laboratories",
-      "weight": "0.003800265540",
+      "weight": "0.003800398714",
       "market_cap": 180295122944,
       "float_factor": 0.9941
     },
     {
       "ticker": "C",
       "name": "Citigroup",
-      "weight": "0.003768238099",
+      "weight": "0.003768370150",
       "market_cap": 178232426496,
       "float_factor": 0.9972
     },
     {
       "ticker": "UNP",
       "name": "Union Pacific Corporation",
-      "weight": "0.003602663685",
+      "weight": "0.003602898265",
       "market_cap": 170312171520,
       "float_factor": 0.9977
     },
     {
       "ticker": "DE",
       "name": "Deere &amp; Company (John Deere)",
-      "weight": "0.003589223931",
+      "weight": "0.003589349709",
       "market_cap": 169653698560,
       "float_factor": 0.9978
     },
     {
       "ticker": "NEE",
       "name": "Nextera Energy",
-      "weight": "0.003551396508",
+      "weight": "0.003551520961",
       "market_cap": 167868383232,
       "float_factor": 0.9978
     },
     {
       "ticker": "QCOM",
       "name": "QUALCOMM",
-      "weight": "0.003525210834",
+      "weight": "0.003525299056",
       "market_cap": 166545489920,
       "float_factor": 0.9983
     },
     {
       "ticker": "ADI",
       "name": "Analog Devices",
-      "weight": "0.003453497618",
+      "weight": "0.003453618640",
       "market_cap": 163439050752,
       "float_factor": 0.9966
     },
     {
       "ticker": "PFE",
       "name": "Pfizer",
-      "weight": "0.003357739545",
+      "weight": "0.003357857211",
       "market_cap": 158569938944,
       "float_factor": 0.9987
     },
     {
       "ticker": "BLK",
       "name": "BlackRock",
-      "weight": "0.003304767822",
+      "weight": "0.003304883632",
       "market_cap": 167876788224,
       "float_factor": 0.9285
     },
     {
       "ticker": "AXP",
       "name": "American Express",
-      "weight": "0.003298118040",
+      "weight": "0.003298233617",
       "market_cap": 201514287104,
       "float_factor": 0.7719
     },
     {
       "ticker": "COP",
       "name": "ConocoPhillips",
-      "weight": "0.003211213644",
+      "weight": "0.003211326175",
       "market_cap": 151776346112,
       "float_factor": 0.9979
     },
     {
       "ticker": "T",
       "name": "AT&T",
-      "weight": "0.003211073016",
+      "weight": "0.003211185543",
       "market_cap": 151772758016,
       "float_factor": 0.9979
     },
     {
       "ticker": "TJX",
       "name": "TJX Companies",
-      "weight": "0.003127873328",
+      "weight": "0.003127669424",
       "market_cap": 147862503424,
-      "float_factor": 0.9977
+      "float_factor": 0.9976
     },
     {
       "ticker": "SCHW",
       "name": "Charles Schwab",
-      "weight": "0.003112776130",
+      "weight": "0.003112852144",
       "market_cap": 155962048512,
       "float_factor": 0.9413
     },
     {
       "ticker": "DHR",
       "name": "Danaher",
-      "weight": "0.002953199254",
+      "weight": "0.002953302744",
       "market_cap": 156444147712,
       "float_factor": 0.8903
     },
     {
       "ticker": "ISRG",
       "name": "Intuitive Surgical",
-      "weight": "0.002942194074",
+      "weight": "0.002942297178",
       "market_cap": 139583029248,
       "float_factor": 0.9942
     },
     {
       "ticker": "SPGI",
       "name": "S&P Global",
-      "weight": "0.002820908724",
+      "weight": "0.002821007578",
       "market_cap": 133322113024,
       "float_factor": 0.9979
     },
     {
       "ticker": "VRTX",
       "name": "Vertex Pharmaceuticals",
-      "weight": "0.002794449266",
+      "weight": "0.002794547193",
       "market_cap": 132189478912,
       "float_factor": 0.997
     },
     {
       "ticker": "MRVL",
       "name": "Marvell Technology",
-      "weight": "0.002762186273",
+      "weight": "0.002762283069",
       "market_cap": 133970722816,
       "float_factor": 0.9724
     },
     {
       "ticker": "PGR",
       "name": "Progressive",
-      "weight": "0.002731691533",
+      "weight": "0.002731787260",
       "market_cap": 128959963136,
       "float_factor": 0.9991
     },
     {
       "ticker": "LOW",
       "name": "Lowe's Companies",
-      "weight": "0.002713655661",
+      "weight": "0.002713750756",
       "market_cap": 128272392192,
       "float_factor": 0.9978
     },
     {
       "ticker": "CRM",
       "name": "Salesforce",
-      "weight": "0.002688410926",
+      "weight": "0.002688505136",
       "market_cap": 130981806080,
       "float_factor": 0.9681
     },
     {
       "ticker": "BA",
       "name": "Boeing",
-      "weight": "0.002682602243",
+      "weight": "0.002682696250",
       "market_cap": 126688968704,
       "float_factor": 0.9987
     },
     {
       "ticker": "MO",
       "name": "Altria Group",
-      "weight": "0.002654422174",
+      "weight": "0.002654515194",
       "market_cap": 125439787008,
       "float_factor": 0.998
     },
     {
       "ticker": "MCK",
       "name": "McKesson",
-      "weight": "0.002617526702",
+      "weight": "0.002617618429",
       "market_cap": 123654086656,
       "float_factor": 0.9984
     },
     {
       "ticker": "UBER",
       "name": "Uber",
-      "weight": "0.002605854953",
+      "weight": "0.002605946271",
       "market_cap": 123269390336,
       "float_factor": 0.997
     },
     {
       "ticker": "ADP",
       "name": "Automatic Data Processing",
-      "weight": "0.002599681521",
+      "weight": "0.002599772623",
       "market_cap": 122888601600,
       "float_factor": 0.9978
     },
     {
       "ticker": "BMY",
       "name": "Bristol-Myers Squibb",
-      "weight": "0.002591946266",
+      "weight": "0.002592037096",
       "market_cap": 122440744960,
       "float_factor": 0.9984
     },
     {
       "ticker": "LMT",
       "name": "Lockheed Martin",
-      "weight": "0.002556003179",
+      "weight": "0.002556092750",
       "market_cap": 140991381504,
       "float_factor": 0.855
     },
     {
       "ticker": "APP",
       "name": "AppLovin",
-      "weight": "0.002536003988",
+      "weight": "0.002536092858",
       "market_cap": 148607893504,
       "float_factor": 0.8049
     },
     {
       "ticker": "PLD",
       "name": "Prologis",
-      "weight": "0.002512577711",
+      "weight": "0.002512640512",
       "market_cap": 121806110720,
       "float_factor": 0.9729
     },
     {
       "ticker": "PH",
       "name": "Parker-Hannifin",
-      "weight": "0.002494137122",
+      "weight": "0.002494224525",
       "market_cap": 117978677248,
       "float_factor": 0.9971
     },
     {
       "ticker": "SBUX",
       "name": "Starbucks",
-      "weight": "0.002478895651",
+      "weight": "0.002478982520",
       "market_cap": 117156675584,
       "float_factor": 0.998
     },
     {
       "ticker": "BKNG",
       "name": "Booking Holdings (Booking.com)",
-      "weight": "0.002443728717",
+      "weight": "0.002443814353",
       "market_cap": 115623231488,
       "float_factor": 0.9968
     },
     {
       "ticker": "WDC",
       "name": "Western Digital",
-      "weight": "0.002400609259",
+      "weight": "0.002400693385",
       "market_cap": 113753104384,
       "float_factor": 0.9953
     },
     {
       "ticker": "NEM",
       "name": "Newmont",
-      "weight": "0.002377469153",
+      "weight": "0.002377552467",
       "market_cap": 112399138816,
       "float_factor": 0.9976
     },
     {
       "ticker": "CME",
       "name": "CME Group",
-      "weight": "0.002355209923",
+      "weight": "0.002355531242",
       "market_cap": 112616742912,
-      "float_factor": 0.9864
+      "float_factor": 0.9865
     },
     {
       "ticker": "SYK",
       "name": "Stryker Corporation",
-      "weight": "0.002332088954",
+      "weight": "0.002332170678",
       "market_cap": 114439520256,
       "float_factor": 0.9611
     },
     {
       "ticker": "SO",
       "name": "Southern Company",
-      "weight": "0.002277758134",
+      "weight": "0.002277860782",
       "market_cap": 107659214848,
       "float_factor": 0.9979
     },
     {
       "ticker": "FTNT",
       "name": "Fortinet",
-      "weight": "0.002275977522",
+      "weight": "0.002276057280",
       "market_cap": 127185608704,
       "float_factor": 0.844
     },
     {
       "ticker": "CVS",
       "name": "CVS Health",
-      "weight": "0.002170212200",
+      "weight": "0.002170288252",
       "market_cap": 102562652160,
       "float_factor": 0.998
     },
     {
       "ticker": "COF",
       "name": "Capital One",
-      "weight": "0.002140318818",
+      "weight": "0.002140393822",
       "market_cap": 102062137344,
       "float_factor": 0.9891
     },
     {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "weight": "0.002125382068",
+      "weight": "0.002125190728",
       "market_cap": 107699560448,
-      "float_factor": 0.9308
+      "float_factor": 0.9306
     },
     {
       "ticker": "MRSH",
       "name": "Marsh & McLennan Companies",
-      "weight": "0.002119671171",
+      "weight": "0.002119745452",
       "market_cap": 100167090176,
       "float_factor": 0.9981
     },
     {
       "ticker": "ICE",
       "name": "Intercontinental Exchange",
-      "weight": "0.002119354489",
+      "weight": "0.002119428758",
       "market_cap": 100616871936,
       "float_factor": 0.9935
     },
     {
       "ticker": "NET",
       "name": "Cloudflare",
-      "weight": "0.002118216764",
+      "weight": "0.002118267479",
       "market_cap": 110897315840,
       "float_factor": 0.9009
     },
     {
       "ticker": "DUK",
       "name": "Duke Energy",
-      "weight": "0.002091139299",
+      "weight": "0.002091212579",
       "market_cap": 98905997312,
       "float_factor": 0.9972
     },
     {
       "ticker": "EQIX",
       "name": "Equinix",
-      "weight": "0.002061257652",
+      "weight": "0.002061329885",
       "market_cap": 97583677440,
       "float_factor": 0.9963
     },
     {
       "ticker": "MMM",
       "name": "3M",
-      "weight": "0.002040542131",
+      "weight": "0.002040613638",
       "market_cap": 96395902976,
       "float_factor": 0.9984
     },
     {
       "ticker": "SNDK",
       "name": "Sandisk",
-      "weight": "0.002037960591",
+      "weight": "0.002038052666",
       "market_cap": 97428365312,
       "float_factor": 0.9866
     },
     {
       "ticker": "WM",
       "name": "Waste Management",
-      "weight": "0.002021463941",
+      "weight": "0.002021534779",
       "market_cap": 95643123712,
       "float_factor": 0.9969
     },
     {
       "ticker": "GD",
       "name": "General Dynamics",
-      "weight": "0.002008145676",
+      "weight": "0.002008216048",
       "market_cap": 100588068864,
       "float_factor": 0.9416
     },
     {
       "ticker": "MPC",
       "name": "Marathon Petroleum",
-      "weight": "0.002000606391",
+      "weight": "0.002000676499",
       "market_cap": 94675263488,
       "float_factor": 0.9967
     },
     {
       "ticker": "BNY",
       "name": "BNY Mellon (Bank of New York Mellon)",
-      "weight": "0.001967544667",
+      "weight": "0.001967613616",
       "market_cap": 93008027648,
       "float_factor": 0.9978
     },
     {
       "ticker": "CMCSA",
       "name": "Comcast",
-      "weight": "0.001965975256",
+      "weight": "0.001966064013",
       "market_cap": 93675544576,
       "float_factor": 0.9899
     },
     {
       "ticker": "HWM",
       "name": "Howmet Aerospace",
-      "weight": "0.001957464804",
+      "weight": "0.001957533400",
       "market_cap": 93159923712,
       "float_factor": 0.991
     },
     {
       "ticker": "VLO",
       "name": "Valero Energy",
-      "weight": "0.001954035408",
+      "weight": "0.001954103884",
       "market_cap": 92717907968,
       "float_factor": 0.994
     },
     {
-      "ticker": "SNOW",
-      "name": "Snowflake",
-      "weight": "0.001950299735",
-      "market_cap": 94392999936,
-      "float_factor": 0.9745
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "weight": "0.001949847263",
+      "market_cap": 92220907520,
+      "float_factor": 0.9972
     }
   ]
 }
