@@ -305,7 +305,7 @@ def generate_order_plan(
     purchase_power: Money | float | None = None,
     min_order_value: Money = MIN_ORDER_MONEY,
     skip_tickers: set[str] | None = None,
-    fractional_shares: bool = True,
+    fractional_shares: bool | Callable[[str], bool] = True,
     provider: ProviderType | None = None,
     existing_orders: list[OrderElement] | None = None,
     skip_invalid: bool = True,
@@ -320,6 +320,9 @@ def generate_order_plan(
     quote, skipping any not in known_symbols when the provider lists what it
     trades, and any OTC listing when otc is off, and sold in the listing
     sell_from (default real) holds the most of.
+
+    fractional_shares can be a function of the symbol, for a provider that
+    takes fractional orders for only some of them.
     """
     diff = Decimal("0.0")
     selling = Decimal("0.0")
@@ -457,7 +460,7 @@ def generate_order_plan(
             target_value=target_value,
             diffvalue=diffvalue,
             provider=provider,
-            fractional_shares=fractional_shares,
+            fractional_shares=fractional_shares(order_symbol[key]) if callable(fractional_shares) else fractional_shares,
         )
         if order:
             if order.value:
@@ -598,7 +601,7 @@ def generate_composite_order_plan(
             purchase_power=local_purchase_power,
             min_order_value=min_order_value,
             skip_tickers=skip_tickers,
-            fractional_shares=provider.SUPPORTS_FRACTIONAL_SHARES,
+            fractional_shares=provider.supports_fractional,
             price_fetcher=quotes.fetcher_for(provider),
             provider=provider.PROVIDER,
             existing_orders=orders,

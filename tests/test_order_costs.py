@@ -292,6 +292,73 @@ def test_robinhood_value_orders_round_quantity_down(robinhood_api, value, quanti
     assert Decimal(str(payload["quantity"])) * Decimal("33.33") <= value.decimal
 
 
+def otc_robinhood(fractional: str = "untradable") -> RobinhoodProvider:
+    provider = bare_robinhood()
+    provider._local_instrument_cache = [{"symbol": "AAA", "url": "instrument/AAA", "tradability": "tradable", "fractional_tradability": fractional}]
+    return provider
+
+
+@pytest.mark.parametrize(
+    "qty, value, quantity",
+    [
+        # planned at $33.00; resizing at the $33.33 ask would give 2.97 shares
+        (Decimal(3), Money(value=99), 3),
+        (Decimal("3.55"), Money(value="118.5"), 3),
+        (Decimal("2.5"), None, 2),
+    ],
+)
+def test_robinhood_buys_whole_shares_where_fractions_are_refused(robinhood_api, qty, value, quantity):
+    assert otc_robinhood().buy_instrument("AAA", qty, value) is True
+    assert [x["quantity"] for x in robinhood_api] == [quantity]
+
+
+def test_robinhood_refuses_less_than_a_whole_otc_share(robinhood_api):
+    with pytest.raises(OrderError, match="whole-share"):
+        otc_robinhood().buy_instrument("AAA", Decimal("0.6"), Money(value=20))
+    assert robinhood_api == []
+
+
+def test_robinhood_needs_an_ask_price(robinhood_api, monkeypatch):
+    import robin_stocks.robinhood.orders as orders
+
+    monkeypatch.setattr(orders, "get_latest_price", lambda *args: ["0.00"])
+    with pytest.raises(OrderError, match="no ask price"):
+        otc_robinhood().buy_instrument("AAA", Decimal(3), Money(value=99))
+    assert robinhood_api == []
+
+
+def test_robinhood_fractional_support_follows_the_instrument():
+    for flag, buy, sell in [("tradable", True, True), ("position_closing_only", False, True), ("untradable", False, False)]:
+        provider = otc_robinhood(flag)
+        assert (provider.supports_fractional("AAA"), provider.supports_fractional("AAA", OrderType.SELL)) == (buy, sell)
+    # symbols the instrument list doesn't cover go by the known OTC names
+    assert bare_robinhood().supports_fractional("TCEHY") is False
+    assert bare_robinhood().supports_fractional("AAPL") is True
+
+
+def test_robinhood_orders_the_tradable_instrument(robinhood_api):
+    provider = bare_robinhood()
+    provider._local_instrument_cache = [
+        {"symbol": "AAA", "url": "live", "tradability": "tradable", "fractional_tradability": "tradable"},
+        {"symbol": "AAA", "url": "delisted", "tradability": "untradable", "fractional_tradability": "untradable"},
+        {"symbol": "BBB", "url": "closing", "tradability": "position_closing_only", "fractional_tradability": "untradable"},
+    ]
+    assert provider.valid_assets == {"AAA"}
+    provider.buy_instrument("AAA", Decimal("1.5"), Money(value=50))
+    assert robinhood_api[0]["instrument"] == "live"
+
+
+def test_robinhood_sells_whole_shares_where_fractions_are_refused(monkeypatch):
+    import robin_stocks.robinhood.orders as orders
+
+    sold: list = []
+    monkeypatch.setattr(orders, "order_sell_market", lambda symbol, quantity, timeInForce: sold.append(quantity) or {"id": "1"})
+    assert otc_robinhood().sell_instrument("AAA", Decimal("2.7")) is True
+    assert sold == [2]
+    with pytest.raises(OrderError, match="whole-share"):
+        otc_robinhood().sell_instrument("AAA", Decimal("0.7"))
+
+
 def test_robinhood_refuses_orders_below_one_increment(robinhood_api):
     with pytest.raises(OrderError):
         bare_robinhood()._buy_instrument("AAA", 0, Money(value="0.30"))

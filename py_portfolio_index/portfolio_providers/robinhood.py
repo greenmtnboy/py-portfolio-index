@@ -8,7 +8,7 @@ from time import sleep
 
 from py_portfolio_index.common import divide_into_batches, round_down_to_place
 from py_portfolio_index.constants import Logger
-from py_portfolio_index.enums import ProviderType
+from py_portfolio_index.enums import OrderType, ProviderType
 from py_portfolio_index.exceptions import ConfigurationError, OrderError, PriceFetchError
 from py_portfolio_index.models import (
     DividendResult,
@@ -114,8 +114,38 @@ class RobinhoodProvider(BaseProvider):
         return self._get_cached_value(
             ObjectKey.MISC,
             value="valid_tickers",
-            callable=lambda: {row["symbol"] for row in self._local_instrument_cache},
+            # closing-only and untradable symbols can't be bought
+            callable=lambda: {symbol for symbol, row in self._instruments_by_symbol().items() if row.get("tradability", "tradable") == "tradable"},
         )
+
+    def _instruments_by_symbol(self) -> dict[str, dict]:
+        """Robinhood's instrument for each symbol.
+
+        A symbol can have several, as old ones stay listed after a delisting or
+        a move between exchanges, so the one that can be traded wins.
+        """
+
+        def build() -> dict[str, dict]:
+            rank = {"tradable": 2, "position_closing_only": 1}
+            found: dict[str, dict] = {}
+            for row in self._local_instrument_cache:
+                current = found.get(row["symbol"])
+                if current is None or rank.get(row.get("tradability", ""), 0) >= rank.get(current.get("tradability", ""), 0):
+                    found[row["symbol"]] = row
+            return found
+
+        return self._get_cached_value(ObjectKey.MISC, value="instruments_by_symbol", callable=build)
+
+    def supports_fractional(self, ticker: str, order_type: OrderType = OrderType.BUY) -> bool:
+        """Robinhood takes no fractional orders for OTC names, nor for some listed ones."""
+        tradability = self._instruments_by_symbol().get(ticker, {}).get("fractional_tradability")
+        if tradability is None:
+            from py_portfolio_index.bin import otc_symbols
+
+            return ticker not in otc_symbols()
+        if order_type == OrderType.SELL:
+            return tradability in ("tradable", "position_closing_only")
+        return tradability == "tradable"
 
     def _load_local_instrument_cache(self):
         import json
@@ -227,7 +257,16 @@ class RobinhoodProvider(BaseProvider):
                 return res
 
         price = round_price(next(iter(get_latest_price(symbol, "ask_price", False)), 0.00))
-        if value:
+        if not Decimal(str(price)) > 0:
+            raise OrderError(f"Robinhood has no ask price for {symbol}")
+        if not self.supports_fractional(symbol):
+            # keep a planned whole-share count: resizing it at a moved quote would make it fractional
+            if value and qty != int(qty):
+                qty = float(value.decimal / Decimal(str(price)))
+            qty = int(qty)
+            if qty <= 0:
+                raise OrderError(f"Robinhood only takes whole-share orders for {symbol}, and {value} is less than one share")
+        elif value:
             # round down: rounding to nearest buys up to half a hundredth of a share more than asked
             qty = float(round_down_to_place(value.decimal / Decimal(str(price)), 2))
         if qty <= 0:
@@ -238,14 +277,9 @@ class RobinhoodProvider(BaseProvider):
             value="account_id",
             callable=lambda: load_account_profile(account_number=None, info="url"),
         )
-        sym_to_i = self._get_cached_value(
-            ObjectKey.MISC,
-            value="symbol_to_instrument",
-            callable=lambda: {row["symbol"]: row["url"] for row in self._local_instrument_cache},
-        )
         payload = {
             "account": account,
-            "instrument": sym_to_i[symbol],
+            "instrument": self._instruments_by_symbol()[symbol]["url"],
             "order_form_version": "4",
             "preset_percent_limit": "0.05",
             "symbol": symbol,
@@ -271,6 +305,10 @@ class RobinhoodProvider(BaseProvider):
             order_sell_market,
         )
 
+        if not self.supports_fractional(symbol, OrderType.SELL):
+            if qty < 1:
+                raise OrderError(f"Robinhood only takes whole-share orders for {symbol}")
+            qty = int(qty)
         if qty == int(qty):
             data = order_sell_market(symbol, int(qty), timeInForce="gfd")
         else:

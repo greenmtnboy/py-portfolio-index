@@ -54,6 +54,13 @@ class BaseProvider:
     # request, which is never used to price for others
     QUOTE_PRIORITY = 0
 
+    def supports_fractional(self, ticker: str, order_type: OrderType = OrderType.BUY) -> bool:
+        """Whether an order for ticker can include part of a share here.
+
+        Brokers that limit fractional trading to some symbols override this.
+        """
+        return self.SUPPORTS_FRACTIONAL_SHARES
+
     def estimated_order_fee(self, ticker: str) -> Money:
         """The commission an order for ticker is expected to cost here.
 
@@ -203,7 +210,7 @@ class BaseProvider:
             else:
                 to_buy_currency = value / price
 
-            to_buy_units = self._calculate_buy_units(to_buy_currency, fractional_shares, rounding_strategy)
+            to_buy_units = self._calculate_buy_units(to_buy_currency, fractional_shares and self.supports_fractional(key), rounding_strategy)
 
             if not to_buy_units:
                 Logger.info(f"skipping {key} because no units to buy")

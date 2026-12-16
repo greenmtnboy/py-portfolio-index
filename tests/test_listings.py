@@ -1,7 +1,7 @@
 from decimal import Decimal
 
 from py_portfolio_index.bin import INDEXES
-from py_portfolio_index.enums import PurchaseStrategy
+from py_portfolio_index.enums import OrderType, PurchaseStrategy
 from py_portfolio_index.exceptions import PriceFetchError
 from py_portfolio_index.models import (
     CompositePortfolio,
@@ -275,3 +275,24 @@ def test_otc_orders_carry_the_provider_fee():
     assert LocalDictProvider(holdings=[], price_dict={}).estimated_order_fee("TCEHY") == Money(value=0)
     for charged in (ETradeProvider, SchwabProvider):
         assert not charged.SUPPORTS_OTC and charged.OTC_ORDER_FEE == Decimal("6.95")
+
+
+def test_composite_plans_whole_shares_where_fractions_are_refused():
+    class ListedFractions(LocalDictProvider):
+        valid_assets = {"RHHBY", "XNYS", "XOTC", "AAPL"}
+
+        def supports_fractional(self, ticker, order_type=OrderType.BUY):
+            return ticker != "RHHBY"
+
+    prices = {"RHHBY": Decimal(60), "XNYS": Decimal(60), "XOTC": Decimal(60), "AAPL": Decimal(60)}
+    provider = ListedFractions(holdings=[], price_dict=prices, cash=Money(value=1000))
+    plan = generate_composite_order_plan(
+        CompositePortfolio([provider.get_holdings()]),
+        roche_dual_listed_and_apple(),
+        purchase_order_maps=PurchaseStrategy.LARGEST_DIFF_FIRST,
+        target_size=1000,
+        safety_threshold=Decimal(1),
+    )
+    orders = {x.ticker: x for x in plan[provider.PROVIDER].to_buy}
+    assert (orders["RHHBY"].qty, orders["RHHBY"].value) == (4, None)
+    assert (orders["AAPL"].qty, orders["AAPL"].value) == (None, Money(value=500))
