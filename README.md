@@ -105,7 +105,8 @@ You can set environment variables to avoid having to pass in your credentials ea
 
 ### Robinhood
 
-Robinhood is also commission free and supports fractional shares.
+Robinhood is also commission free and supports fractional shares for most exchange-listed stocks. It takes only whole
+shares for OTC names and some listed ones; orders for those are planned and placed in whole shares.
 
 
 ```python
