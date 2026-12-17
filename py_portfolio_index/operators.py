@@ -313,6 +313,7 @@ def generate_order_plan(
     sell_from: PortfolioProtocol | None = None,
     known_symbols: set[str] | None = None,
     otc: bool = True,
+    buyable_symbols: Callable[[list[str]], set[str]] | None = None,
 ) -> OrderPlan:
     """Plan orders that move real toward ideal.
 
@@ -322,7 +323,8 @@ def generate_order_plan(
     sell_from (default real) holds the most of.
 
     fractional_shares can be a function of the symbol, for a provider that
-    takes fractional orders for only some of them.
+    takes fractional orders for only some of them. buyable_symbols narrows the
+    symbols that could be bought to those the provider takes orders for.
     """
     diff = Decimal("0.0")
     selling = Decimal("0.0")
@@ -385,6 +387,7 @@ def generate_order_plan(
     single: dict[str, list[str]] = {}
     multiple: dict[str, list[str]] = {}
     seller = sell_from or real
+    buying_keys: set[str] = set()
     for k, v in diff_output.items():
         symbols = elements[k].symbols
         if v.diff > 0 and target_value * v.diff * scale >= min_order_value:
@@ -394,6 +397,7 @@ def generate_order_plan(
             if not otc and elements[k].otc:
                 # an element left with nothing goes unpriced, so a later provider buys it
                 candidates = [x for x in candidates if x not in elements[k].otc]
+            buying_keys.add(k)
         elif include_sell_orders and v.diff < 0 and target_value * -v.diff >= min_order_value:
             # sell the listing actually held, largest first
             held = {x: holding.value.decimal for x in symbols if (holding := seller.get_holding(x)) and not holding.value.is_zero}
@@ -403,6 +407,12 @@ def generate_order_plan(
         else:
             continue
         (single if len(symbols) == 1 else multiple)[k] = candidates
+    if buyable_symbols:
+        wanted = {x for group in (single, multiple) for k, symbols in group.items() if k in buying_keys for x in symbols}
+        buyable = buyable_symbols(sorted(wanted)) if wanted else set()
+        for group in (single, multiple):
+            for k in buying_keys & group.keys():
+                group[k] = [x for x in group[k] if x in buyable]
     # quote other listings apart from the rest, so a home-exchange symbol the
     # provider rejects can't fail the batch holding the domestic tickers
     quoted = quote_listings(single, price_fetcher, skip_invalid=skip_invalid)
@@ -428,6 +438,7 @@ def generate_order_plan(
             sell_from=sell_from,
             known_symbols=known_symbols,
             otc=otc,
+            buyable_symbols=buyable_symbols,
         )
     prices: dict[str, Decimal | None] = {symbol: price for symbol, price in quoted.values()}
     order_symbol = {k: symbol for k, (symbol, _) in quoted.items()}
@@ -599,7 +610,7 @@ def generate_composite_order_plan(
             # rounding_strategy=RoundingStrategy.CLOSEST,
             target_size=target_size,
             purchase_power=local_purchase_power,
-            min_order_value=min_order_value,
+            min_order_value=max(min_order_value, provider.MIN_ORDER_VALUE),
             skip_tickers=skip_tickers,
             fractional_shares=provider.supports_fractional,
             price_fetcher=quotes.fetcher_for(provider),
@@ -609,6 +620,7 @@ def generate_composite_order_plan(
             sell_from=port,
             known_symbols=known_symbols(provider) if has_listings else None,
             otc=provider.SUPPORTS_OTC,
+            buyable_symbols=provider.buyable_symbols,
         )
         purchase_plan.to_sell = cap_sells_to_holdings(purchase_plan.to_sell, port)
         orders += purchase_plan.all_orders

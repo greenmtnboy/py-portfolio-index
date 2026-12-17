@@ -296,3 +296,29 @@ def test_composite_plans_whole_shares_where_fractions_are_refused():
     orders = {x.ticker: x for x in plan[provider.PROVIDER].to_buy}
     assert (orders["RHHBY"].qty, orders["RHHBY"].value) == (4, None)
     assert (orders["AAPL"].qty, orders["AAPL"].value) == (None, Money(value=500))
+
+
+def test_composite_leaves_out_what_a_broker_cannot_buy_or_is_under_its_minimum():
+    class Picky(LocalDictProvider):
+        MIN_ORDER_VALUE = Money(value=300)
+
+        def buyable_symbols(self, symbols):
+            return set(symbols) - {"XNYS", "ROG.SW", "X.SW"}
+
+    prices = {"RHHBY": Decimal(50), "XNYS": Decimal(50), "XOTC": Decimal(50), "AAPL": Decimal(50)}
+
+    def bought(provider):
+        plan = generate_composite_order_plan(
+            CompositePortfolio([provider.get_holdings()]),
+            roche_dual_listed_and_apple(),
+            purchase_order_maps=PurchaseStrategy.LARGEST_DIFF_FIRST,
+            target_size=1000,
+            safety_threshold=Decimal(1),
+        )
+        return {x.ticker for x in plan[provider.PROVIDER].to_buy}
+
+    # the two $250 gaps are under the minimum
+    assert bought(Picky(holdings=[], price_dict=prices, cash=Money(value=1000))) == {"AAPL"}
+    Picky.MIN_ORDER_VALUE = Money(value=1)
+    # a company's next listing is bought when the first can't be
+    assert bought(Picky(holdings=[], price_dict=prices, cash=Money(value=1000))) == {"RHHBY", "XOTC", "AAPL"}

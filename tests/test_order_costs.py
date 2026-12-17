@@ -8,12 +8,13 @@ import pytest
 
 from py_portfolio_index.common import round_down_to_place
 from py_portfolio_index.enums import OrderType, PurchaseStrategy
-from py_portfolio_index.exceptions import OrderError, PriceFetchError
+from py_portfolio_index.exceptions import OrderError, PartialOrderError, PriceFetchError
 from py_portfolio_index.models import (
     IdealPortfolio,
     IdealPortfolioElement,
     Money,
     OrderElement,
+    OrderPlan,
     RealPortfolio,
     RealPortfolioElement,
 )
@@ -228,6 +229,7 @@ def bare_webull() -> tuple[WebullProvider, list]:
     provider = WebullProvider.__new__(WebullProvider)
     placed: list = []
     provider._place_order = lambda ticker, qty, side, limit_price=None: placed.append((ticker, qty, side))  # type: ignore[method-assign]
+    provider._get_instrument = lambda ticker: {"fractionable": True}  # type: ignore[method-assign]
     return provider, placed
 
 
@@ -239,8 +241,14 @@ def test_webull_skips_orders_below_one_increment():
 
 def test_webull_places_rounded_down_quantity():
     provider, placed = bare_webull()
-    assert provider.buy_instrument("AAA", Decimal("3.33"), Money(value=10)) is True
+    assert provider.buy_instrument("AAA", Decimal("3.33"), Money(value=100)) is True
     assert placed == [("AAA", Decimal(3), "BUY"), ("AAA", Decimal("0.33"), "BUY")]
+
+
+def test_webull_leaves_out_a_fraction_under_its_minimum():
+    provider, placed = bare_webull()
+    assert provider.buy_instrument("AAA", Decimal("3.33"), Money(value=10)) is True
+    assert placed == [("AAA", Decimal(3), "BUY")]
 
 
 def bare_robinhood() -> RobinhoodProvider:
@@ -530,28 +538,95 @@ def test_webull_symbol_it_rejects_has_no_price():
         provider._get_instrument_prices(["ZZZZY"])
 
 
-class WebullRejection(Exception):
-    def get_error_code(self):
-        return "INVALID_SYMBOL"
+def webull_listing(rows: dict[str, dict]) -> tuple[WebullProvider, list]:
+    """A provider whose instrument list holds rows, recording each request's symbols."""
+    provider, orders = webull_ordering("")
+    del provider._get_instrument
+    asked: list = []
 
+    def list_instruments(symbols, category):
+        asked.append(symbols)
+        data = [{"symbol": x, "instrument_id": 7, "exchange_code": "NSQ", "status": "OC", **rows[x]} for x in symbols if x in rows]
+        return SimpleNamespace(json=lambda: {"data": data})
 
-def test_webull_instrument_is_found_under_its_category_and_cached():
-    provider = WebullProvider.__new__(WebullProvider)
-    asked = []
-
-    def get_instrument(symbol, category):
-        asked.append(category)
-        if category == "US_STOCK":
-            raise WebullRejection()
-        return SimpleNamespace(json=lambda: [{"symbol": symbol, "instrument_id": 7, "exchange_code": "ARCA"}])
-
-    provider._api = SimpleNamespace(instrument=SimpleNamespace(get_instrument=get_instrument))  # type: ignore[attr-defined]
-    provider._server_exception = WebullRejection  # type: ignore[attr-defined]
+    provider._api.instrument = SimpleNamespace(list_instruments=list_instruments)  # type: ignore[attr-defined]
     provider._local_instrument_cache = {}  # type: ignore[attr-defined]
+    provider._unknown_symbols = set()  # type: ignore[attr-defined]
     provider._save_local_instrument_cache = lambda: None  # type: ignore[method-assign]
+    return provider, asked
 
-    first = provider._get_instrument("SPY")
-    second = provider._get_instrument("SPY")
 
-    assert first == second == {"instrument_id": "7", "category": "US_ETF", "exchange": "ARCA"}
-    assert asked == ["US_STOCK", "US_ETF"]
+def test_webull_instruments_are_looked_up_in_bulk_once_a_day():
+    provider, asked = webull_listing({"AAPL": {"fractionable": True}, "BRK B": {"fractionable": True}, "RHHBY": {"fractionable": False, "status": "CO"}})
+
+    # liquidate only and unknown symbols can't be bought
+    assert provider.buyable_symbols(["AAPL", "BRK.B", "RHHBY", "ROG.SW"]) == {"AAPL", "BRK.B"}
+    assert provider.buyable_symbols(["AAPL", "ROG.SW"]) == {"AAPL"}
+    assert asked == [["AAPL", "BRK B", "RHHBY", "ROG SW"]]
+
+    provider._local_instrument_cache["AAPL"]["checked"] -= 25 * 60 * 60
+    assert provider.supports_fractional("AAPL") is True
+    assert asked[1:] == [["AAPL"]]
+
+
+def test_webull_keeps_going_when_instruments_cannot_be_looked_up():
+    provider, _ = webull_listing({})
+
+    def fail(symbols, category):
+        raise RuntimeError("down")
+
+    provider._api.instrument.list_instruments = fail  # type: ignore[attr-defined]
+    assert provider.buyable_symbols(["AAPL"]) == {"AAPL"}
+    assert provider.supports_fractional("AAPL") is True
+
+
+def test_webull_orders_whole_shares_of_symbols_without_fractions():
+    provider, _ = webull_listing({"QWLD": {"fractionable": False}})
+    placed: list = []
+    provider._place_order = lambda ticker, qty, side, limit_price=None: placed.append((qty, side))  # type: ignore[method-assign]
+
+    provider.buy_instrument("QWLD", Decimal("2.5"), Money(value=250))
+    provider.sell_instrument("QWLD", Decimal("1.5"))
+    assert placed == [(2, "BUY"), (1, "SELL")]
+    with pytest.raises(OrderError, match="whole-share"):
+        provider.buy_instrument("QWLD", Decimal("0.5"), Money(value=50))
+
+
+def test_webull_refuses_a_fractional_buy_under_its_minimum():
+    provider, placed = bare_webull()
+    with pytest.raises(OrderError, match="minimum"):
+        provider.buy_instrument("AAA", Decimal("0.4"), Money(value=4))
+    provider.buy_instrument("AAA", Decimal("0.5"), Money(value=5))
+    assert placed == [("AAA", Decimal("0.5"), "BUY")]
+
+
+@pytest.mark.parametrize("error", [OrderError("refused"), ConnectionError("lost")])
+def test_webull_says_when_only_the_whole_shares_were_placed(error):
+    provider, placed = bare_webull()
+
+    def place(ticker, qty, side, limit_price=None):
+        if qty < 1:
+            raise error
+        placed.append((ticker, qty, side))
+
+    provider._place_order = place  # type: ignore[method-assign]
+    with pytest.raises(PartialOrderError, match="Placed a buy of 3 AAA"):
+        provider.buy_instrument("AAA", Decimal("3.5"), Money(value=350))
+    # nothing placed is an ordinary failure
+    with pytest.raises(type(error)) as failure:
+        provider.buy_instrument("AAA", Decimal("0.5"), Money(value=50))
+    assert not isinstance(failure.value, PartialOrderError)
+
+
+def test_partly_placed_order_does_not_stop_the_plan():
+    provider, _ = bare_webull()
+    handled: list = []
+
+    def handle(item, dry_run=False):
+        handled.append(item.ticker)
+        raise PartialOrderError("some of it")
+
+    provider.handle_order_element = handle  # type: ignore[method-assign]
+    orders = [OrderElement(ticker=x, order_type=OrderType.BUY, value=Money(value=50), qty=None) for x in ("AAA", "BBB")]
+    provider.purchase_order_plan(OrderPlan(to_buy=orders, to_sell=[]), ignore_unsettled=False)
+    assert handled == ["AAA", "BBB"]

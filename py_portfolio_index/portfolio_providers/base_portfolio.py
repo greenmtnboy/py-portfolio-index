@@ -15,7 +15,7 @@ from py_portfolio_index.common import (
 )
 from py_portfolio_index.constants import Logger
 from py_portfolio_index.enums import ObjectKey, OrderType, ProviderType, RoundingStrategy
-from py_portfolio_index.exceptions import OrderError, PriceFetchError
+from py_portfolio_index.exceptions import OrderError, PartialOrderError, PriceFetchError
 from py_portfolio_index.models import (
     DividendResult,
     Money,
@@ -38,6 +38,7 @@ class CachedValue:
 
 class BaseProvider:
     PROVIDER: ProviderType = ProviderType.DUMMY
+    # composite plans leave out smaller orders
     MIN_ORDER_VALUE = Money(value=1)
     MAX_ORDER_DECIMALS = 2
     SUPPORTS_BATCH_HISTORY = 0
@@ -60,6 +61,14 @@ class BaseProvider:
         Brokers that limit fractional trading to some symbols override this.
         """
         return self.SUPPORTS_FRACTIONAL_SHARES
+
+    def buyable_symbols(self, symbols: list[str]) -> set[str]:
+        """Which of symbols this broker takes buy orders for.
+
+        Planning asks once for everything it might buy, so a broker that looks
+        symbols up can do it in bulk.
+        """
+        return set(symbols)
 
     def estimated_order_fee(self, ticker: str) -> Money:
         """The commission an order for ticker is expected to cost here.
@@ -350,6 +359,9 @@ class BaseProvider:
                 continue
             try:
                 self.handle_order_element(item, dry_run=plan_only)
+            except PartialOrderError as e:
+                # most of it went through, so carry on with the rest of the plan
+                Logger.warning(str(e))
             except Exception as e:
                 Logger.error(f"Failed to {item.order_type.value.lower()} {item.ticker}:{e!s}.")
                 if not skip_errored_stocks:

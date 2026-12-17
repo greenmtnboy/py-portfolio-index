@@ -174,6 +174,12 @@ Webull requires 2FA for its API. The first sign-in, and the first after a token 
 blocks while Webull sends an approval to its app, for up to 5 minutes. The token is saved in the user cache
 directory and reused until then.
 
+#### Fractional shares
+
+Webull says for each symbol whether it trades in fractions and whether it can be bought at all. Plans and orders
+follow that, checking each symbol once a day. A fractional order must be worth at least $5. If Webull takes the whole
+shares of an order and refuses the fraction, `PartialOrderError` is raised; don't place that order again.
+
 #### Prices and OTC
 
 Prices come from a previewed one share market order, because Webull's market data needs a paid subscription
