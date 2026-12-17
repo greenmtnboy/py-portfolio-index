@@ -242,7 +242,7 @@ class WebullProvider(BaseProvider):
         try:
             self._load_instruments(symbols)
         # the SDK raises its own types for network trouble; orders are still checked by Webull
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:
             Logger.warning(f"Could not check which symbols Webull can buy: {e}")
             return set(symbols)
         # liquidate only and non-tradable symbols can't be bought
