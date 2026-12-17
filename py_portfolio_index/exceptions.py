@@ -30,3 +30,7 @@ class OrderError(Exception):
     def __init__(self, message, *args):
         super().__init__(message, *args)
         self.message = message
+
+
+class PartialOrderError(OrderError):
+    """Part of an order was placed and the rest refused, so placing it again would double up."""
